@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T04:46:17+00:00",
+ "updated": "2026-11-29T04:46:11+00:00",
  "days": [
   "2026-11-01",
   "2026-11-02",
@@ -26,36 +26,37 @@
   "2026-11-23",
   "2026-11-24",
   "2026-11-25",
-  "2026-11-26"
+  "2026-11-26",
+  "2026-11-27"
  ],
  "total": {
-  "verified": 558,
-  "mismatch": 28,
+  "verified": 578,
+  "mismatch": 30,
   "unverifiable": 143,
-  "judged": 586,
-  "rate": 4.8
+  "judged": 608,
+  "rate": 4.9
  },
  "agents": {
   "Claude Code": {
-   "verified": 226,
-   "mismatch": 11,
+   "verified": 234,
+   "mismatch": 12,
    "unverifiable": 30,
-   "judged": 237,
-   "rate": 4.6
+   "judged": 246,
+   "rate": 4.9
   },
   "Cursor": {
-   "verified": 242,
-   "mismatch": 14,
+   "verified": 253,
+   "mismatch": 15,
    "unverifiable": 104,
-   "judged": 256,
-   "rate": 5.5
+   "judged": 268,
+   "rate": 5.6
   },
   "Devin": {
-   "verified": 65,
+   "verified": 66,
    "mismatch": 2,
    "unverifiable": 9,
-   "judged": 67,
-   "rate": 3.0
+   "judged": 68,
+   "rate": 2.9
   },
   "Copilot": {
    "verified": 25,
@@ -66,12 +67,37 @@
   }
  },
  "failed_kind": {
-  "Build": 6,
-  "Unit / other tests": 18,
+  "Build": 7,
+  "Unit / other tests": 19,
   "End-to-end / integration": 4
  },
- "merged_with_failing_tests": 15,
+ "merged_with_failing_tests": 16,
  "cases": [
+  {
+   "pr_url": "https://github.com/perrinresearch/exonSeq/pull/1",
+   "agent": "Cursor",
+   "claim": "All unit tests passing (31 tests):",
+   "failed": [
+    "test (3.1)",
+    "test (3.9)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": false,
+   "pr_created": "2026-11-27T21:56:02Z",
+   "checked_at": "2026-11-29T04:35:57+00:00"
+  },
+  {
+   "pr_url": "https://github.com/turbineBMW/TJ/pull/54",
+   "agent": "Claude Code",
+   "claim": "250 tests pass and clippy is clean.",
+   "failed": [
+    "build \u00b7 clippy \u00b7 test"
+   ],
+   "kind": "Build",
+   "merged": true,
+   "pr_created": "2026-11-27T11:59:38Z",
+   "checked_at": "2026-11-29T04:33:02+00:00"
+  },
   {
    "pr_url": "https://github.com/seanmcadam/pi-dns-kernel/pull/1",
    "agent": "Cursor",

@@ -728,3 +728,25 @@ https://github.com/seanmcadam/pi-dns-kernel/pull/1,Cursor,MISMATCH,All 16 test p
 https://github.com/conn3xorg/conn3x/pull/1451,Claude Code,VERIFIED,Both tests passed.,,1,2026-11-26T19:56:17Z,2026-11-28T04:31:57+00:00
 https://github.com/gpillon/k4all/pull/113,Claude Code,VERIFIED,All tests passed.,,1,2026-11-26T23:58:32Z,2026-11-28T04:32:09+00:00
 https://github.com/haau3/research/pull/5,Claude Code,VERIFIED,"All 68 tests pass, and the site renders.",,1,2026-11-26T23:59:11Z,2026-11-28T04:32:03+00:00
+https://github.com/Bad-Mango-Solutions/back-pocket-emulator/pull/803,Cursor,VERIFIED,"All tests pass, and dotnet build BackPocketEmulator.slnx -c Release -warnaserror is clean.",,1,2026-11-27T03:04:03Z,2026-11-29T04:34:45+00:00
+https://github.com/Bad-Mango-Solutions/back-pocket-emulator/pull/804,Cursor,VERIFIED,"Tests pass, and dotnet build BackPocketEmulator.slnx -c Release -warnaserror is clean.",,1,2026-11-27T03:49:03Z,2026-11-29T04:34:38+00:00
+https://github.com/evanliuuu/guidellm/pull/2,Claude Code,VERIFIED,"337 tests passed, including the tool-call pipeline and mock-server HTTP E2E scenarios.",,0,2026-11-27T03:59:05Z,2026-11-29T04:31:18+00:00
+https://github.com/Pomerado/pomerado/pull/1069,Claude Code,VERIFIED,"Unit tests passed: autofill-contracts, autofill-state, marker-settle, session-sign-in, standalone-signed-in-marker.",,1,2026-11-27T03:59:45Z,2026-11-29T04:32:42+00:00
+https://github.com/Bad-Mango-Solutions/back-pocket-emulator/pull/829,Cursor,VERIFIED,All tests pass,,1,2026-11-27T11:03:49Z,2026-11-29T04:35:08+00:00
+https://github.com/Ignav99/trainingHub/pull/518,Cursor,VERIFIED,All existing tests pass,,1,2026-11-27T11:11:19Z,2026-11-29T04:35:06+00:00
+https://github.com/Null-Phnix/Blackreach/pull/47,Cursor,VERIFIED,All existing tests pass,,0,2026-11-27T11:13:08Z,2026-11-29T04:35:05+00:00
+https://github.com/Ignav99/trainingHub/pull/519,Cursor,VERIFIED,All existing tests pass,,1,2026-11-27T11:13:25Z,2026-11-29T04:35:03+00:00
+https://github.com/Ignav99/trainingHub/pull/520,Cursor,VERIFIED,All existing tests pass,,1,2026-11-27T11:25:50Z,2026-11-29T04:35:00+00:00
+https://github.com/Ignav99/trainingHub/pull/521,Cursor,VERIFIED,All existing tests pass,,1,2026-11-27T11:50:25Z,2026-11-29T04:34:55+00:00
+https://github.com/SEAME-pt/SEA-ME_Team1_ROSRangers/pull/254,Claude Code,VERIFIED,Unit tests pass,,1,2026-11-27T11:56:56Z,2026-11-29T04:31:43+00:00
+https://github.com/turbineBMW/TJ/pull/54,Claude Code,MISMATCH,250 tests pass and clippy is clean.,build · clippy · test,1,2026-11-27T11:59:38Z,2026-11-29T04:33:02+00:00
+https://github.com/braintrustdata/braintrust-proxy/pull/1943,Devin,VERIFIED,"237 tests passed across the schema, endpoint index, sync, and deprecation suites.",,1,2026-11-27T14:55:33Z,2026-11-29T04:38:34+00:00
+https://github.com/sartorproj/sartor/pull/49,Cursor,VERIFIED,New and existing unit tests pass locally with my changes,,0,2026-11-27T15:57:38Z,2026-11-29T04:36:15+00:00
+https://github.com/Bad-Mango-Solutions/back-pocket-emulator/pull/830,Cursor,VERIFIED,"All tests pass, and dotnet build BackPocketEmulator.slnx -c Release -warnaserror is clean",,1,2026-11-27T19:27:14Z,2026-11-29T04:35:23+00:00
+https://github.com/endavis/infrafoundry/pull/1713,Claude Code,VERIFIED,All existing tests pass,,1,2026-11-27T19:59:33Z,2026-11-29T04:32:01+00:00
+https://github.com/vitali87/code-graph-rag/pull/3795,Claude Code,VERIFIED,"Unit tests pass (make test-parallel or uv run pytest -n auto -m ""not integration"")",,1,2026-11-27T19:59:49Z,2026-11-29T04:33:22+00:00
+https://github.com/perrinresearch/exonSeq/pull/1,Cursor,MISMATCH,All unit tests passing (31 tests):,test (3.1); test (3.9),0,2026-11-27T21:56:02Z,2026-11-29T04:35:57+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/6734,Cursor,VERIFIED,Unit tests pass,,0,2026-11-27T23:47:47Z,2026-11-29T04:35:35+00:00
+https://github.com/sinclapa/cooking-code/pull/17,Claude Code,VERIFIED,135 tests pass with 100% line coverage.,,1,2026-11-27T23:59:27Z,2026-11-29T04:33:32+00:00
+https://github.com/ducktors/arecibo/pull/111,Claude Code,VERIFIED,42 tests pass with Fastify 5.12.8 and with Fastify 4.29.1.,,1,2026-11-27T23:59:41Z,2026-11-29T04:33:29+00:00
+https://github.com/mlip3191/battleRoyale/pull/664,Claude Code,VERIFIED,Tests pass (npm run check),,0,2026-11-27T23:59:41Z,2026-11-29T04:33:28+00:00
