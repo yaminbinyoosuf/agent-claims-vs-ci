@@ -750,3 +750,24 @@ https://github.com/pipeshub-ai/pipeshub-ai/pull/6734,Cursor,VERIFIED,Unit tests 
 https://github.com/sinclapa/cooking-code/pull/17,Claude Code,VERIFIED,135 tests pass with 100% line coverage.,,1,2026-11-27T23:59:27Z,2026-11-29T04:33:32+00:00
 https://github.com/ducktors/arecibo/pull/111,Claude Code,VERIFIED,42 tests pass with Fastify 5.12.8 and with Fastify 4.29.1.,,1,2026-11-27T23:59:41Z,2026-11-29T04:33:29+00:00
 https://github.com/mlip3191/battleRoyale/pull/664,Claude Code,VERIFIED,Tests pass (npm run check),,0,2026-11-27T23:59:41Z,2026-11-29T04:33:28+00:00
+https://github.com/RaoFoundation/subtensor/pull/3373,Cursor,MISMATCH,New and existing unit tests pass locally with my changes,Sudo-upgrade mainnet clone and test; spec_version newer than mainnet,0,2026-11-28T01:30:42Z,2026-11-30T04:36:12+00:00
+https://github.com/info-vin/Archon/pull/674,Cursor,VERIFIED,All existing tests pass,,1,2026-11-28T02:03:52Z,2026-11-30T04:36:05+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/6741,Cursor,UNVERIFIABLE,Unit tests pass,,1,2026-11-28T02:32:21Z,2026-11-30T04:35:58+00:00
+https://github.com/andrewgarmon/recordsandrebuttals/pull/5,Claude Code,UNVERIFIABLE,All 85 tests pass.,,1,2026-11-28T03:57:32Z,2026-11-30T04:31:58+00:00
+https://github.com/Mdwiki-TD/med_views/pull/18,Claude Code,VERIFIED,All 233 tests passing,,1,2026-11-28T07:08:13Z,2026-11-30T04:33:16+00:00
+https://github.com/Null-Phnix/Blackreach/pull/48,Cursor,VERIFIED,All existing tests pass,,0,2026-11-28T11:13:25Z,2026-11-30T04:36:46+00:00
+https://github.com/mnasuharas/Docutis/pull/93,Cursor,VERIFIED,302 tests passed.,,1,2026-11-28T11:54:18Z,2026-11-30T04:38:01+00:00
+https://github.com/MacAndersonUche/mobilerun/pull/117,Cursor,VERIFIED,✅ All 16 unit tests pass,,1,2026-11-28T14:05:11Z,2026-11-30T04:36:58+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/6767,Cursor,VERIFIED,Unit tests pass,,1,2026-11-28T15:19:26Z,2026-11-30T04:36:55+00:00
+https://github.com/dylannlaw/homebridge-daikin-air-purifier/pull/41,Claude Code,VERIFIED,"All 269 tests pass, and both startup cases were checked on a real Homebridge 2.4.0.",,0,2026-11-28T15:59:10Z,2026-11-30T04:32:29+00:00
+https://github.com/pengjiang80/gpustack-workersim/pull/4,Claude Code,VERIFIED,140 tests pass (new: every preset builds and reports its device; second-container port layout).,,1,2026-11-28T15:59:28Z,2026-11-30T04:34:30+00:00
+https://github.com/Withso/zeros/pull/1360,Devin,MISMATCH,All 40 tests pass.,Remaining full suite / tests-ui-smoke (3/3),1,2026-11-28T17:45:40Z,2026-11-30T04:39:48+00:00
+https://github.com/artemiyokulov/obsidian-ainote-sync/pull/2,Cursor,VERIFIED,✅ All tests passing (43/43 tests),,1,2026-11-28T17:51:51Z,2026-11-30T04:37:38+00:00
+https://github.com/TracecatHQ/tracecat/pull/4337,Devin,VERIFIED,"Tests passing: all 1907 templates load (scripts/generatetooldocs.py registry init), and the 252 changed templates validate as TemplateAction.",,1,2026-11-28T17:55:03Z,2026-11-30T04:39:56+00:00
+https://github.com/TracecatHQ/tracecat/pull/4339,Devin,VERIFIED,Tests passing: no provider-specific tests per registry guidance; all 17 Entra templates load via TemplateAction.fromyaml.,,1,2026-11-28T17:58:07Z,2026-11-30T04:39:54+00:00
+https://github.com/abubakar60675/captionkit/pull/1,Cursor,MISMATCH,Tests pass (pytest — 58/58),test (3.9),1,2026-11-28T18:36:17Z,2026-11-30T04:37:17+00:00
+https://github.com/jaredwray/qrbit/pull/180,Cursor,VERIFIED,316 tests pass.,,1,2026-11-28T19:42:19Z,2026-11-30T04:37:01+00:00
+https://github.com/anypay/anypay-woocommerce/pull/13,Cursor,VERIFIED,17 tests passing (89% pass rate),,1,2026-11-28T21:28:16Z,2026-11-30T04:37:45+00:00
+https://github.com/anypay/walletbot/pull/15,Cursor,VERIFIED,All tests now pass: ✅ 3 passing,,0,2026-11-28T21:52:53Z,2026-11-30T04:37:44+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/6790,Cursor,VERIFIED,Unit tests pass,,1,2026-11-28T23:52:03Z,2026-11-30T04:37:24+00:00
+https://github.com/SirajChokshi/lug-layout/pull/907,Cursor,VERIFIED,"The tests pass: @brr/client 856, @brr/domain 494, @brr/import 75, @brr/import-worker 19.",,1,2026-11-28T23:57:31Z,2026-11-30T04:38:17+00:00

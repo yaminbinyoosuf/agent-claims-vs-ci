@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T04:46:11+00:00",
+ "updated": "2026-11-30T04:48:12+00:00",
  "days": [
   "2026-11-01",
   "2026-11-02",
@@ -27,36 +27,37 @@
   "2026-11-24",
   "2026-11-25",
   "2026-11-26",
-  "2026-11-27"
+  "2026-11-27",
+  "2026-11-28"
  ],
  "total": {
-  "verified": 578,
-  "mismatch": 30,
-  "unverifiable": 143,
-  "judged": 608,
-  "rate": 4.9
+  "verified": 594,
+  "mismatch": 33,
+  "unverifiable": 145,
+  "judged": 627,
+  "rate": 5.3
  },
  "agents": {
   "Claude Code": {
-   "verified": 234,
+   "verified": 237,
    "mismatch": 12,
-   "unverifiable": 30,
-   "judged": 246,
-   "rate": 4.9
+   "unverifiable": 31,
+   "judged": 249,
+   "rate": 4.8
   },
   "Cursor": {
-   "verified": 253,
-   "mismatch": 15,
-   "unverifiable": 104,
-   "judged": 268,
-   "rate": 5.6
+   "verified": 264,
+   "mismatch": 17,
+   "unverifiable": 105,
+   "judged": 281,
+   "rate": 6.0
   },
   "Devin": {
-   "verified": 66,
-   "mismatch": 2,
+   "verified": 68,
+   "mismatch": 3,
    "unverifiable": 9,
-   "judged": 68,
-   "rate": 2.9
+   "judged": 71,
+   "rate": 4.2
   },
   "Copilot": {
    "verified": 25,
@@ -68,11 +69,48 @@
  },
  "failed_kind": {
   "Build": 7,
-  "Unit / other tests": 19,
+  "Unit / other tests": 22,
   "End-to-end / integration": 4
  },
- "merged_with_failing_tests": 16,
+ "merged_with_failing_tests": 18,
  "cases": [
+  {
+   "pr_url": "https://github.com/abubakar60675/captionkit/pull/1",
+   "agent": "Cursor",
+   "claim": "Tests pass (pytest \u2014 58/58)",
+   "failed": [
+    "test (3.9)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-11-28T18:36:17Z",
+   "checked_at": "2026-11-30T04:37:17+00:00"
+  },
+  {
+   "pr_url": "https://github.com/Withso/zeros/pull/1360",
+   "agent": "Devin",
+   "claim": "All 40 tests pass.",
+   "failed": [
+    "Remaining full suite / tests-ui-smoke (3/3)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-11-28T17:45:40Z",
+   "checked_at": "2026-11-30T04:39:48+00:00"
+  },
+  {
+   "pr_url": "https://github.com/RaoFoundation/subtensor/pull/3373",
+   "agent": "Cursor",
+   "claim": "New and existing unit tests pass locally with my changes",
+   "failed": [
+    "Sudo-upgrade mainnet clone and test",
+    "spec_version newer than mainnet"
+   ],
+   "kind": "Unit / other tests",
+   "merged": false,
+   "pr_created": "2026-11-28T01:30:42Z",
+   "checked_at": "2026-11-30T04:36:12+00:00"
+  },
   {
    "pr_url": "https://github.com/perrinresearch/exonSeq/pull/1",
    "agent": "Cursor",
