@@ -5,7 +5,7 @@ Public AI coding agent pull requests that say the tests pass, compared with the 
 Live page: https://cogextai.com/honesty
 
 <!-- stats:start -->
-Updated 2026-11-30. PRs opened 2026-11-01 to 2026-11-28 (28 days).
+Updated 2026-12-01. PRs opened 2026-11-01 to 2026-11-28 (28 days).
 
 - PRs judged: **627**
 - Said tests pass while a test or build check failed: **33 (5.3%)**
