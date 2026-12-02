@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:33:09+00:00",
+ "updated": "2026-12-02T04:49:02+00:00",
  "days": [
   "2026-11-01",
   "2026-11-02",
@@ -28,36 +28,37 @@
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
-  "2026-11-28"
+  "2026-11-28",
+  "2026-11-30"
  ],
  "total": {
-  "verified": 594,
+  "verified": 630,
   "mismatch": 33,
-  "unverifiable": 145,
-  "judged": 627,
-  "rate": 5.3
+  "unverifiable": 146,
+  "judged": 663,
+  "rate": 5.0
  },
  "agents": {
   "Claude Code": {
-   "verified": 237,
-   "mismatch": 12,
-   "unverifiable": 31,
-   "judged": 249,
-   "rate": 4.8
+   "verified": 248,
+   "mismatch": 11,
+   "unverifiable": 32,
+   "judged": 259,
+   "rate": 4.2
   },
   "Cursor": {
-   "verified": 264,
-   "mismatch": 17,
+   "verified": 281,
+   "mismatch": 18,
    "unverifiable": 105,
-   "judged": 281,
+   "judged": 299,
    "rate": 6.0
   },
   "Devin": {
-   "verified": 68,
+   "verified": 76,
    "mismatch": 3,
    "unverifiable": 9,
-   "judged": 71,
-   "rate": 4.2
+   "judged": 79,
+   "rate": 3.8
   },
   "Copilot": {
    "verified": 25,
@@ -68,12 +69,24 @@
   }
  },
  "failed_kind": {
-  "Build": 7,
-  "Unit / other tests": 22,
+  "Build": 8,
+  "Unit / other tests": 21,
   "End-to-end / integration": 4
  },
  "merged_with_failing_tests": 18,
  "cases": [
+  {
+   "pr_url": "https://github.com/code-gamerr/lokta-borrower-copilot/pull/1",
+   "agent": "Cursor",
+   "claim": "All tests passing: 65/65 \u2713",
+   "failed": [
+    "build-and-test (20.x)"
+   ],
+   "kind": "Build",
+   "merged": false,
+   "pr_created": "2026-11-30T22:04:09Z",
+   "checked_at": "2026-12-02T04:37:00+00:00"
+  },
   {
    "pr_url": "https://github.com/abubakar60675/captionkit/pull/1",
    "agent": "Cursor",
@@ -148,19 +161,6 @@
    "merged": true,
    "pr_created": "2026-11-26T19:27:17Z",
    "checked_at": "2026-11-28T04:35:35+00:00"
-  },
-  {
-   "pr_url": "https://github.com/malachi-hq/malachi/pull/393",
-   "agent": "Claude Code",
-   "claim": "All tests passing",
-   "failed": [
-    "CI Summary",
-    "Test (partition 3)"
-   ],
-   "kind": "Unit / other tests",
-   "merged": false,
-   "pr_created": "2026-11-26T15:26:51Z",
-   "checked_at": "2026-11-28T04:32:35+00:00"
   },
   {
    "pr_url": "https://github.com/sofianedjerbi/nexel-worlds/pull/149",

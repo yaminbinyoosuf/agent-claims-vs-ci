@@ -723,7 +723,7 @@ https://github.com/sofianedjerbi/nexel-worlds/pull/149,Claude Code,MISMATCH,900 
 https://github.com/Null-Phnix/Blackreach/pull/46,Cursor,VERIFIED,All existing tests pass,,0,2026-11-26T11:11:00Z,2026-11-28T04:34:58+00:00
 https://github.com/rhysiboy-jpg/station/pull/14,Claude Code,VERIFIED,5 tests pass (npm test); npm run typecheck and npm run build pass.,,1,2026-11-26T11:59:32Z,2026-11-28T04:33:14+00:00
 https://github.com/COG-GTM/idempiere/pull/55,Devin,VERIFIED,New and existing unit tests pass locally with my changes,,0,2026-11-26T15:23:04Z,2026-11-28T04:38:19+00:00
-https://github.com/malachi-hq/malachi/pull/393,Claude Code,MISMATCH,All tests passing,CI Summary; Test (partition 3),0,2026-11-26T15:26:51Z,2026-11-28T04:32:35+00:00
+https://github.com/malachi-hq/malachi/pull/393,Claude Code,UNVERIFIABLE,All tests passing,,1,2026-11-26T15:26:51Z,2026-11-28T04:32:35+00:00
 https://github.com/seanmcadam/pi-dns-kernel/pull/1,Cursor,MISMATCH,All 16 test passed (10 passed in various crates + 5 passed in rfb + 1 passed in version),build-kernel; test-unit,1,2026-11-26T19:27:17Z,2026-11-28T04:35:35+00:00
 https://github.com/conn3xorg/conn3x/pull/1451,Claude Code,VERIFIED,Both tests passed.,,1,2026-11-26T19:56:17Z,2026-11-28T04:31:57+00:00
 https://github.com/gpillon/k4all/pull/113,Claude Code,VERIFIED,All tests passed.,,1,2026-11-26T23:58:32Z,2026-11-28T04:32:09+00:00
@@ -771,3 +771,40 @@ https://github.com/anypay/anypay-woocommerce/pull/13,Cursor,VERIFIED,17 tests pa
 https://github.com/anypay/walletbot/pull/15,Cursor,VERIFIED,All tests now pass: ✅ 3 passing,,0,2026-11-28T21:52:53Z,2026-11-30T04:37:44+00:00
 https://github.com/pipeshub-ai/pipeshub-ai/pull/6790,Cursor,VERIFIED,Unit tests pass,,1,2026-11-28T23:52:03Z,2026-11-30T04:37:24+00:00
 https://github.com/SirajChokshi/lug-layout/pull/907,Cursor,VERIFIED,"The tests pass: @brr/client 856, @brr/domain 494, @brr/import 75, @brr/import-worker 19.",,1,2026-11-28T23:57:31Z,2026-11-30T04:38:17+00:00
+https://github.com/laerad777/gjc-fleet/pull/113,Cursor,VERIFIED,"The test passes at 268ms on Linux and main's own CI is green, so this is spawn/teardown overhead on a slow runner, not a logic regression.",,1,2026-11-30T02:54:03Z,2026-12-02T04:35:28+00:00
+https://github.com/SirajChokshi/lug-layout/pull/924,Cursor,VERIFIED,The test passes.,,1,2026-11-30T03:41:36Z,2026-12-02T04:35:21+00:00
+https://github.com/pshouse/agent-srd-2024/pull/259,Claude Code,VERIFIED,The existing tests pass |,,1,2026-11-30T03:43:12Z,2026-12-02T04:32:47+00:00
+https://github.com/EliteaAI/EliteaUI/pull/1655,Claude Code,VERIFIED,103 tests pass across the affected folders.,,1,2026-11-30T03:58:50Z,2026-12-02T04:31:38+00:00
+https://github.com/DadaKhalandar26/enterprise_network_automation_framework/pull/1,Claude Code,VERIFIED,All 7 existing tests pass.,,1,2026-11-30T03:58:55Z,2026-12-02T04:31:35+00:00
+https://github.com/vaibhavarora14/sharedmoney-app/pull/565,Cursor,VERIFIED,All tests pass locally (npm test) — web + deno suites run below; full npm test also includes mobile config tests not required for this subtraction,,0,2026-11-30T05:41:18Z,2026-12-02T04:35:45+00:00
+https://github.com/KevinTCoughlin/minecraft-server/pull/138,Cursor,VERIFIED,"All tests pass: ./gradlew test (included in build), tests/server-health.sh, tests/scripts-portability.sh",,1,2026-11-30T07:16:21Z,2026-12-02T04:35:36+00:00
+https://github.com/TiltCheck-ME/tiltcheck-monorepo/pull/769,Cursor,VERIFIED,Tests pass locally (pnpm test),,0,2026-11-30T07:57:06Z,2026-12-02T04:37:07+00:00
+https://github.com/ztrans-apps/crm/pull/6,Cursor,VERIFIED,All existing tests pass (npm test unit + service: 415 passed),,0,2026-11-30T10:56:42Z,2026-12-02T04:35:51+00:00
+https://github.com/CR1MS0N-Operator/Lant3rn/pull/13,Devin,VERIFIED,"Unit tests pass (make test, including the new group match checks; also run under the CI ASan/UBSan flags)",,1,2026-11-30T11:06:22Z,2026-12-02T04:40:08+00:00
+https://github.com/CR1MS0N-Operator/Lant3rn/pull/14,Devin,VERIFIED,Unit tests pass,,1,2026-11-30T11:11:10Z,2026-12-02T04:40:04+00:00
+https://github.com/CR1MS0N-Operator/Lant3rn/pull/15,Devin,VERIFIED,Unit tests pass,,1,2026-11-30T11:12:12Z,2026-12-02T04:40:02+00:00
+https://github.com/mikbry/ui/pull/350,Claude Code,VERIFIED,"All tests passing (locally, outside the GPU-only lane noted above)",,1,2026-11-30T11:12:17Z,2026-12-02T04:33:03+00:00
+https://github.com/webex/webex-js-sdk/pull/5447,Claude Code,VERIFIED,All existing and new tests passed,,0,2026-11-30T11:39:12Z,2026-12-02T04:32:58+00:00
+https://github.com/MetaMask/metamask-mobile/pull/40832,Cursor,VERIFIED,Existing unit tests pass.,,1,2026-11-30T11:56:55Z,2026-12-02T04:37:20+00:00
+https://github.com/pukujan-lab-2/nyc-map-agent/pull/359,Claude Code,VERIFIED,"Unit tests pass (2,790 passed, 15 skipped).",,1,2026-11-30T11:59:48Z,2026-12-02T04:33:37+00:00
+https://github.com/ksmuvva/AI_Harness_Github_Copilot/pull/12,Claude Code,VERIFIED,219 tests pass.,,1,2026-11-30T11:59:49Z,2026-12-02T04:33:33+00:00
+https://github.com/mishpedraza/data-detective/pull/81,Devin,VERIFIED,Tests: 77 unit tests pass.,,1,2026-11-30T13:49:59Z,2026-12-02T04:39:18+00:00
+https://github.com/TracecatHQ/tracecat/pull/4347,Devin,VERIFIED,Tests passing (uv run pytest tests/unit/testagentcatalogloader.py tests/unit/testagentcatalogservice.py).,,1,2026-11-30T15:55:23Z,2026-12-02T04:40:11+00:00
+https://github.com/ActorRating/ActorRating/pull/10,Cursor,VERIFIED,All tests passing: 41/41 ✅,,1,2026-11-30T15:55:34Z,2026-12-02T04:36:43+00:00
+https://github.com/mishpedraza/data-detective/pull/84,Devin,VERIFIED,"78 unit tests pass (new assertions: headline, the four deeper leads, the four new DOIs, and 4.7% / 30% / 23%).",,0,2026-11-30T19:08:44Z,2026-12-02T04:40:37+00:00
+https://github.com/mishpedraza/data-detective/pull/85,Devin,VERIFIED,79 unit tests pass.,,0,2026-11-30T19:16:01Z,2026-12-02T04:40:34+00:00
+https://github.com/mishpedraza/data-detective/pull/86,Devin,VERIFIED,78 unit tests pass.,,0,2026-11-30T19:21:09Z,2026-12-02T04:40:32+00:00
+https://github.com/langfuse/langfuse/pull/21201,Cursor,VERIFIED,New and existing unit tests pass locally with my changes,,1,2026-11-30T19:50:11Z,2026-12-02T04:37:44+00:00
+https://github.com/endavis/bastproxy/pull/906,Claude Code,VERIFIED,All existing tests pass,,1,2026-11-30T19:59:04Z,2026-12-02T04:32:27+00:00
+https://github.com/bromigos-org/bromigOS/pull/260,Claude Code,VERIFIED,20 tests pass locally.,,1,2026-11-30T19:59:48Z,2026-12-02T04:33:54+00:00
+https://github.com/taskscape/AzureExplorer/pull/11,Claude Code,VERIFIED,"193 tests pass (15 new in RetryAndLoggingTests.cs), in three consecutive full runs.",,1,2026-11-30T19:59:53Z,2026-12-02T04:33:52+00:00
+https://github.com/code-gamerr/lokta-borrower-copilot/pull/1,Cursor,MISMATCH,All tests passing: 65/65 ✓,build-and-test (20.x),0,2026-11-30T22:04:09Z,2026-12-02T04:37:00+00:00
+https://github.com/code-gamerr/zoom-clone/pull/1,Cursor,VERIFIED,✓ 54 tests passed,,0,2026-11-30T22:16:24Z,2026-12-02T04:36:36+00:00
+https://github.com/code-gamerr/TruthLens/pull/1,Cursor,VERIFIED,✅ Tests pass: All 7 tests pass (security + auth),,0,2026-11-30T22:22:54Z,2026-12-02T04:36:32+00:00
+https://github.com/code-gamerr/SuperHacks-Hackathon/pull/1,Cursor,VERIFIED,All tests pass in CI: Verified in automated pipeline,,0,2026-11-30T22:24:26Z,2026-12-02T04:36:30+00:00
+https://github.com/code-gamerr/ShopKart/pull/1,Cursor,VERIFIED,✓ All tests passing (10/10),,0,2026-11-30T22:27:55Z,2026-12-02T04:36:52+00:00
+https://github.com/code-gamerr/Smart-Job-Tracker/pull/1,Cursor,VERIFIED,All tests passing ✅,,0,2026-11-30T22:50:50Z,2026-12-02T04:36:50+00:00
+https://github.com/code-gamerr/Online-game-search/pull/1,Cursor,VERIFIED,✅ All tests passing,,0,2026-11-30T22:53:04Z,2026-12-02T04:36:48+00:00
+https://github.com/MetaMask/metamask-design-system/pull/1758,Cursor,VERIFIED,All tests pass (yarn build && yarn test && yarn lint),,1,2026-11-30T23:06:24Z,2026-12-02T04:36:18+00:00
+https://github.com/Bad-Mango-Solutions/back-pocket-emulator/pull/851,Cursor,VERIFIED,All tests pass,,1,2026-11-30T23:37:58Z,2026-12-02T04:36:12+00:00
+https://github.com/bamchoh/tsukuraku/pull/271,Claude Code,VERIFIED,612 tests pass; the reviewers' lock and write measurements re-run.,,1,2026-11-30T23:59:48Z,2026-12-02T04:34:02+00:00
