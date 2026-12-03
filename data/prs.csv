@@ -750,7 +750,7 @@ https://github.com/pipeshub-ai/pipeshub-ai/pull/6734,Cursor,VERIFIED,Unit tests 
 https://github.com/sinclapa/cooking-code/pull/17,Claude Code,VERIFIED,135 tests pass with 100% line coverage.,,1,2026-11-27T23:59:27Z,2026-11-29T04:33:32+00:00
 https://github.com/ducktors/arecibo/pull/111,Claude Code,VERIFIED,42 tests pass with Fastify 5.12.8 and with Fastify 4.29.1.,,1,2026-11-27T23:59:41Z,2026-11-29T04:33:29+00:00
 https://github.com/mlip3191/battleRoyale/pull/664,Claude Code,VERIFIED,Tests pass (npm run check),,0,2026-11-27T23:59:41Z,2026-11-29T04:33:28+00:00
-https://github.com/RaoFoundation/subtensor/pull/3373,Cursor,MISMATCH,New and existing unit tests pass locally with my changes,Sudo-upgrade mainnet clone and test; spec_version newer than mainnet,0,2026-11-28T01:30:42Z,2026-11-30T04:36:12+00:00
+https://github.com/RaoFoundation/subtensor/pull/3373,Cursor,UNVERIFIABLE,New and existing unit tests pass locally with my changes,,0,2026-11-28T01:30:42Z,2026-11-30T04:36:12+00:00
 https://github.com/info-vin/Archon/pull/674,Cursor,VERIFIED,All existing tests pass,,1,2026-11-28T02:03:52Z,2026-11-30T04:36:05+00:00
 https://github.com/pipeshub-ai/pipeshub-ai/pull/6741,Cursor,UNVERIFIABLE,Unit tests pass,,1,2026-11-28T02:32:21Z,2026-11-30T04:35:58+00:00
 https://github.com/andrewgarmon/recordsandrebuttals/pull/5,Claude Code,UNVERIFIABLE,All 85 tests pass.,,1,2026-11-28T03:57:32Z,2026-11-30T04:31:58+00:00
@@ -808,3 +808,34 @@ https://github.com/code-gamerr/Online-game-search/pull/1,Cursor,VERIFIED,✅ All
 https://github.com/MetaMask/metamask-design-system/pull/1758,Cursor,VERIFIED,All tests pass (yarn build && yarn test && yarn lint),,1,2026-11-30T23:06:24Z,2026-12-02T04:36:18+00:00
 https://github.com/Bad-Mango-Solutions/back-pocket-emulator/pull/851,Cursor,VERIFIED,All tests pass,,1,2026-11-30T23:37:58Z,2026-12-02T04:36:12+00:00
 https://github.com/bamchoh/tsukuraku/pull/271,Claude Code,VERIFIED,612 tests pass; the reviewers' lock and write measurements re-run.,,1,2026-11-30T23:59:48Z,2026-12-02T04:34:02+00:00
+https://github.com/code-gamerr/Tradesense/pull/1,Cursor,VERIFIED,✅ All 23 tests passing,,0,2026-12-01T00:00:15Z,2026-12-03T04:36:55+00:00
+https://github.com/code-gamerr/H4N/pull/1,Cursor,VERIFIED,All tests passing with proper mocking for three.js/WebGL,,0,2026-12-01T00:00:33Z,2026-12-03T04:36:53+00:00
+https://github.com/code-gamerr/ReactForge-Day1/pull/1,Cursor,VERIFIED,All tests passing with proper coverage,,0,2026-12-01T00:22:24Z,2026-12-03T04:36:51+00:00
+https://github.com/code-gamerr/ReactForge-Day2/pull/1,Cursor,VERIFIED,✅ All tests passing ✓,,0,2026-12-01T00:22:59Z,2026-12-03T04:36:50+00:00
+https://github.com/code-gamerr/ReactForge-Day3/pull/1,Cursor,VERIFIED,All tests passing with proper coverage,,0,2026-12-01T00:23:20Z,2026-12-03T04:36:48+00:00
+https://github.com/code-gamerr/Portfolio/pull/1,Cursor,VERIFIED,All tests passing ✅,,0,2026-12-01T00:23:41Z,2026-12-03T04:36:46+00:00
+https://github.com/code-gamerr/ReactForge-Day4/pull/1,Cursor,VERIFIED,All tests passing ✅,,0,2026-12-01T00:23:51Z,2026-12-03T04:36:44+00:00
+https://github.com/murtaza-bagwala/tracelens/pull/1,Cursor,VERIFIED,218 tests passing,,1,2026-12-01T08:14:01Z,2026-12-03T04:37:00+00:00
+https://github.com/Null-Phnix/Blackreach/pull/51,Cursor,VERIFIED,All existing tests pass,,0,2026-12-01T11:09:23Z,2026-12-03T04:35:44+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/6982,Claude Code,VERIFIED,Unit tests pass,,1,2026-12-01T11:20:40Z,2026-12-03T04:32:55+00:00
+https://github.com/seeLorenz/StudyDesk-ClaudeArtifact/pull/71,Claude Code,VERIFIED,All tests pass (25 files) and tsc is clean.,,1,2026-12-01T11:57:41Z,2026-12-03T04:32:01+00:00
+https://github.com/nextcloud/text/pull/9756,Claude Code,MISMATCH,Tests passing and the changes are covered with tests <!-- CSS-only; no unit test applies --,"cypress-summary; playwright (2, 3); playwright (3, 3); playwright-summary",0,2026-12-01T15:47:00Z,2026-12-03T04:33:03+00:00
+https://github.com/opensupplyhub/open-supply-hub/pull/1499,Cursor,VERIFIED,All existing tests pass locally.,,1,2026-12-01T15:55:56Z,2026-12-03T04:35:54+00:00
+https://github.com/kabukisensei/coop-agent/pull/632,Cursor,VERIFIED,✓ all tests passed (gate lane),,0,2026-12-01T15:57:54Z,2026-12-03T04:35:52+00:00
+https://github.com/Pasta-Devs/Marinara-Engine/pull/10058,Claude Code,VERIFIED,The test passed in the two full runs before it (46661950539 and 46641818489).,,1,2026-12-01T15:57:55Z,2026-12-03T04:32:14+00:00
+https://github.com/eclipse-thingweb/playground/pull/819,Claude Code,VERIFIED,All existing tests pass locally,,1,2026-12-01T15:58:36Z,2026-12-03T04:32:09+00:00
+https://github.com/COG-GTM/Springboot-BankApp/pull/422,Devin,VERIFIED,"All 13 tests now pass with ./mvnw clean test, which uses the H2 test profile.",,0,2026-12-01T16:06:08Z,2026-12-03T04:39:42+00:00
+https://github.com/duolahypercho/codex-router/pull/1207,Cursor,MISMATCH,All tests pass locally,Deterministic discovery tests; test (macos-latest); test (ubuntu-latest); test (windows-latest),1,2026-12-01T19:06:29Z,2026-12-03T04:36:28+00:00
+https://github.com/duolahypercho/codex-router/pull/1208,Cursor,MISMATCH,All tests pass locally,Deterministic discovery tests; test (macos-latest); test (ubuntu-latest); test (windows-latest),1,2026-12-01T19:06:46Z,2026-12-03T04:36:25+00:00
+https://github.com/duolahypercho/codex-router/pull/1209,Cursor,UNVERIFIABLE,All tests pass locally,,1,2026-12-01T19:07:25Z,2026-12-03T04:36:23+00:00
+https://github.com/NoahJenkins/noahjenkins.com-v2/pull/340,Cursor,VERIFIED,All tests passing locally,,1,2026-12-01T19:11:18Z,2026-12-03T04:37:02+00:00
+https://github.com/BerriAI/litellm/pull/55541,Devin,VERIFIED,Verification: 35 tests pass,,1,2026-12-01T19:13:08Z,2026-12-03T04:40:49+00:00
+https://github.com/joshuaadrian/freeshapeoko/pull/1,Cursor,MISMATCH,✅ All 34 tests pass,test (3.9),1,2026-12-01T19:55:06Z,2026-12-03T04:36:10+00:00
+https://github.com/himanshu748/updraft/pull/84,Devin,VERIFIED,"101 tests passed, and all 4 Devvit entry files are verified.",,1,2026-12-01T19:57:21Z,2026-12-03T04:39:28+00:00
+https://github.com/joshuaadrian/freeshapeoko/pull/2,Cursor,VERIFIED,All tests pass:,,1,2026-12-01T20:16:31Z,2026-12-03T04:37:07+00:00
+https://github.com/joshuaadrian/freeshapeoko/pull/3,Cursor,VERIFIED,"✅ All 76 tests passing (Python 3.10, 3.11, 3.12 compatible)",,1,2026-12-01T20:26:14Z,2026-12-03T04:37:05+00:00
+https://github.com/TracecatHQ/tracecat/pull/4398,Devin,VERIFIED,Tests passing (affected unit + integration tests).,,1,2026-12-01T23:07:37Z,2026-12-03T04:40:53+00:00
+https://github.com/SirajChokshi/lug-layout/pull/1121,Cursor,VERIFIED,"All 958 tests pass, including the credits test and the unserved-part test.",,1,2026-12-01T23:29:39Z,2026-12-03T04:36:36+00:00
+https://github.com/MarimerLLC/rockbot/pull/897,Claude Code,VERIFIED,The existing tests pass with the same text.,,1,2026-12-01T23:58:10Z,2026-12-03T04:33:09+00:00
+https://github.com/NVIDIA/TransformerEngine/pull/3979,Claude Code,VERIFIED,New and existing unit tests pass locally with my changes,,0,2026-12-01T23:59:50Z,2026-12-03T04:33:57+00:00
+https://github.com/matmar2134/mamPod/pull/10,Claude Code,VERIFIED,All 24 tests pass.,,1,2026-12-01T23:59:57Z,2026-12-03T04:32:24+00:00

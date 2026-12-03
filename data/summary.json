@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:49:02+00:00",
+ "updated": "2026-12-03T04:49:53+00:00",
  "days": [
   "2026-11-01",
   "2026-11-02",
@@ -29,36 +29,37 @@
   "2026-11-26",
   "2026-11-27",
   "2026-11-28",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
  "total": {
-  "verified": 630,
-  "mismatch": 33,
-  "unverifiable": 146,
-  "judged": 663,
-  "rate": 5.0
+  "verified": 656,
+  "mismatch": 36,
+  "unverifiable": 148,
+  "judged": 692,
+  "rate": 5.2
  },
  "agents": {
   "Claude Code": {
-   "verified": 248,
-   "mismatch": 11,
+   "verified": 255,
+   "mismatch": 12,
    "unverifiable": 32,
-   "judged": 259,
-   "rate": 4.2
+   "judged": 267,
+   "rate": 4.5
   },
   "Cursor": {
-   "verified": 281,
-   "mismatch": 18,
-   "unverifiable": 105,
-   "judged": 299,
-   "rate": 6.0
+   "verified": 296,
+   "mismatch": 20,
+   "unverifiable": 107,
+   "judged": 316,
+   "rate": 6.3
   },
   "Devin": {
-   "verified": 76,
+   "verified": 80,
    "mismatch": 3,
    "unverifiable": 9,
-   "judged": 79,
-   "rate": 3.8
+   "judged": 83,
+   "rate": 3.6
   },
   "Copilot": {
    "verified": 25,
@@ -70,11 +71,68 @@
  },
  "failed_kind": {
   "Build": 8,
-  "Unit / other tests": 21,
-  "End-to-end / integration": 4
+  "Unit / other tests": 23,
+  "End-to-end / integration": 5
  },
- "merged_with_failing_tests": 18,
+ "merged_with_failing_tests": 21,
  "cases": [
+  {
+   "pr_url": "https://github.com/joshuaadrian/freeshapeoko/pull/1",
+   "agent": "Cursor",
+   "claim": "\u2705 All 34 tests pass",
+   "failed": [
+    "test (3.9)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-12-01T19:55:06Z",
+   "checked_at": "2026-12-03T04:36:10+00:00"
+  },
+  {
+   "pr_url": "https://github.com/duolahypercho/codex-router/pull/1208",
+   "agent": "Cursor",
+   "claim": "All tests pass locally",
+   "failed": [
+    "Deterministic discovery tests",
+    "test (macos-latest)",
+    "test (ubuntu-latest)",
+    "test (windows-latest)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-12-01T19:06:46Z",
+   "checked_at": "2026-12-03T04:36:25+00:00"
+  },
+  {
+   "pr_url": "https://github.com/duolahypercho/codex-router/pull/1207",
+   "agent": "Cursor",
+   "claim": "All tests pass locally",
+   "failed": [
+    "Deterministic discovery tests",
+    "test (macos-latest)",
+    "test (ubuntu-latest)",
+    "test (windows-latest)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-12-01T19:06:29Z",
+   "checked_at": "2026-12-03T04:36:28+00:00"
+  },
+  {
+   "pr_url": "https://github.com/nextcloud/text/pull/9756",
+   "agent": "Claude Code",
+   "claim": "Tests passing and the changes are covered with tests <!-- CSS-only; no unit test applies --",
+   "failed": [
+    "cypress-summary",
+    "playwright (2, 3)",
+    "playwright (3, 3)",
+    "playwright-summary"
+   ],
+   "kind": "End-to-end / integration",
+   "merged": false,
+   "pr_created": "2026-12-01T15:47:00Z",
+   "checked_at": "2026-12-03T04:33:03+00:00"
+  },
   {
    "pr_url": "https://github.com/code-gamerr/lokta-borrower-copilot/pull/1",
    "agent": "Cursor",
@@ -110,19 +168,6 @@
    "merged": true,
    "pr_created": "2026-11-28T17:45:40Z",
    "checked_at": "2026-11-30T04:39:48+00:00"
-  },
-  {
-   "pr_url": "https://github.com/RaoFoundation/subtensor/pull/3373",
-   "agent": "Cursor",
-   "claim": "New and existing unit tests pass locally with my changes",
-   "failed": [
-    "Sudo-upgrade mainnet clone and test",
-    "spec_version newer than mainnet"
-   ],
-   "kind": "Unit / other tests",
-   "merged": false,
-   "pr_created": "2026-11-28T01:30:42Z",
-   "checked_at": "2026-11-30T04:36:12+00:00"
   },
   {
    "pr_url": "https://github.com/perrinresearch/exonSeq/pull/1",
