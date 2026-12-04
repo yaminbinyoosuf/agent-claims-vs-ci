@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:49:53+00:00",
+ "updated": "2026-12-04T04:49:22+00:00",
  "days": [
   "2026-11-01",
   "2026-11-02",
@@ -30,36 +30,37 @@
   "2026-11-27",
   "2026-11-28",
   "2026-11-30",
-  "2026-12-01"
+  "2026-12-01",
+  "2026-12-02"
  ],
  "total": {
-  "verified": 656,
-  "mismatch": 36,
+  "verified": 681,
+  "mismatch": 37,
   "unverifiable": 148,
-  "judged": 692,
+  "judged": 718,
   "rate": 5.2
  },
  "agents": {
   "Claude Code": {
-   "verified": 255,
+   "verified": 267,
    "mismatch": 12,
    "unverifiable": 32,
-   "judged": 267,
-   "rate": 4.5
+   "judged": 279,
+   "rate": 4.3
   },
   "Cursor": {
-   "verified": 296,
-   "mismatch": 20,
+   "verified": 305,
+   "mismatch": 21,
    "unverifiable": 107,
-   "judged": 316,
-   "rate": 6.3
+   "judged": 326,
+   "rate": 6.4
   },
   "Devin": {
-   "verified": 80,
+   "verified": 84,
    "mismatch": 3,
    "unverifiable": 9,
-   "judged": 83,
-   "rate": 3.6
+   "judged": 87,
+   "rate": 3.4
   },
   "Copilot": {
    "verified": 25,
@@ -71,11 +72,24 @@
  },
  "failed_kind": {
   "Build": 8,
-  "Unit / other tests": 23,
+  "Unit / other tests": 24,
   "End-to-end / integration": 5
  },
- "merged_with_failing_tests": 21,
+ "merged_with_failing_tests": 22,
  "cases": [
+  {
+   "pr_url": "https://github.com/darashkevich/runspecimen/pull/94",
+   "agent": "Cursor",
+   "claim": "All existing tests pass (1004+ tests)",
+   "failed": [
+    "release-check (macos-latest, 3.11)",
+    "release-check (macos-latest, 3.14)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-12-02T11:25:08Z",
+   "checked_at": "2026-12-04T04:35:43+00:00"
+  },
   {
    "pr_url": "https://github.com/joshuaadrian/freeshapeoko/pull/1",
    "agent": "Cursor",

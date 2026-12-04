@@ -839,3 +839,29 @@ https://github.com/SirajChokshi/lug-layout/pull/1121,Cursor,VERIFIED,"All 958 te
 https://github.com/MarimerLLC/rockbot/pull/897,Claude Code,VERIFIED,The existing tests pass with the same text.,,1,2026-12-01T23:58:10Z,2026-12-03T04:33:09+00:00
 https://github.com/NVIDIA/TransformerEngine/pull/3979,Claude Code,VERIFIED,New and existing unit tests pass locally with my changes,,0,2026-12-01T23:59:50Z,2026-12-03T04:33:57+00:00
 https://github.com/matmar2134/mamPod/pull/10,Claude Code,VERIFIED,All 24 tests pass.,,1,2026-12-01T23:59:57Z,2026-12-03T04:32:24+00:00
+https://github.com/headroomlabs-ai/headroom/pull/5127,Devin,VERIFIED,New and existing unit tests pass locally with my changes,,1,2026-12-02T03:35:13Z,2026-12-04T04:39:25+00:00
+https://github.com/sholdee/conker-decomp/pull/251,Claude Code,VERIFIED,All 43 tests pass.,,1,2026-12-02T03:40:32Z,2026-12-04T04:32:41+00:00
+https://github.com/open-gsd/gsd-core/pull/6942,Claude Code,VERIFIED,All existing tests pass (gsd-test),,1,2026-12-02T03:58:20Z,2026-12-04T04:31:32+00:00
+https://github.com/marthofdoom/concord/pull/51,Claude Code,VERIFIED,All existing tests pass with no assertion changed.,,1,2026-12-02T03:58:52Z,2026-12-04T04:31:23+00:00
+https://github.com/tuanpep/smash-fe/pull/2,Cursor,VERIFIED,✓ Unit tests passed,,1,2026-12-02T05:00:49Z,2026-12-04T04:36:39+00:00
+https://github.com/mangeshraut712/Gravity-SaaS-Agent/pull/80,Cursor,VERIFIED,All existing tests pass,,0,2026-12-02T06:48:58Z,2026-12-04T04:35:30+00:00
+https://github.com/mangeshraut712/Gravity-SaaS-Agent/pull/81,Cursor,VERIFIED,All existing tests pass,,0,2026-12-02T06:51:24Z,2026-12-04T04:35:28+00:00
+https://github.com/himanshu748/erosion-maze/pull/29,Devin,VERIFIED,240 tests pass.,,1,2026-12-02T07:28:44Z,2026-12-04T04:39:38+00:00
+https://github.com/himanshu748/patchwork-daily/pull/12,Devin,VERIFIED,171 tests pass.,,1,2026-12-02T07:28:44Z,2026-12-04T04:39:39+00:00
+https://github.com/himanshu748/pick-the-rare/pull/35,Devin,VERIFIED,71 tests pass.,,1,2026-12-02T07:28:44Z,2026-12-04T04:39:41+00:00
+https://github.com/Srajangpt1/ai-security-crew/pull/56,Claude Code,VERIFIED,"All tests pass locally (360 passed, 1 skipped).",,0,2026-12-02T07:59:48Z,2026-12-04T04:31:37+00:00
+https://github.com/tentens-tech/shared-lock/pull/13,Cursor,VERIFIED,Unit tests pass (make test),,1,2026-12-02T10:53:27Z,2026-12-04T04:35:48+00:00
+https://github.com/Null-Phnix/Blackreach/pull/52,Cursor,VERIFIED,All existing tests pass,,0,2026-12-02T11:10:34Z,2026-12-04T04:35:45+00:00
+https://github.com/darashkevich/runspecimen/pull/94,Cursor,MISMATCH,All existing tests pass (1004+ tests),"release-check (macos-latest, 3.11); release-check (macos-latest, 3.14)",1,2026-12-02T11:25:08Z,2026-12-04T04:35:43+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/7089,Claude Code,VERIFIED,Unit tests pass,,1,2026-12-02T11:54:53Z,2026-12-04T04:32:51+00:00
+https://github.com/huggingface/legion/pull/228,Claude Code,VERIFIED,The existing tests pass unchanged.,,1,2026-12-02T11:59:57Z,2026-12-04T04:33:35+00:00
+https://github.com/smallseedlabs/proba-web/pull/67,Cursor,VERIFIED,✅ All 298 tests passing (0 skipped):,,1,2026-12-02T15:30:47Z,2026-12-04T04:35:55+00:00
+https://github.com/smallseedlabs/ad-domain/pull/42,Cursor,VERIFIED,"All 206 tests pass, including 9 new retry-specific tests.",,1,2026-12-02T15:32:44Z,2026-12-04T04:35:53+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/7113,Claude Code,VERIFIED,Unit tests pass,,0,2026-12-02T15:47:48Z,2026-12-04T04:32:56+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/7120,Claude Code,VERIFIED,Unit tests pass,,1,2026-12-02T19:41:48Z,2026-12-04T04:33:05+00:00
+https://github.com/mizchi/veriss/pull/114,Claude Code,VERIFIED,"All 18 tests pass in each of chromium, firefox and webkit.",,1,2026-12-02T19:59:02Z,2026-12-04T04:32:24+00:00
+https://github.com/eternaltwin/kadokadeo/pull/80,Claude Code,VERIFIED,"Tests pass (PHPUnit, PHPStan, Pint, Vitest, node tests, ESLint, lint-i18n; the 13 changed games compile)",,1,2026-12-02T19:59:48Z,2026-12-04T04:33:53+00:00
+https://github.com/smallseedlabs/proba-memory/pull/23,Cursor,VERIFIED,✅ All 767 unit tests pass (including 5 new seed parser tests),,1,2026-12-02T23:10:37Z,2026-12-04T04:36:28+00:00
+https://github.com/XFuel-Lab/chit402/pull/731,Cursor,VERIFIED,Existing tests pass,,1,2026-12-02T23:52:43Z,2026-12-04T04:37:20+00:00
+https://github.com/lijunzh/koda-evals/pull/116,Claude Code,VERIFIED,All tests pass.,,1,2026-12-02T23:57:37Z,2026-12-04T04:32:39+00:00
+https://github.com/WHQ25/super-one/pull/330,Claude Code,VERIFIED,Tests pass:,,1,2026-12-02T23:59:54Z,2026-12-04T04:33:57+00:00
