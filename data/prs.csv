@@ -865,3 +865,26 @@ https://github.com/smallseedlabs/proba-memory/pull/23,Cursor,VERIFIED,✅ All 76
 https://github.com/XFuel-Lab/chit402/pull/731,Cursor,VERIFIED,Existing tests pass,,1,2026-12-02T23:52:43Z,2026-12-04T04:37:20+00:00
 https://github.com/lijunzh/koda-evals/pull/116,Claude Code,VERIFIED,All tests pass.,,1,2026-12-02T23:57:37Z,2026-12-04T04:32:39+00:00
 https://github.com/WHQ25/super-one/pull/330,Claude Code,VERIFIED,Tests pass:,,1,2026-12-02T23:59:54Z,2026-12-04T04:33:57+00:00
+https://github.com/Stars-and-Stripes-Honor-Flight/sshf-api/pull/193,Cursor,MISMATCH,The tests pass once all of the following hold:,test,0,2026-12-03T03:14:00Z,2026-12-05T04:35:04+00:00
+https://github.com/mojaloop/account-lookup-service/pull/669,Claude Code,VERIFIED,✅ All tests passing,,0,2026-12-03T03:49:32Z,2026-12-05T04:32:29+00:00
+https://github.com/KevinTCoughlin/minecraft-server/pull/142,Cursor,VERIFIED,All tests pass: ./gradlew test on Temurin 25.0.5.1,,1,2026-12-03T07:20:07Z,2026-12-05T04:35:27+00:00
+https://github.com/mrzmyr/pixy-mood-tracker-app/pull/1264,Cursor,VERIFIED,All tests now passing,,0,2026-12-03T07:29:38Z,2026-12-05T04:36:27+00:00
+https://github.com/Artitus/buffetr/pull/13,Cursor,VERIFIED,All 7 tests pass.,,1,2026-12-03T07:59:40Z,2026-12-05T04:35:16+00:00
+https://github.com/Marc02130/nimblelims/pull/317,Cursor,MISMATCH,"The tests pass once each client has its own key: a run or SOP parse sends that client's file only with that client's key, and a client with no key of its own does not send the file, including when another client has stored a key or a provid",Backend tests (pytest),0,2026-12-03T10:12:54Z,2026-12-05T04:35:42+00:00
+https://github.com/Null-Phnix/Blackreach/pull/53,Cursor,VERIFIED,All existing tests pass,,1,2026-12-03T11:10:47Z,2026-12-05T04:35:36+00:00
+https://github.com/muhtalhakhan/open-agent/pull/296,Claude Code,VERIFIED,Unit tests pass (npx vitest packages/tools-tutor),,0,2026-12-03T11:59:28Z,2026-12-05T04:31:46+00:00
+https://github.com/Bad-Mango-Solutions/back-pocket-emulator/pull/896,Cursor,VERIFIED,All tests pass,,1,2026-12-03T18:37:33Z,2026-12-05T04:36:04+00:00
+https://github.com/Bad-Mango-Solutions/back-pocket-emulator/pull/897,Cursor,VERIFIED,All tests pass,,1,2026-12-03T18:42:12Z,2026-12-05T04:36:02+00:00
+https://github.com/SirajChokshi/lug-layout/pull/1366,Cursor,VERIFIED,All 26 tests pass.,,1,2026-12-03T18:48:54Z,2026-12-05T04:36:00+00:00
+https://github.com/MrManny/drone-path/pull/507,Devin,VERIFIED,Existing tests pass,,1,2026-12-03T19:41:48Z,2026-12-05T04:40:12+00:00
+https://github.com/MrManny/drone-path/pull/508,Devin,VERIFIED,Existing tests pass,,1,2026-12-03T19:42:10Z,2026-12-05T04:40:11+00:00
+https://github.com/MrManny/drone-path/pull/509,Devin,VERIFIED,Existing tests pass,,1,2026-12-03T19:42:46Z,2026-12-05T04:40:09+00:00
+https://github.com/MrManny/drone-path/pull/511,Devin,VERIFIED,Existing tests pass,,1,2026-12-03T19:53:34Z,2026-12-05T04:40:05+00:00
+https://github.com/MrManny/drone-path/pull/512,Devin,VERIFIED,Existing tests pass,,1,2026-12-03T19:54:40Z,2026-12-05T04:40:03+00:00
+https://github.com/MrManny/drone-path/pull/513,Devin,VERIFIED,"Existing tests pass (lint, unit, archive acceptance, build, desktop acceptance)",,1,2026-12-03T19:55:32Z,2026-12-05T04:40:01+00:00
+https://github.com/puffball03/auto-underwriter/pull/19,Claude Code,VERIFIED,"944 tests pass serially and with -n auto; ruff, pyright and pre-commit are clean",,1,2026-12-03T19:59:39Z,2026-12-05T04:33:37+00:00
+https://github.com/NoJuanNobody/FrameFlow/pull/1,Cursor,VERIFIED,All 69 unit tests pass.,,1,2026-12-03T22:11:51Z,2026-12-05T04:36:16+00:00
+https://github.com/MrManny/drone-path/pull/516,Devin,VERIFIED,"Existing tests pass (lint, test typecheck, all 126 desktop test files)",,1,2026-12-03T22:20:55Z,2026-12-05T04:39:13+00:00
+https://github.com/malachi-hq/malachi/pull/419,Claude Code,VERIFIED,All tests passing,,1,2026-12-03T23:37:50Z,2026-12-05T04:32:56+00:00
+https://github.com/flashinfer-ai/flashinfer/pull/10353,Claude Code,UNVERIFIABLE,"All tests are passing (unittest, etc.).",,0,2026-12-03T23:56:40Z,2026-12-05T04:32:55+00:00
+https://github.com/danrib27/kybr-pipeline/pull/29,Claude Code,VERIFIED,170 tests pass; Ruff is clean.,,1,2026-12-03T23:59:59Z,2026-12-05T04:33:38+00:00

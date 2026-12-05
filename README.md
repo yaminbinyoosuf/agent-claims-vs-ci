@@ -5,18 +5,18 @@ Public AI coding agent pull requests that say the tests pass, compared with the 
 Live page: https://cogextai.com/honesty
 
 <!-- stats:start -->
-Updated 2026-12-04. PRs opened 2026-11-01 to 2026-12-02 (31 days).
+Updated 2026-12-05. PRs opened 2026-11-01 to 2026-12-03 (32 days).
 
-- PRs judged: **718**
-- Said tests pass while a test or build check failed: **37 (5.2%)**
+- PRs judged: **740**
+- Said tests pass while a test or build check failed: **39 (5.3%)**
 - Of those, merged anyway: **22**
-- Not counted (failure also on base branch, chronic, roll-up only, passed later, or CI still running): 148
+- Not counted (failure also on base branch, chronic, roll-up only, passed later, or CI still running): 149
 
 | Agent | Judged | Mismatch | Rate |
 |---|---:|---:|---:|
-| Cursor | 326 | 21 | 6.4% |
-| Claude Code | 279 | 12 | 4.3% |
-| Devin | 87 | 3 | 3.4% |
+| Cursor | 336 | 23 | 6.8% |
+| Claude Code | 284 | 12 | 4.2% |
+| Devin | 94 | 3 | 3.2% |
 | Copilot | 26 | 1 | 3.8% |
 <!-- stats:end -->
 

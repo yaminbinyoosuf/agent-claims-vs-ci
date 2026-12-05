@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:49:22+00:00",
+ "updated": "2026-12-05T04:48:57+00:00",
  "days": [
   "2026-11-01",
   "2026-11-02",
@@ -31,36 +31,37 @@
   "2026-11-28",
   "2026-11-30",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "total": {
-  "verified": 681,
-  "mismatch": 37,
-  "unverifiable": 148,
-  "judged": 718,
-  "rate": 5.2
+  "verified": 701,
+  "mismatch": 39,
+  "unverifiable": 149,
+  "judged": 740,
+  "rate": 5.3
  },
  "agents": {
   "Claude Code": {
-   "verified": 267,
+   "verified": 272,
    "mismatch": 12,
-   "unverifiable": 32,
-   "judged": 279,
-   "rate": 4.3
+   "unverifiable": 33,
+   "judged": 284,
+   "rate": 4.2
   },
   "Cursor": {
-   "verified": 305,
-   "mismatch": 21,
+   "verified": 313,
+   "mismatch": 23,
    "unverifiable": 107,
-   "judged": 326,
-   "rate": 6.4
+   "judged": 336,
+   "rate": 6.8
   },
   "Devin": {
-   "verified": 84,
+   "verified": 91,
    "mismatch": 3,
    "unverifiable": 9,
-   "judged": 87,
-   "rate": 3.4
+   "judged": 94,
+   "rate": 3.2
   },
   "Copilot": {
    "verified": 25,
@@ -72,11 +73,35 @@
  },
  "failed_kind": {
   "Build": 8,
-  "Unit / other tests": 24,
+  "Unit / other tests": 26,
   "End-to-end / integration": 5
  },
  "merged_with_failing_tests": 22,
  "cases": [
+  {
+   "pr_url": "https://github.com/Marc02130/nimblelims/pull/317",
+   "agent": "Cursor",
+   "claim": "The tests pass once each client has its own key: a run or SOP parse sends that client's file only with that client's key, and a client with no key of its own does not send the file, including when another client has stored a key or a provid",
+   "failed": [
+    "Backend tests (pytest)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": false,
+   "pr_created": "2026-12-03T10:12:54Z",
+   "checked_at": "2026-12-05T04:35:42+00:00"
+  },
+  {
+   "pr_url": "https://github.com/Stars-and-Stripes-Honor-Flight/sshf-api/pull/193",
+   "agent": "Cursor",
+   "claim": "The tests pass once all of the following hold:",
+   "failed": [
+    "test"
+   ],
+   "kind": "Unit / other tests",
+   "merged": false,
+   "pr_created": "2026-12-03T03:14:00Z",
+   "checked_at": "2026-12-05T04:35:04+00:00"
+  },
   {
    "pr_url": "https://github.com/darashkevich/runspecimen/pull/94",
    "agent": "Cursor",
