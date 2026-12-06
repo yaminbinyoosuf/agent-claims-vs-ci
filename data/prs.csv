@@ -888,3 +888,40 @@ https://github.com/MrManny/drone-path/pull/516,Devin,VERIFIED,"Existing tests pa
 https://github.com/malachi-hq/malachi/pull/419,Claude Code,VERIFIED,All tests passing,,1,2026-12-03T23:37:50Z,2026-12-05T04:32:56+00:00
 https://github.com/flashinfer-ai/flashinfer/pull/10353,Claude Code,UNVERIFIABLE,"All tests are passing (unittest, etc.).",,0,2026-12-03T23:56:40Z,2026-12-05T04:32:55+00:00
 https://github.com/danrib27/kybr-pipeline/pull/29,Claude Code,VERIFIED,170 tests pass; Ruff is clean.,,1,2026-12-03T23:59:59Z,2026-12-05T04:33:38+00:00
+https://github.com/4zhmv6zvj2-afk/grokbot-essay-writer/pull/188,Cursor,VERIFIED,"35 tests pass (9 in the short id file, 26 in the save scope file).",,1,2026-12-04T03:57:48Z,2026-12-06T04:36:57+00:00
+https://github.com/quadseven/wow-overseer/pull/3686,Claude Code,VERIFIED,All 8 tests pass.,,1,2026-12-04T03:58:56Z,2026-12-06T04:32:11+00:00
+https://github.com/TechCodeCrafter/HintAI/pull/113,Cursor,UNVERIFIABLE,All tests pass (1402/1402),,1,2026-12-04T03:58:59Z,2026-12-06T04:35:30+00:00
+https://github.com/ankitmehtame/quota-dashboard/pull/119,Claude Code,VERIFIED,All 493 tests pass with npm test.,,1,2026-12-04T03:59:38Z,2026-12-06T04:32:10+00:00
+https://github.com/MrManny/drone-path/pull/539,Devin,VERIFIED,Existing tests pass,,1,2026-12-04T07:34:43Z,2026-12-06T04:39:36+00:00
+https://github.com/MrManny/drone-path/pull/540,Devin,VERIFIED,Existing tests pass,,1,2026-12-04T07:35:11Z,2026-12-06T04:39:33+00:00
+https://github.com/MrManny/drone-path/pull/541,Devin,VERIFIED,Existing tests pass,,1,2026-12-04T07:35:51Z,2026-12-06T04:39:31+00:00
+https://github.com/MrManny/drone-path/pull/542,Devin,VERIFIED,Existing tests pass,,1,2026-12-04T07:37:20Z,2026-12-06T04:39:30+00:00
+https://github.com/MrManny/drone-path/pull/543,Devin,VERIFIED,Existing tests pass,,1,2026-12-04T07:46:22Z,2026-12-06T04:39:28+00:00
+https://github.com/MrManny/drone-path/pull/544,Devin,VERIFIED,Existing tests pass,,1,2026-12-04T07:46:54Z,2026-12-06T04:39:27+00:00
+https://github.com/MrManny/drone-path/pull/545,Devin,VERIFIED,Existing tests pass,,1,2026-12-04T07:47:30Z,2026-12-06T04:39:25+00:00
+https://github.com/MrManny/drone-path/pull/546,Devin,VERIFIED,Existing tests pass,,1,2026-12-04T07:47:42Z,2026-12-06T04:39:23+00:00
+https://github.com/MrManny/drone-path/pull/547,Devin,VERIFIED,Existing tests pass,,1,2026-12-04T07:47:58Z,2026-12-06T04:39:22+00:00
+https://github.com/MrManny/drone-path/pull/548,Devin,VERIFIED,Existing tests pass,,1,2026-12-04T07:48:37Z,2026-12-06T04:39:20+00:00
+https://github.com/MrManny/drone-path/pull/549,Devin,VERIFIED,Existing tests pass,,1,2026-12-04T07:49:53Z,2026-12-06T04:38:41+00:00
+https://github.com/MrManny/drone-path/pull/550,Devin,VERIFIED,Existing tests pass,,1,2026-12-04T07:50:06Z,2026-12-06T04:39:19+00:00
+https://github.com/sagarkhalasi-tech/agentic-qa-demo/pull/1,Cursor,VERIFIED,All tests passing (77 total across all suites),,1,2026-12-04T09:45:27Z,2026-12-06T04:36:49+00:00
+https://github.com/Null-Phnix/Blackreach/pull/54,Cursor,VERIFIED,All existing tests pass,,1,2026-12-04T11:11:24Z,2026-12-06T04:36:04+00:00
+https://github.com/MrManny/drone-path/pull/555,Devin,VERIFIED,Existing tests pass,,1,2026-12-04T11:23:53Z,2026-12-06T04:39:43+00:00
+https://github.com/MrManny/drone-path/pull/556,Devin,VERIFIED,Existing tests pass,,1,2026-12-04T11:24:43Z,2026-12-06T04:39:42+00:00
+https://github.com/MrManny/drone-path/pull/557,Devin,VERIFIED,Existing tests pass,,1,2026-12-04T11:29:43Z,2026-12-06T04:39:40+00:00
+https://github.com/greyhoundforty/DungeonDots/pull/6,Claude Code,VERIFIED,21 unit tests pass (7 new bomb tests),,1,2026-12-04T11:59:35Z,2026-12-06T04:34:00+00:00
+https://github.com/romcal/romcal/pull/1287,Claude Code,VERIFIED,All 386 tests pass.,,0,2026-12-04T11:59:50Z,2026-12-06T04:32:31+00:00
+https://github.com/XFuel-Lab/chit402/pull/738,Cursor,VERIFIED,Existing tests pass,,1,2026-12-04T14:56:18Z,2026-12-06T04:36:51+00:00
+https://github.com/MrManny/drone-path/pull/565,Devin,VERIFIED,Existing tests pass,,0,2026-12-04T15:01:11Z,2026-12-06T04:39:54+00:00
+https://github.com/MrManny/drone-path/pull/566,Devin,VERIFIED,Existing tests pass,,1,2026-12-04T15:02:00Z,2026-12-06T04:39:52+00:00
+https://github.com/MrManny/drone-path/pull/567,Devin,VERIFIED,Existing tests pass,,1,2026-12-04T15:11:50Z,2026-12-06T04:39:51+00:00
+https://github.com/GladysAssistant/Gladys/pull/3489,Cursor,VERIFIED,Tests pass: Cypress spec of the chat added and passing; no server change,,1,2026-12-04T15:49:59Z,2026-12-06T04:37:20+00:00
+https://github.com/spizeck/SFPCA/pull/335,Devin,VERIFIED,All tests pass,,1,2026-12-04T17:35:59Z,2026-12-06T04:39:06+00:00
+https://github.com/ThePlenkov/bro/pull/1630,Devin,VERIFIED,All existing tests pass,,0,2026-12-04T17:48:41Z,2026-12-06T04:39:05+00:00
+https://github.com/spizeck/SFPCA/pull/336,Devin,VERIFIED,All tests pass,,1,2026-12-04T18:02:46Z,2026-12-06T04:39:03+00:00
+https://github.com/lightspeedwp/ThisOneTimeOnAcidCom/pull/757,Claude Code,VERIFIED,✅ All 1605 tests passing (20 e2e + 1585 unit),,0,2026-12-04T19:44:37Z,2026-12-06T04:33:31+00:00
+https://github.com/gchristov/everlog-kotlin-multiplatform/pull/473,Claude Code,VERIFIED,"All unit tests pass, the debug build assembles and the instrumented tests compile.",,1,2026-12-04T19:59:01Z,2026-12-06T04:32:53+00:00
+https://github.com/musescore/MuseScore/pull/35922,Claude Code,VERIFIED,The unit tests passed file paths around as muse::String.,,1,2026-12-04T19:59:43Z,2026-12-06T04:34:16+00:00
+https://github.com/cmarcoin/le-bon-modele/pull/38,Cursor,VERIFIED,All tests pass,,1,2026-12-04T23:02:52Z,2026-12-06T04:36:34+00:00
+https://github.com/DCForever/AI-Destiny-2-Build-Creator/pull/86,Cursor,VERIFIED,All tests passed!,,1,2026-12-04T23:06:22Z,2026-12-06T04:36:31+00:00
+https://github.com/niklas389/romm-sync/pull/4,Claude Code,VERIFIED,All 37 tests pass locally (offscreen).,,1,2026-12-04T23:58:59Z,2026-12-06T04:33:02+00:00
