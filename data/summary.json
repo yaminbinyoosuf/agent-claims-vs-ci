@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T04:48:51+00:00",
+ "updated": "2026-12-07T04:50:03+00:00",
  "days": [
   "2026-11-01",
   "2026-11-02",
@@ -33,36 +33,37 @@
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ],
  "total": {
-  "verified": 737,
-  "mismatch": 39,
+  "verified": 759,
+  "mismatch": 41,
   "unverifiable": 150,
-  "judged": 776,
-  "rate": 5.0
+  "judged": 800,
+  "rate": 5.1
  },
  "agents": {
   "Claude Code": {
-   "verified": 280,
+   "verified": 285,
    "mismatch": 12,
    "unverifiable": 33,
-   "judged": 292,
-   "rate": 4.1
+   "judged": 297,
+   "rate": 4.0
   },
   "Cursor": {
-   "verified": 320,
-   "mismatch": 23,
+   "verified": 327,
+   "mismatch": 25,
    "unverifiable": 108,
-   "judged": 343,
-   "rate": 6.7
+   "judged": 352,
+   "rate": 7.1
   },
   "Devin": {
-   "verified": 112,
+   "verified": 122,
    "mismatch": 3,
    "unverifiable": 9,
-   "judged": 115,
-   "rate": 2.6
+   "judged": 125,
+   "rate": 2.4
   },
   "Copilot": {
    "verified": 25,
@@ -74,11 +75,35 @@
  },
  "failed_kind": {
   "Build": 8,
-  "Unit / other tests": 26,
+  "Unit / other tests": 28,
   "End-to-end / integration": 5
  },
- "merged_with_failing_tests": 22,
+ "merged_with_failing_tests": 23,
  "cases": [
+  {
+   "pr_url": "https://github.com/AaravPilania/Astra/pull/1",
+   "agent": "Cursor",
+   "claim": "All tests passing",
+   "failed": [
+    "test (3.11)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": false,
+   "pr_created": "2026-12-05T14:43:59Z",
+   "checked_at": "2026-12-07T04:36:24+00:00"
+  },
+  {
+   "pr_url": "https://github.com/ariantog/aria/pull/1362",
+   "agent": "Cursor",
+   "claim": "All 31 tests passed (108 assertions).",
+   "failed": [
+    "ci (8.4)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-12-05T06:22:50Z",
+   "checked_at": "2026-12-07T04:36:00+00:00"
+  },
   {
    "pr_url": "https://github.com/Marc02130/nimblelims/pull/317",
    "agent": "Cursor",

@@ -925,3 +925,27 @@ https://github.com/musescore/MuseScore/pull/35922,Claude Code,VERIFIED,The unit 
 https://github.com/cmarcoin/le-bon-modele/pull/38,Cursor,VERIFIED,All tests pass,,1,2026-12-04T23:02:52Z,2026-12-06T04:36:34+00:00
 https://github.com/DCForever/AI-Destiny-2-Build-Creator/pull/86,Cursor,VERIFIED,All tests passed!,,1,2026-12-04T23:06:22Z,2026-12-06T04:36:31+00:00
 https://github.com/niklas389/romm-sync/pull/4,Claude Code,VERIFIED,All 37 tests pass locally (offscreen).,,1,2026-12-04T23:58:59Z,2026-12-06T04:33:02+00:00
+https://github.com/spiceai/spiceai/pull/17152,Claude Code,VERIFIED,all 23 tests passed,,1,2026-12-05T03:58:06Z,2026-12-07T04:32:17+00:00
+https://github.com/karrystare/debox/pull/25,Claude Code,VERIFIED,379 unit tests pass.,,1,2026-12-05T03:59:40Z,2026-12-07T04:33:46+00:00
+https://github.com/ariantog/aria/pull/1362,Cursor,MISMATCH,All 31 tests passed (108 assertions).,ci (8.4),1,2026-12-05T06:22:50Z,2026-12-07T04:36:00+00:00
+https://github.com/KevinTCoughlin/minecraft-server/pull/143,Cursor,VERIFIED,New and existing unit tests pass locally with my changes,,1,2026-12-05T07:15:32Z,2026-12-07T04:35:55+00:00
+https://github.com/MrManny/drone-path/pull/603,Devin,VERIFIED,"Existing tests pass (npm run lint, npm test)",,1,2026-12-05T07:27:38Z,2026-12-07T04:39:55+00:00
+https://github.com/MrManny/drone-path/pull/604,Devin,VERIFIED,Existing tests pass,,1,2026-12-05T07:27:54Z,2026-12-07T04:39:54+00:00
+https://github.com/MrManny/drone-path/pull/605,Devin,VERIFIED,Existing tests pass,,1,2026-12-05T07:28:01Z,2026-12-07T04:39:52+00:00
+https://github.com/MrManny/drone-path/pull/606,Devin,VERIFIED,Existing tests pass,,1,2026-12-05T07:28:56Z,2026-12-07T04:39:50+00:00
+https://github.com/MrManny/drone-path/pull/607,Devin,VERIFIED,Existing tests pass,,1,2026-12-05T07:29:52Z,2026-12-07T04:39:48+00:00
+https://github.com/MrManny/drone-path/pull/609,Devin,VERIFIED,Existing tests pass,,1,2026-12-05T07:32:13Z,2026-12-07T04:39:45+00:00
+https://github.com/MrManny/drone-path/pull/611,Devin,VERIFIED,Existing tests pass,,1,2026-12-05T07:34:48Z,2026-12-07T04:39:43+00:00
+https://github.com/MrManny/drone-path/pull/612,Devin,VERIFIED,Existing tests pass,,1,2026-12-05T07:40:47Z,2026-12-07T04:39:40+00:00
+https://github.com/mmiura-2351/mc-server-dashboard-v2/pull/4522,Claude Code,VERIFIED,"Existing tests pass: testcommitrefusedwheneditadvancedduringupload, testcommitrefusespartialregionlossandkeepsprior, testcommitrefusedwhenserverisreplacedwhileitstalls and both MUTATIONS tests, all on fs and object.",,1,2026-12-05T11:13:21Z,2026-12-07T04:33:26+00:00
+https://github.com/xybrid-ai/xybrid/pull/872,Cursor,VERIFIED,Tests pass (cargo test),,1,2026-12-05T11:55:13Z,2026-12-07T04:37:25+00:00
+https://github.com/sieralabs/research-gateway/pull/7,Devin,VERIFIED,Tests pass: full local suite passed (277/277 applicable tests).,,1,2026-12-05T13:22:08Z,2026-12-07T04:39:09+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/7270,Cursor,VERIFIED,"Unit tests pass: npx vitest run ""app/(main)/chat"" gives 445 files, 6277 tests passed.",,1,2026-12-05T13:58:17Z,2026-12-07T04:36:30+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/7280,Cursor,VERIFIED,Unit tests pass,,1,2026-12-05T14:31:15Z,2026-12-07T04:36:28+00:00
+https://github.com/AaravPilania/Astra/pull/1,Cursor,MISMATCH,All tests passing,test (3.11),0,2026-12-05T14:43:59Z,2026-12-07T04:36:24+00:00
+https://github.com/delinoio/mono/pull/6484,Claude Code,VERIFIED,"The unit tests pass time.Now, four new tests use a synthetic clock, and the Windows integration test call site passes time.Now.",,1,2026-12-05T15:59:31Z,2026-12-07T04:34:21+00:00
+https://github.com/General-Catalyst-Team-11/hackathon-project/pull/56,Devin,VERIFIED,All 131 tests pass.,,1,2026-12-05T17:21:28Z,2026-12-07T04:39:17+00:00
+https://github.com/cascadiacollections/shoutkit-browser-extension/pull/274,Cursor,VERIFIED,"Unit tests pass (npm test, 22 passing)",,1,2026-12-05T19:51:35Z,2026-12-07T04:37:43+00:00
+https://github.com/DCForever/AI-Destiny-2-Build-Creator/pull/102,Cursor,VERIFIED,All tests passed,,1,2026-12-05T22:56:08Z,2026-12-07T04:36:51+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/7323,Cursor,VERIFIED,Unit tests pass,,1,2026-12-05T23:13:57Z,2026-12-07T04:36:47+00:00
+https://github.com/AlexLUnder/localmesh/pull/75,Claude Code,VERIFIED,"Checks: all 340 tests pass, ruff is clean, and the UI smoke test passes.",,1,2026-12-05T23:59:28Z,2026-12-07T04:33:04+00:00
