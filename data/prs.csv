@@ -567,7 +567,7 @@ https://github.com/okeefeco/pyeye-mcp/pull/1052,Claude Code,VERIFIED,New and exi
 https://github.com/amerfathullah/myds-design-md/pull/363,Claude Code,VERIFIED,All 2665 tests pass across 41 files.,,1,2026-11-20T03:59:52Z,2026-11-22T06:20:31+00:00
 https://github.com/smeltworks/cnx/pull/2466,Devin,VERIFIED,"All tests pass: CI run 44727861975 at 6ac603c93 is green, and SonarCloud reports 0 new issues.",,1,2026-11-20T04:22:10Z,2026-11-22T06:28:08+00:00
 https://github.com/shaw-andy/grafana/pull/760,Cursor,UNVERIFIABLE,The tests pass once all of the following are true:,,0,2026-11-20T07:18:39Z,2026-11-22T06:24:55+00:00
-https://github.com/flashinfer-ai/flashinfer/pull/9762,Claude Code,UNVERIFIABLE,"All tests are passing (unittest, etc.).",,0,2026-11-20T07:36:05Z,2026-11-22T06:22:09+00:00
+https://github.com/flashinfer-ai/flashinfer/pull/9762,Claude Code,UNVERIFIABLE,"All tests are passing (unittest, etc.).",,1,2026-11-20T07:36:05Z,2026-11-22T06:22:09+00:00
 https://github.com/Ignav99/trainingHub/pull/503,Cursor,VERIFIED,All existing tests pass,,1,2026-11-20T10:35:56Z,2026-11-22T06:25:13+00:00
 https://github.com/exponential-im/exponential/pull/1223,Claude Code,VERIFIED,All tests passing,,1,2026-11-20T11:16:33Z,2026-11-22T06:22:21+00:00
 https://github.com/aosama/astronomical/pull/2393,Claude Code,VERIFIED,All unit tests passed locally before I opened this PR.,,1,2026-11-20T11:30:43Z,2026-11-22T06:22:19+00:00
@@ -949,3 +949,18 @@ https://github.com/cascadiacollections/shoutkit-browser-extension/pull/274,Curso
 https://github.com/DCForever/AI-Destiny-2-Build-Creator/pull/102,Cursor,VERIFIED,All tests passed,,1,2026-12-05T22:56:08Z,2026-12-07T04:36:51+00:00
 https://github.com/pipeshub-ai/pipeshub-ai/pull/7323,Cursor,VERIFIED,Unit tests pass,,1,2026-12-05T23:13:57Z,2026-12-07T04:36:47+00:00
 https://github.com/AlexLUnder/localmesh/pull/75,Claude Code,VERIFIED,"Checks: all 340 tests pass, ruff is clean, and the UI smoke test passes.",,1,2026-12-05T23:59:28Z,2026-12-07T04:33:04+00:00
+https://github.com/5teel/testloop/pull/1,Cursor,VERIFIED,"✅ Tests passing (SDK, MCP guardrails, mock server)",,1,2026-12-06T02:32:57Z,2026-12-08T04:37:02+00:00
+https://github.com/Liturgical-Calendar/LiturgicalCalendarAPI/pull/1092,Claude Code,VERIFIED,New and existing unit tests pass locally with my changes,,1,2026-12-06T03:48:10Z,2026-12-08T04:33:12+00:00
+https://github.com/openMSX/openMSX/pull/2359,Claude Code,VERIFIED,All unit tests pass.,,0,2026-12-06T03:58:30Z,2026-12-08T04:32:16+00:00
+https://github.com/minhthinh145/VNDrugIR/pull/2,Devin,VERIFIED,All 152 existing tests pass cleanly on both Python 3.10 and 3.11 without local data or model artifacts.,,0,2026-12-06T06:54:18Z,2026-12-08T04:39:36+00:00
+https://github.com/KevinTCoughlin/minecraft-server/pull/144,Cursor,VERIFIED,New and existing unit tests pass locally with my changes,,1,2026-12-06T07:22:35Z,2026-12-08T04:35:45+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/7366,Cursor,VERIFIED,Unit tests pass,,1,2026-12-06T13:36:48Z,2026-12-08T04:37:08+00:00
+https://github.com/marcogonzalo/studio-manager/pull/269,Cursor,VERIFIED,All 778 tests pass,,0,2026-12-06T14:15:05Z,2026-12-08T04:36:33+00:00
+https://github.com/devopness/devopness/pull/3930,Cursor,VERIFIED,All tests passed.,,1,2026-12-06T14:36:11Z,2026-12-08T04:36:29+00:00
+https://github.com/topweedtw/bloop-cascade/pull/7,Cursor,VERIFIED,All tests pass after restoring the branch code.,,1,2026-12-06T14:42:58Z,2026-12-08T04:36:26+00:00
+https://github.com/tomdmaguire/lucky-reference/pull/1,Claude Code,VERIFIED,All tests pass locally against Lucky Labs v1.1.0.,,1,2026-12-06T15:59:17Z,2026-12-08T04:32:50+00:00
+https://github.com/tomdmaguire/lucky-reverb/pull/1,Claude Code,VERIFIED,All tests pass locally against Lucky Labs v1.1.0.,,1,2026-12-06T15:59:19Z,2026-12-08T04:32:48+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/7377,Cursor,VERIFIED,Unit tests pass,,0,2026-12-06T16:19:15Z,2026-12-08T04:37:15+00:00
+https://github.com/CreativeMindsIT/invoiceping-demo/pull/5,Cursor,VERIFIED,All tests pass via npm test.,,1,2026-12-06T18:48:40Z,2026-12-08T04:36:43+00:00
+https://github.com/Bartolome69/garmin-mcp/pull/79,Cursor,VERIFIED,"All existing tests pass: domaintest.py, nativeapitest.py",,1,2026-12-06T22:50:53Z,2026-12-08T04:36:56+00:00
+https://github.com/nullean/judy/pull/51,Claude Code,VERIFIED,"444 tests pass, 2 new: the written config loads and the template renders for a product mapping; the refusals.",,1,2026-12-06T23:59:47Z,2026-12-08T04:34:22+00:00
