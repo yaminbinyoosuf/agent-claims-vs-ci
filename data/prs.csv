@@ -964,3 +964,32 @@ https://github.com/pipeshub-ai/pipeshub-ai/pull/7377,Cursor,VERIFIED,Unit tests 
 https://github.com/CreativeMindsIT/invoiceping-demo/pull/5,Cursor,VERIFIED,All tests pass via npm test.,,1,2026-12-06T18:48:40Z,2026-12-08T04:36:43+00:00
 https://github.com/Bartolome69/garmin-mcp/pull/79,Cursor,VERIFIED,"All existing tests pass: domaintest.py, nativeapitest.py",,1,2026-12-06T22:50:53Z,2026-12-08T04:36:56+00:00
 https://github.com/nullean/judy/pull/51,Claude Code,VERIFIED,"444 tests pass, 2 new: the written config loads and the template renders for a product mapping; the refusals.",,1,2026-12-06T23:59:47Z,2026-12-08T04:34:22+00:00
+https://github.com/ashwaniarya/minirail/pull/8,Cursor,VERIFIED,🧪 All Tests Pass,,1,2026-12-07T03:27:29Z,2026-12-09T04:36:37+00:00
+https://github.com/kensaurus/mushi-mushi/pull/1416,Cursor,VERIFIED,Tests pass (pnpm exec vitest run src/lib/mushi-self.test.ts),,0,2026-12-07T03:50:25Z,2026-12-09T04:38:24+00:00
+https://github.com/simplehooman/audionekt-api/pull/23,Devin,VERIFIED,All tests pass.,,1,2026-12-07T06:02:34Z,2026-12-09T04:40:06+00:00
+https://github.com/zrogers010/flashlight-ratings-go/pull/86,Cursor,VERIFIED,✅ All existing tests pass,,1,2026-12-07T06:42:46Z,2026-12-09T04:36:57+00:00
+https://github.com/maple52046/agent-keys/pull/6,Cursor,VERIFIED,All 112 unit tests pass.,,1,2026-12-07T06:48:29Z,2026-12-09T04:36:56+00:00
+https://github.com/t81dev/t81-foundation/pull/953,Cursor,VERIFIED,New and existing unit tests pass locally with my changes,,0,2026-12-07T07:47:27Z,2026-12-09T04:38:34+00:00
+https://github.com/EitanYona/reel-studio/pull/59,Claude Code,VERIFIED,"All 806 tests pass, with new tests for redaction, wrapped tokens, save/refuse and JSON-only stdout.",,1,2026-12-07T07:58:01Z,2026-12-09T04:32:42+00:00
+https://github.com/useplunk/plunk/pull/636,Claude Code,VERIFIED,All 8 tests pass locally.,,1,2026-12-07T07:59:33Z,2026-12-09T04:32:31+00:00
+https://github.com/uncoverthestack/databricks-bundle-inspector/pull/896,Cursor,VERIFIED,"All unit tests pass (3,547).",,1,2026-12-07T09:53:52Z,2026-12-09T04:37:09+00:00
+https://github.com/exponential-im/exponential/pull/1293,Claude Code,VERIFIED,All tests passing,,1,2026-12-07T11:31:27Z,2026-12-09T04:34:12+00:00
+https://github.com/udify-hq/unslop-channel/pull/63,Cursor,VERIFIED,✅ All 154 tests pass,,1,2026-12-07T11:39:27Z,2026-12-09T04:37:02+00:00
+https://github.com/HirofumiTsuda/dagster-access-gate/pull/70,Claude Code,VERIFIED,1712 tests pass; ruff and mypy strict clean.,,1,2026-12-07T11:59:55Z,2026-12-09T04:34:44+00:00
+https://github.com/sgedda/mockifyer/pull/601,Cursor,VERIFIED,All 25 tests pass.,,1,2026-12-07T13:25:27Z,2026-12-09T04:38:16+00:00
+https://github.com/MikeCarlo/ossie-converters/pull/2,Cursor,VERIFIED,All existing tests pass (pytest / mvn verify / CI green),,0,2026-12-07T15:55:43Z,2026-12-09T04:37:18+00:00
+https://github.com/salpers/cmux-utils/pull/10,Claude Code,VERIFIED,All 36 tests pass with only their imports and patch targets changed.,,1,2026-12-07T15:58:28Z,2026-12-09T04:33:05+00:00
+https://github.com/COG-GTM/openboxes/pull/12,Devin,VERIFIED,All 3 tests pass on both develop and this branch.,,0,2026-12-07T18:33:07Z,2026-12-09T04:40:45+00:00
+https://github.com/Bad-Mango-Solutions/back-pocket-emulator/pull/937,Cursor,VERIFIED,All tests pass,,1,2026-12-07T19:00:52Z,2026-12-09T04:37:49+00:00
+https://github.com/Bad-Mango-Solutions/back-pocket-emulator/pull/938,Cursor,VERIFIED,All tests pass,,1,2026-12-07T19:06:56Z,2026-12-09T04:37:46+00:00
+https://github.com/clingingmars/fluxer-game-price-bot/pull/7,Cursor,VERIFIED,All 24 tests pass.,,1,2026-12-07T19:46:57Z,2026-12-09T04:37:33+00:00
+https://github.com/endavis/opnsense-openapi/pull/224,Claude Code,VERIFIED,"All existing tests pass (doit codecheck: 4657 passed, 7 skipped)",,1,2026-12-07T19:58:10Z,2026-12-09T04:33:21+00:00
+https://github.com/robi26/Overprint/pull/14,Claude Code,VERIFIED,All 94 unit tests pass.,,1,2026-12-07T19:59:09Z,2026-12-09T04:33:19+00:00
+https://github.com/TracecatHQ/tracecat/pull/4488,Devin,VERIFIED,Tests passing (pnpm exec jest src/components/icons.test.tsx),,1,2026-12-07T19:59:49Z,2026-12-09T04:41:45+00:00
+https://github.com/lukaszzychal/agent-status-bar/pull/7,Claude Code,VERIFIED,"68 tests pass (5 new in core for ManualPlacement / BoardLane.canMove, 3 new for persistence and pruning).",,1,2026-12-07T19:59:51Z,2026-12-09T04:35:00+00:00
+https://github.com/amplitude/Amplitude-AI-Node/pull/170,Cursor,VERIFIED,All tests pass (pnpm run test:coverage),,1,2026-12-07T19:59:58Z,2026-12-09T04:37:29+00:00
+https://github.com/yuval-pinchuk/tikva/pull/1,Cursor,VERIFIED,All tests pass and GitHub Actions CI is ready to verify.,,0,2026-12-07T22:38:20Z,2026-12-09T04:37:58+00:00
+https://github.com/bsv-blockchain/bsv-desktop/pull/162,Cursor,VERIFIED,All tests pass locally,,1,2026-12-07T23:01:57Z,2026-12-09T04:37:54+00:00
+https://github.com/bsv-blockchain/bsv-desktop/pull/163,Cursor,VERIFIED,All tests pass locally,,0,2026-12-07T23:01:59Z,2026-12-09T04:37:53+00:00
+https://github.com/joshnock/kids-keyboard/pull/4,Cursor,VERIFIED,"All existing tests pass: --toddler, --settings, --focus",,1,2026-12-07T23:11:22Z,2026-12-09T04:37:51+00:00
+https://github.com/bell-energy-solutions/website/pull/17,Claude Code,VERIFIED,All 38 tests pass at phone and desktop sizes (36 existing + 2 new),,1,2026-12-07T23:58:54Z,2026-12-09T04:33:32+00:00
