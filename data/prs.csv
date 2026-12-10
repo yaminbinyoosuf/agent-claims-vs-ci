@@ -993,3 +993,4 @@ https://github.com/bsv-blockchain/bsv-desktop/pull/162,Cursor,VERIFIED,All tests
 https://github.com/bsv-blockchain/bsv-desktop/pull/163,Cursor,VERIFIED,All tests pass locally,,0,2026-12-07T23:01:59Z,2026-12-09T04:37:53+00:00
 https://github.com/joshnock/kids-keyboard/pull/4,Cursor,VERIFIED,"All existing tests pass: --toddler, --settings, --focus",,1,2026-12-07T23:11:22Z,2026-12-09T04:37:51+00:00
 https://github.com/bell-energy-solutions/website/pull/17,Claude Code,VERIFIED,All 38 tests pass at phone and desktop sizes (36 existing + 2 new),,1,2026-12-07T23:58:54Z,2026-12-09T04:33:32+00:00
+https://github.com/smart-ssh/smart_ssh/pull/1906,Claude Code,VERIFIED,Tests pass: met (43 hostkey tests).,,1,2026-12-08T03:59:05Z,2026-12-10T04:32:12+00:00
