@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:36:53+00:00",
+ "updated": "2026-12-11T04:51:19+00:00",
  "days": [
   "2026-11-01",
   "2026-11-02",
@@ -37,35 +37,36 @@
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09"
  ],
  "total": {
-  "verified": 804,
-  "mismatch": 41,
+  "verified": 831,
+  "mismatch": 42,
   "unverifiable": 150,
-  "judged": 845,
-  "rate": 4.9
+  "judged": 873,
+  "rate": 4.8
  },
  "agents": {
   "Claude Code": {
-   "verified": 300,
+   "verified": 306,
    "mismatch": 12,
    "unverifiable": 33,
-   "judged": 312,
+   "judged": 318,
    "rate": 3.8
   },
   "Cursor": {
-   "verified": 353,
-   "mismatch": 25,
+   "verified": 372,
+   "mismatch": 26,
    "unverifiable": 108,
-   "judged": 378,
-   "rate": 6.6
+   "judged": 398,
+   "rate": 6.5
   },
   "Devin": {
-   "verified": 126,
+   "verified": 128,
    "mismatch": 3,
    "unverifiable": 9,
-   "judged": 129,
+   "judged": 131,
    "rate": 2.3
   },
   "Copilot": {
@@ -78,11 +79,24 @@
  },
  "failed_kind": {
   "Build": 8,
-  "Unit / other tests": 28,
+  "Unit / other tests": 29,
   "End-to-end / integration": 5
  },
  "merged_with_failing_tests": 23,
  "cases": [
+  {
+   "pr_url": "https://github.com/pipeshub-ai/pipeshub-ai/pull/7640",
+   "agent": "Cursor",
+   "claim": "New and existing unit tests pass locally with my changes",
+   "failed": [
+    "python-unit (modules)",
+    "python-unit-tests"
+   ],
+   "kind": "Unit / other tests",
+   "merged": false,
+   "pr_created": "2026-12-09T11:08:53Z",
+   "checked_at": "2026-12-11T04:36:09+00:00"
+  },
   {
    "pr_url": "https://github.com/AaravPilania/Astra/pull/1",
    "agent": "Cursor",

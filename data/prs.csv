@@ -994,3 +994,31 @@ https://github.com/bsv-blockchain/bsv-desktop/pull/163,Cursor,VERIFIED,All tests
 https://github.com/joshnock/kids-keyboard/pull/4,Cursor,VERIFIED,"All existing tests pass: --toddler, --settings, --focus",,1,2026-12-07T23:11:22Z,2026-12-09T04:37:51+00:00
 https://github.com/bell-energy-solutions/website/pull/17,Claude Code,VERIFIED,All 38 tests pass at phone and desktop sizes (36 existing + 2 new),,1,2026-12-07T23:58:54Z,2026-12-09T04:33:32+00:00
 https://github.com/smart-ssh/smart_ssh/pull/1906,Claude Code,VERIFIED,Tests pass: met (43 hostkey tests).,,1,2026-12-08T03:59:05Z,2026-12-10T04:32:12+00:00
+https://github.com/headroomlabs-ai/headroom/pull/5239,Devin,VERIFIED,Unit tests pass (pytest),,1,2026-12-09T02:36:23Z,2026-12-11T04:39:18+00:00
+https://github.com/7erry/BSONic/pull/1,Cursor,VERIFIED,Tests pass locally (cargo test / task test).,,1,2026-12-09T03:54:15Z,2026-12-11T04:37:33+00:00
+https://github.com/awkwardk/xrt-scanner/pull/53,Cursor,VERIFIED,"1329 unit tests passed, including both cases.",,1,2026-12-09T05:44:16Z,2026-12-11T04:35:49+00:00
+https://github.com/aallan/vera/pull/1975,Claude Code,VERIFIED,All tests pass locally,,1,2026-12-09T07:58:52Z,2026-12-11T04:32:05+00:00
+https://github.com/fasluolassery/grin-table-web/pull/77,Claude Code,VERIFIED,"181 tests pass. Lint, typecheck, formatting, traceability and the production build pass too.",,1,2026-12-09T07:59:45Z,2026-12-11T04:33:37+00:00
+https://github.com/bigdatacloudapi/bigdatacloud-react-native-client/pull/1,Cursor,VERIFIED,All tests passing (10 tests),,1,2026-12-09T09:44:02Z,2026-12-11T04:37:16+00:00
+https://github.com/bigdatacloudapi/react-reverse-geocode-client/pull/1,Cursor,VERIFIED,✅ All tests passing ✅,,1,2026-12-09T09:44:33Z,2026-12-11T04:37:14+00:00
+https://github.com/bigdatacloudapi/flutter-reverse-geocode-client/pull/1,Cursor,VERIFIED,✅ All tests pass — 9/9 tests passing locally,,1,2026-12-09T09:44:42Z,2026-12-11T04:37:12+00:00
+https://github.com/bigdatacloudapi/vue-reverse-geocode-client/pull/1,Cursor,VERIFIED,All tests pass:,,1,2026-12-09T09:44:48Z,2026-12-11T04:37:11+00:00
+https://github.com/Null-Phnix/Blackreach/pull/61,Cursor,VERIFIED,All existing tests pass,,0,2026-12-09T11:08:31Z,2026-12-11T04:36:11+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/7640,Cursor,MISMATCH,New and existing unit tests pass locally with my changes,python-unit (modules); python-unit-tests,0,2026-12-09T11:08:53Z,2026-12-11T04:36:09+00:00
+https://github.com/dahai80/fusion-office/pull/90,Claude Code,VERIFIED,238 tests passing (13 ingest + 5 mirror + 5 gate tests added),,1,2026-12-09T11:35:47Z,2026-12-11T04:33:12+00:00
+https://github.com/exponential-im/exponential/pull/1298,Claude Code,VERIFIED,All tests passing,,1,2026-12-09T11:57:25Z,2026-12-11T04:33:06+00:00
+https://github.com/mtangoz/grill/pull/285,Cursor,VERIFIED,"Tests pass (node --test scripts/.test.mjs), no new dependencies.",,1,2026-12-09T11:57:33Z,2026-12-11T04:37:40+00:00
+https://github.com/usespotlightai/spotlight/pull/1318,Claude Code,VERIFIED,"All unit tests pass, including architecture: 16,109.",,1,2026-12-09T11:57:45Z,2026-12-11T04:32:21+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/7643,Cursor,VERIFIED,Unit tests pass,,1,2026-12-09T12:02:09Z,2026-12-11T04:37:21+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/7648,Cursor,VERIFIED,Unit tests pass,,1,2026-12-09T16:25:31Z,2026-12-11T04:37:27+00:00
+https://github.com/iker592/factory/pull/8,Cursor,VERIFIED,✅ All tests passing:,,0,2026-12-09T19:46:18Z,2026-12-11T04:37:24+00:00
+https://github.com/wiebemermans/F1-Predictor/pull/35,Claude Code,VERIFIED,"Checks: 589 tests pass with 98.43% coverage, and Ruff and pre-commit are clean.",,1,2026-12-09T19:59:55Z,2026-12-11T04:34:10+00:00
+https://github.com/MetaMask/core/pull/12056,Cursor,VERIFIED,All 1378 tests pass,,1,2026-12-09T23:10:34Z,2026-12-11T04:36:54+00:00
+https://github.com/THATMUCH/agora-agents/pull/138,Cursor,VERIFIED,Tests pass (npm run test:all and npm run build),,1,2026-12-09T23:35:57Z,2026-12-11T04:36:51+00:00
+https://github.com/THATMUCH/agora-agents/pull/139,Cursor,VERIFIED,Tests pass (npm run test:all coverage via the commands above; npm run build),,1,2026-12-09T23:36:00Z,2026-12-11T04:36:49+00:00
+https://github.com/TracecatHQ/tracecat/pull/4592,Devin,VERIFIED,"Tests passing (focused catalog loader, lifecycle and service tests).",,1,2026-12-09T23:36:17Z,2026-12-11T04:41:11+00:00
+https://github.com/THATMUCH/agora-agents/pull/140,Cursor,VERIFIED,"Tests pass (npm test, functions tests, npm run test:local, npm run build)",,1,2026-12-09T23:36:41Z,2026-12-11T04:36:48+00:00
+https://github.com/THATMUCH/agora-agents/pull/141,Cursor,VERIFIED,"Tests pass (npm run test:all coverage via the commands above, and npm run build)",,1,2026-12-09T23:36:42Z,2026-12-11T04:36:46+00:00
+https://github.com/THATMUCH/agora-agents/pull/142,Cursor,VERIFIED,"Tests pass (npm run test:all pieces listed above, and npm run build)",,1,2026-12-09T23:38:07Z,2026-12-11T04:36:45+00:00
+https://github.com/THATMUCH/agora-agents/pull/143,Cursor,VERIFIED,"Tests pass (npm run test:all pieces listed above, and npm run build)",,1,2026-12-09T23:38:28Z,2026-12-11T04:36:43+00:00
+https://github.com/THATMUCH/agora-agents/pull/144,Cursor,VERIFIED,Tests pass (npm run test:all pieces above and npm run build),,1,2026-12-09T23:41:54Z,2026-12-11T04:36:42+00:00
