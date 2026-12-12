@@ -1004,7 +1004,7 @@ https://github.com/bigdatacloudapi/react-reverse-geocode-client/pull/1,Cursor,VE
 https://github.com/bigdatacloudapi/flutter-reverse-geocode-client/pull/1,Cursor,VERIFIED,✅ All tests pass — 9/9 tests passing locally,,1,2026-12-09T09:44:42Z,2026-12-11T04:37:12+00:00
 https://github.com/bigdatacloudapi/vue-reverse-geocode-client/pull/1,Cursor,VERIFIED,All tests pass:,,1,2026-12-09T09:44:48Z,2026-12-11T04:37:11+00:00
 https://github.com/Null-Phnix/Blackreach/pull/61,Cursor,VERIFIED,All existing tests pass,,0,2026-12-09T11:08:31Z,2026-12-11T04:36:11+00:00
-https://github.com/pipeshub-ai/pipeshub-ai/pull/7640,Cursor,MISMATCH,New and existing unit tests pass locally with my changes,python-unit (modules); python-unit-tests,0,2026-12-09T11:08:53Z,2026-12-11T04:36:09+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/7640,Cursor,MISMATCH,New and existing unit tests pass locally with my changes,python-unit (modules); python-unit-tests,1,2026-12-09T11:08:53Z,2026-12-11T04:36:09+00:00
 https://github.com/dahai80/fusion-office/pull/90,Claude Code,VERIFIED,238 tests passing (13 ingest + 5 mirror + 5 gate tests added),,1,2026-12-09T11:35:47Z,2026-12-11T04:33:12+00:00
 https://github.com/exponential-im/exponential/pull/1298,Claude Code,VERIFIED,All tests passing,,1,2026-12-09T11:57:25Z,2026-12-11T04:33:06+00:00
 https://github.com/mtangoz/grill/pull/285,Cursor,VERIFIED,"Tests pass (node --test scripts/.test.mjs), no new dependencies.",,1,2026-12-09T11:57:33Z,2026-12-11T04:37:40+00:00
@@ -1022,3 +1022,28 @@ https://github.com/THATMUCH/agora-agents/pull/141,Cursor,VERIFIED,"Tests pass (n
 https://github.com/THATMUCH/agora-agents/pull/142,Cursor,VERIFIED,"Tests pass (npm run test:all pieces listed above, and npm run build)",,1,2026-12-09T23:38:07Z,2026-12-11T04:36:45+00:00
 https://github.com/THATMUCH/agora-agents/pull/143,Cursor,VERIFIED,"Tests pass (npm run test:all pieces listed above, and npm run build)",,1,2026-12-09T23:38:28Z,2026-12-11T04:36:43+00:00
 https://github.com/THATMUCH/agora-agents/pull/144,Cursor,VERIFIED,Tests pass (npm run test:all pieces above and npm run build),,1,2026-12-09T23:41:54Z,2026-12-11T04:36:42+00:00
+https://github.com/spizeck/SFPCA/pull/345,Devin,VERIFIED,All tests pass,,1,2026-12-10T01:13:32Z,2026-12-12T04:39:21+00:00
+https://github.com/GwillyMane/plinth/pull/4,Cursor,VERIFIED,All 144 tests passing,,1,2026-12-10T01:52:04Z,2026-12-12T04:37:17+00:00
+https://github.com/GwillyMane/plinth/pull/5,Cursor,VERIFIED,All 144 unit tests passing,,1,2026-12-10T02:31:11Z,2026-12-12T04:37:15+00:00
+https://github.com/HelloblueAI/Bleu.js/pull/406,Cursor,VERIFIED,All existing tests pass,,1,2026-12-10T10:18:39Z,2026-12-12T04:36:32+00:00
+https://github.com/bugsee/bugsee-javascript/pull/373,Cursor,VERIFIED,All 49 tests pass on Babel 7 and Babel 8; coverage 100%.,,1,2026-12-10T10:49:43Z,2026-12-12T04:36:24+00:00
+https://github.com/ne0vo1d/omarchy-airplay-mirror/pull/1,Cursor,VERIFIED,All tests pass in CI environment,,1,2026-12-10T10:52:10Z,2026-12-12T04:36:22+00:00
+https://github.com/lightspeedwp/ThisOneTimeOnAcidCom/pull/791,Claude Code,VERIFIED,✅ 1690 unit tests passing,,1,2026-12-10T11:39:52Z,2026-12-12T04:33:17+00:00
+https://github.com/opencall-api/ts-tools/pull/10,Claude Code,VERIFIED,"All 142 tests pass, and the typecheck is clean.",,1,2026-12-10T11:58:26Z,2026-12-12T04:32:32+00:00
+https://github.com/apexshift/atom-crafter/pull/1219,Cursor,VERIFIED,4121 tests passed.,,1,2026-12-10T11:59:46Z,2026-12-12T04:37:44+00:00
+https://github.com/Daisigu/nuxt-advanced-fetch/pull/3,Cursor,MISMATCH,All existing tests pass,build,0,2026-12-10T14:55:55Z,2026-12-12T04:36:46+00:00
+https://github.com/Daisigu/nuxt-advanced-fetch/pull/4,Cursor,VERIFIED,All existing tests pass,,1,2026-12-10T15:00:12Z,2026-12-12T04:36:41+00:00
+https://github.com/TheBigOso/gym/pull/843,Devin,VERIFIED,"Tests pass (eslint, tsc, check-sync.py, check-auth-server.py)",,1,2026-12-10T15:38:28Z,2026-12-12T04:40:24+00:00
+https://github.com/TracecatHQ/tracecat/pull/4603,Devin,VERIFIED,Tests passing (focused unit suites below).,,1,2026-12-10T15:44:33Z,2026-12-12T04:40:22+00:00
+https://github.com/vctb12/GoldTickerLive/pull/914,Cursor,MISMATCH,Result: 2 tests passed.,Validate & Build,0,2026-12-10T15:51:44Z,2026-12-12T04:38:00+00:00
+https://github.com/naory/xrpl-engagement-accounts/pull/55,Cursor,VERIFIED,923 tests pass (the README is updated).,,1,2026-12-10T15:53:31Z,2026-12-12T04:37:56+00:00
+https://github.com/meditor-app/meditor-app.github.io/pull/156,Claude Code,VERIFIED,"911 unit tests pass, 79 of them new: tests/latex.test.js and 42 LaTeX entries in the XSS corpus (\href{javascript:…}, injections through \includegraphics and \label, …).",,1,2026-12-10T15:59:48Z,2026-12-12T04:34:14+00:00
+https://github.com/Living-Proof-Labs/livingproof-reporter/pull/51,Cursor,VERIFIED,176 tests passed.,,1,2026-12-10T19:15:12Z,2026-12-12T04:36:53+00:00
+https://github.com/nunenuh/coros-rs/pull/63,Claude Code,VERIFIED,"175 tests pass with all features, clippy clean in both feature sets.",,1,2026-12-10T19:57:50Z,2026-12-12T04:32:52+00:00
+https://github.com/HelloblueAI/Bleu.js/pull/408,Cursor,VERIFIED,All existing tests pass,,1,2026-12-10T19:58:28Z,2026-12-12T04:36:49+00:00
+https://github.com/mstewart14/phonetrack-android/pull/33,Claude Code,VERIFIED,"163 unit tests pass (new: window fetch and refetch rules, offset in the query, device id lookup, colour request shape incl.",,1,2026-12-10T19:59:51Z,2026-12-12T04:34:21+00:00
+https://github.com/TracecatHQ/tracecat/pull/4631,Devin,VERIFIED,"Tests passing: registry template validation (validateactiontemplate, checkdb=False) and TemplateAction.fromyaml registration pass for all 43 tools.threatstream. actions.",,1,2026-12-10T23:05:00Z,2026-12-12T04:39:49+00:00
+https://github.com/TracecatHQ/tracecat/pull/4632,Devin,VERIFIED,"Tests passing (tests/registry/testtemplates.py 2,722/2,722, frontend/src/components/icons.test.tsx 122/122).",,1,2026-12-10T23:12:29Z,2026-12-12T04:39:48+00:00
+https://github.com/Worked-Fine-In-Dev/weirkey/pull/1,Devin,VERIFIED,15 tests pass on SQLite and Postgres 16.,,1,2026-12-10T23:23:44Z,2026-12-12T04:40:41+00:00
+https://github.com/jaredwray/hashery/pull/136,Cursor,VERIFIED,451 tests pass.,,1,2026-12-10T23:51:09Z,2026-12-12T04:38:13+00:00
+https://github.com/malachi-hq/malachi/pull/458,Claude Code,VERIFIED,All tests passing,,1,2026-12-10T23:52:57Z,2026-12-12T04:33:34+00:00

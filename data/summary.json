@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:51:19+00:00",
+ "updated": "2026-12-12T04:49:47+00:00",
  "days": [
   "2026-11-01",
   "2026-11-02",
@@ -38,36 +38,37 @@
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
  "total": {
-  "verified": 831,
-  "mismatch": 42,
+  "verified": 854,
+  "mismatch": 44,
   "unverifiable": 150,
-  "judged": 873,
-  "rate": 4.8
+  "judged": 898,
+  "rate": 4.9
  },
  "agents": {
   "Claude Code": {
-   "verified": 306,
+   "verified": 312,
    "mismatch": 12,
    "unverifiable": 33,
-   "judged": 318,
-   "rate": 3.8
+   "judged": 324,
+   "rate": 3.7
   },
   "Cursor": {
-   "verified": 372,
-   "mismatch": 26,
+   "verified": 383,
+   "mismatch": 28,
    "unverifiable": 108,
-   "judged": 398,
-   "rate": 6.5
+   "judged": 411,
+   "rate": 6.8
   },
   "Devin": {
-   "verified": 128,
+   "verified": 134,
    "mismatch": 3,
    "unverifiable": 9,
-   "judged": 131,
-   "rate": 2.3
+   "judged": 137,
+   "rate": 2.2
   },
   "Copilot": {
    "verified": 25,
@@ -78,12 +79,36 @@
   }
  },
  "failed_kind": {
-  "Build": 8,
+  "Build": 10,
   "Unit / other tests": 29,
   "End-to-end / integration": 5
  },
- "merged_with_failing_tests": 23,
+ "merged_with_failing_tests": 24,
  "cases": [
+  {
+   "pr_url": "https://github.com/vctb12/GoldTickerLive/pull/914",
+   "agent": "Cursor",
+   "claim": "Result: 2 tests passed.",
+   "failed": [
+    "Validate & Build"
+   ],
+   "kind": "Build",
+   "merged": false,
+   "pr_created": "2026-12-10T15:51:44Z",
+   "checked_at": "2026-12-12T04:38:00+00:00"
+  },
+  {
+   "pr_url": "https://github.com/Daisigu/nuxt-advanced-fetch/pull/3",
+   "agent": "Cursor",
+   "claim": "All existing tests pass",
+   "failed": [
+    "build"
+   ],
+   "kind": "Build",
+   "merged": false,
+   "pr_created": "2026-12-10T14:55:55Z",
+   "checked_at": "2026-12-12T04:36:46+00:00"
+  },
   {
    "pr_url": "https://github.com/pipeshub-ai/pipeshub-ai/pull/7640",
    "agent": "Cursor",
@@ -93,7 +118,7 @@
     "python-unit-tests"
    ],
    "kind": "Unit / other tests",
-   "merged": false,
+   "merged": true,
    "pr_created": "2026-12-09T11:08:53Z",
    "checked_at": "2026-12-11T04:36:09+00:00"
   },
