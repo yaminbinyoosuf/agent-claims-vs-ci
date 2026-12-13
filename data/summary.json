@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:49:47+00:00",
+ "updated": "2026-12-13T04:49:41+00:00",
  "days": [
   "2026-11-01",
   "2026-11-02",
@@ -39,36 +39,37 @@
   "2026-12-07",
   "2026-12-08",
   "2026-12-09",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ],
  "total": {
-  "verified": 854,
+  "verified": 876,
   "mismatch": 44,
   "unverifiable": 150,
-  "judged": 898,
-  "rate": 4.9
+  "judged": 920,
+  "rate": 4.8
  },
  "agents": {
   "Claude Code": {
-   "verified": 312,
+   "verified": 320,
    "mismatch": 12,
    "unverifiable": 33,
-   "judged": 324,
-   "rate": 3.7
+   "judged": 332,
+   "rate": 3.6
   },
   "Cursor": {
-   "verified": 383,
+   "verified": 393,
    "mismatch": 28,
    "unverifiable": 108,
-   "judged": 411,
-   "rate": 6.8
+   "judged": 421,
+   "rate": 6.7
   },
   "Devin": {
-   "verified": 134,
+   "verified": 138,
    "mismatch": 3,
    "unverifiable": 9,
-   "judged": 137,
-   "rate": 2.2
+   "judged": 141,
+   "rate": 2.1
   },
   "Copilot": {
    "verified": 25,

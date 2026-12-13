@@ -1047,3 +1047,25 @@ https://github.com/TracecatHQ/tracecat/pull/4632,Devin,VERIFIED,"Tests passing (
 https://github.com/Worked-Fine-In-Dev/weirkey/pull/1,Devin,VERIFIED,15 tests pass on SQLite and Postgres 16.,,1,2026-12-10T23:23:44Z,2026-12-12T04:40:41+00:00
 https://github.com/jaredwray/hashery/pull/136,Cursor,VERIFIED,451 tests pass.,,1,2026-12-10T23:51:09Z,2026-12-12T04:38:13+00:00
 https://github.com/malachi-hq/malachi/pull/458,Claude Code,VERIFIED,All tests passing,,1,2026-12-10T23:52:57Z,2026-12-12T04:33:34+00:00
+https://github.com/jaredwray/hashery/pull/139,Cursor,VERIFIED,451 tests pass.,,1,2026-12-11T03:50:47Z,2026-12-13T04:37:00+00:00
+https://github.com/plethu/recite/pull/566,Claude Code,VERIFIED,9 tests pass.,,1,2026-12-11T03:57:15Z,2026-12-13T04:32:07+00:00
+https://github.com/neiljaywarner/refuge/pull/1092,Cursor,VERIFIED,All tests passed!,,1,2026-12-11T06:38:24Z,2026-12-13T04:35:57+00:00
+https://github.com/KevinTCoughlin/minecraft-server/pull/150,Cursor,VERIFIED,All tests pass: ./gradlew test (via ./gradlew build on Temurin 25),,1,2026-12-11T07:26:49Z,2026-12-13T04:35:47+00:00
+https://github.com/wangnaihe/w3cos/pull/527,Cursor,VERIFIED,"Tests pass (local suites below; CI check succeeded, including runtime suites, WPT smoke, and the linkage-size gate)",,1,2026-12-11T07:27:12Z,2026-12-13T04:35:46+00:00
+https://github.com/sssemimaster/semifab/pull/5,Claude Code,VERIFIED,73 tests pass.,,1,2026-12-11T07:59:48Z,2026-12-13T04:34:02+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/7828,Claude Code,VERIFIED,Unit tests pass,,1,2026-12-11T11:27:46Z,2026-12-13T04:33:22+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/7838,Claude Code,VERIFIED,Unit tests pass,,0,2026-12-11T11:48:09Z,2026-12-13T04:33:17+00:00
+https://github.com/WaiteM124/modules-site/pull/5,Cursor,VERIFIED,All 55 tests pass.,,1,2026-12-11T15:39:53Z,2026-12-13T04:36:07+00:00
+https://github.com/WaiteM124/modules-site/pull/6,Cursor,VERIFIED,Test results: 70 tests pass across 7 test files,,1,2026-12-11T15:51:29Z,2026-12-13T04:36:05+00:00
+https://github.com/metaworx/massimo/pull/665,Claude Code,VERIFIED,"""All tests passed (manual run)"" was still queued at the last look.",,1,2026-12-11T15:59:02Z,2026-12-13T04:32:35+00:00
+https://github.com/manju1807/jobwise-kit/pull/9,Claude Code,VERIFIED,"Tests pass: python -m uv run --with pytest --with openpyxl --with pdfminer.six --with python-docx python -m pytest -q (1912 passed, 3 skipped on Windows / Python 3.13); node --test integrations/browser/ hooks/ 13 passed",,1,2026-12-11T15:59:50Z,2026-12-13T04:34:14+00:00
+https://github.com/TracecatHQ/tracecat/pull/4640,Devin,VERIFIED,"Tests passing (validateactiontemplate for all 74 templates, pnpm -C frontend test -- src/components/icons.test.tsx)?",,1,2026-12-11T16:48:54Z,2026-12-13T04:39:25+00:00
+https://github.com/TracecatHQ/tracecat/pull/4642,Devin,VERIFIED,Tests passing (uv run pytest tests)?,,1,2026-12-11T17:32:04Z,2026-12-13T04:39:23+00:00
+https://github.com/headroomlabs-ai/headroom/pull/5264,Devin,VERIFIED,Unit tests pass (pytest),,1,2026-12-11T18:31:57Z,2026-12-13T04:39:05+00:00
+https://github.com/Eyevinn/open-live/pull/673,Claude Code,VERIFIED,"Unit tests pass: npx vitest run gives 212 files, 2771 tests, all passing",,1,2026-12-11T19:33:15Z,2026-12-13T04:33:35+00:00
+https://github.com/codeitlikemiley/spin/pull/7,Devin,VERIFIED,"Unit tests passing: spin-sqlite-inproc (4/4), spin-key-value-spin (2/2 including currentthread runtime + WAL reader test), spin-variables-env (3/3), spin-fast-http (15/15), spin-trigger-http (15/15).",,1,2026-12-11T19:50:01Z,2026-12-13T04:39:21+00:00
+https://github.com/AndreiCosovan/TempusTrace/pull/7,Cursor,VERIFIED,Unit tests pass,,1,2026-12-11T19:56:23Z,2026-12-13T04:37:27+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/7872,Cursor,VERIFIED,Unit tests pass,,1,2026-12-11T19:57:11Z,2026-12-13T04:37:26+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/7876,Cursor,VERIFIED,Unit tests pass,,1,2026-12-11T20:19:06Z,2026-12-13T04:36:56+00:00
+https://github.com/wwelden/AniConnect/pull/117,Cursor,VERIFIED,"All 993 tests passed locally, along with typechecking, actionlint and MCP manifest validation.",,1,2026-12-11T22:58:58Z,2026-12-13T04:36:43+00:00
+https://github.com/ticoteam/tico/pull/6487,Claude Code,VERIFIED,"Tests pass locally; new tests only guard a security or privacy boundary, data safety or a core contract",,1,2026-12-11T23:59:35Z,2026-12-13T04:34:27+00:00
