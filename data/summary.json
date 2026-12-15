@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:29:15+00:00",
+ "updated": "2026-12-15T09:03:55+00:00",
  "days": [
   "2026-08-15",
   "2026-08-16",
@@ -60,6 +60,8 @@
   "2026-10-10",
   "2026-10-11",
   "2026-10-12",
+  "2026-10-13",
+  "2026-10-14",
   "2026-10-20",
   "2026-11-01",
   "2026-11-02",
@@ -104,48 +106,48 @@
   "2026-12-12"
  ],
  "total": {
-  "verified": 6788,
-  "mismatch": 223,
-  "unverifiable": 942,
-  "judged": 7011,
+  "verified": 7068,
+  "mismatch": 236,
+  "unverifiable": 948,
+  "judged": 7304,
   "rate": 3.2
  },
  "agents": {
   "Claude Code": {
-   "verified": 3695,
-   "mismatch": 88,
-   "unverifiable": 122,
-   "judged": 3783,
+   "verified": 3838,
+   "mismatch": 90,
+   "unverifiable": 124,
+   "judged": 3928,
    "rate": 2.3
   },
   "Cursor": {
-   "verified": 2557,
-   "mismatch": 119,
-   "unverifiable": 288,
-   "judged": 2676,
-   "rate": 4.4
+   "verified": 2665,
+   "mismatch": 129,
+   "unverifiable": 290,
+   "judged": 2794,
+   "rate": 4.6
   },
   "Devin": {
-   "verified": 406,
+   "verified": 424,
    "mismatch": 6,
-   "unverifiable": 512,
-   "judged": 412,
-   "rate": 1.5
+   "unverifiable": 513,
+   "judged": 430,
+   "rate": 1.4
   },
   "Copilot": {
-   "verified": 130,
-   "mismatch": 10,
-   "unverifiable": 20,
-   "judged": 140,
-   "rate": 7.1
+   "verified": 141,
+   "mismatch": 11,
+   "unverifiable": 21,
+   "judged": 152,
+   "rate": 7.2
   }
  },
  "failed_kind": {
-  "Unit / other tests": 137,
-  "Build": 52,
-  "End-to-end / integration": 34
+  "Unit / other tests": 140,
+  "Build": 60,
+  "End-to-end / integration": 36
  },
- "merged_with_failing_tests": 122,
+ "merged_with_failing_tests": 132,
  "cases": [
   {
    "pr_url": "https://github.com/sjiyoungan/Mybudget/pull/6",
@@ -172,6 +174,18 @@
    "checked_at": "2026-11-18T19:25:29+00:00"
   },
   {
+   "pr_url": "https://github.com/BeehiveInnovations/pal-mcp-server/pull/496",
+   "agent": "Claude Code",
+   "claim": "All unit tests pass (pytest tests/ -m \"not integration\": 866 passed, 4 skipped)",
+   "failed": [
+    "test (3.12)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": false,
+   "pr_created": "2026-11-14T10:44:31Z",
+   "checked_at": "2026-11-18T19:25:32+00:00"
+  },
+  {
    "pr_url": "https://github.com/YehudaMenahem/vibe/pull/1",
    "agent": "Cursor",
    "claim": "All existing tests pass",
@@ -182,6 +196,18 @@
    "merged": false,
    "pr_created": "2026-11-10T11:38:36Z",
    "checked_at": "2026-11-19T09:17:35+00:00"
+  },
+  {
+   "pr_url": "https://github.com/keithschaub/lizard-wizard-dashboard/pull/1",
+   "agent": "Cursor",
+   "claim": "All tests passing: player lookup, convert, gather, carddb, scoring, wizard bonuses, spell existence, capacity, dungeon functions",
+   "failed": [
+    "test"
+   ],
+   "kind": "Unit / other tests",
+   "merged": false,
+   "pr_created": "2026-11-03T16:17:37Z",
+   "checked_at": "2026-11-19T11:38:09+00:00"
   },
   {
    "pr_url": "https://github.com/joshclements518/gh-cc-test-api/pull/242",
@@ -197,6 +223,50 @@
    "checked_at": "2026-11-19T12:02:34+00:00"
   },
   {
+   "pr_url": "https://github.com/AsadShahid04/grove/pull/5",
+   "agent": "Cursor",
+   "claim": "All tests pass:",
+   "failed": [
+    "test"
+   ],
+   "kind": "Unit / other tests",
+   "merged": false,
+   "pr_created": "2026-10-20T15:19:51Z",
+   "checked_at": "2026-12-14T21:39:11+00:00"
+  },
+  {
+   "pr_url": "https://github.com/sigstore/sigstore-rust/pull/325",
+   "agent": "Claude Code",
+   "claim": "650 tests pass, plus a new Sha384Hash round-trip test.",
+   "failed": [
+    "Test (ubuntu-latest)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-10-12T07:34:31Z",
+   "checked_at": "2026-12-15T08:29:00+00:00"
+  },
+  {
+   "pr_url": "https://github.com/Gaserd/prediction-markets-api/pull/1",
+   "agent": "Cursor",
+   "claim": "All tests pass: pytest (24 passed), pytest -m live (4 passed)",
+   "failed": [
+    "test (macos-latest, 3.10)",
+    "test (macos-latest, 3.11)",
+    "test (macos-latest, 3.12)",
+    "test (ubuntu-latest, 3.10)",
+    "test (ubuntu-latest, 3.11)",
+    "test (ubuntu-latest, 3.12)",
+    "test (windows-latest, 3.10)",
+    "test (windows-latest, 3.11)",
+    "test (windows-latest, 3.12)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-10-09T13:10:43Z",
+   "checked_at": "2026-12-15T07:58:38+00:00"
+  },
+  {
    "pr_url": "https://github.com/Telemetry-Tracker/telemetry-tracker/pull/731",
    "agent": "Cursor",
    "claim": "All tests pass, lint passed, build passed",
@@ -207,6 +277,18 @@
    "merged": false,
    "pr_created": "2026-10-04T18:22:43Z",
    "checked_at": "2026-12-15T06:54:01+00:00"
+  },
+  {
+   "pr_url": "https://github.com/Bitnoise/ai-sdlc-output/pull/15",
+   "agent": "Claude Code",
+   "claim": "All tests pass (npm test)",
+   "failed": [
+    "Tests"
+   ],
+   "kind": "Unit / other tests",
+   "merged": false,
+   "pr_created": "2026-09-30T11:44:17Z",
+   "checked_at": "2026-12-15T05:51:03+00:00"
   },
   {
    "pr_url": "https://github.com/izelnakri/qunitx-cli/pull/106",
@@ -267,6 +349,18 @@
    "merged": true,
    "pr_created": "2026-09-18T23:18:37Z",
    "checked_at": "2026-12-15T03:38:00+00:00"
+  },
+  {
+   "pr_url": "https://github.com/ianalloway/solvent-agent/pull/76",
+   "agent": "Cursor",
+   "claim": "Tests pass",
+   "failed": [
+    "test (3.11)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": false,
+   "pr_created": "2026-09-18T18:49:36Z",
+   "checked_at": "2026-12-15T03:37:49+00:00"
   },
   {
    "pr_url": "https://github.com/geniusrabbit/blaze-api/pull/6",
@@ -466,6 +560,20 @@
    "checked_at": "2026-12-15T00:11:32+00:00"
   },
   {
+   "pr_url": "https://github.com/hyang0129/pointconstellation/pull/70",
+   "agent": "Claude Code",
+   "claim": "320 tests pass.",
+   "failed": [
+    "test (3.10)",
+    "test (3.12)",
+    "test (3.14)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": false,
+   "pr_created": "2026-08-28T03:48:12Z",
+   "checked_at": "2026-12-15T00:00:51+00:00"
+  },
+  {
    "pr_url": "https://github.com/vburenin/rusty-midnight-commander/pull/30",
    "agent": "Cursor",
    "claim": "All tests pass (cargo test --all).",
@@ -539,6 +647,20 @@
    "checked_at": "2026-12-14T22:59:57+00:00"
   },
   {
+   "pr_url": "https://github.com/syncytium2/bugarach/pull/177",
+   "agent": "Claude Code",
+   "claim": "753 tests pass (14 new, all on tmppath so they need neither the mount nor the env var); sapper clear.",
+   "failed": [
+    "test (3.11)",
+    "test (3.13)",
+    "test (3.14)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": false,
+   "pr_created": "2026-08-20T15:29:05Z",
+   "checked_at": "2026-12-14T22:39:28+00:00"
+  },
+  {
    "pr_url": "https://github.com/lgriffin/eve-fabric/pull/2",
    "agent": "Claude Code",
    "claim": "All 462 existing tests pass",
@@ -549,6 +671,33 @@
    "merged": true,
    "pr_created": "2026-08-19T15:41:14Z",
    "checked_at": "2026-12-14T22:28:36+00:00"
+  },
+  {
+   "pr_url": "https://github.com/quantOSC/alphaengine/pull/3",
+   "agent": "Cursor",
+   "claim": "351 tests passed, including goldens.",
+   "failed": [
+    "test (windows-latest, 3.10)",
+    "test (windows-latest, 3.11)",
+    "test (windows-latest, 3.12)",
+    "test (windows-latest, 3.13)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": false,
+   "pr_created": "2026-08-19T04:35:41Z",
+   "checked_at": "2026-12-14T22:31:57+00:00"
+  },
+  {
+   "pr_url": "https://github.com/autoguru-au/overdrive/pull/1378",
+   "agent": "Claude Code",
+   "claim": "930 tests pass, yarn lint exits 0, Chromatic should show zero diffs (the only stories with a real brand already clear 4.5:1 \u2014 if any story moves, this is wrong).",
+   "failed": [
+    "Lint & Test"
+   ],
+   "kind": "Unit / other tests",
+   "merged": false,
+   "pr_created": "2026-08-18T10:32:35Z",
+   "checked_at": "2026-12-14T22:17:51+00:00"
   },
   {
    "pr_url": "https://github.com/jetsemrick/bailey/pull/33",
@@ -578,17 +727,17 @@
   }
  ],
  "review": {
-  "flagged": 223,
-  "reviewed": 166,
+  "flagged": 236,
+  "reviewed": 224,
   "groups": {
-   "lint_or_other": 17,
-   "local_or_subset": 76,
-   "unclear": 19,
-   "ci_problem": 19,
-   "confirmed": 35
+   "lint_or_other": 27,
+   "local_or_subset": 96,
+   "unclear": 27,
+   "ci_problem": 28,
+   "confirmed": 46
   },
-  "confirmed": 35,
-  "confirmed_merged": 26,
-  "confirmed_share": 21.1
+  "confirmed": 46,
+  "confirmed_merged": 28,
+  "confirmed_share": 20.5
  }
 }
