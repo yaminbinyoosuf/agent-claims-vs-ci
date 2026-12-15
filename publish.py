@@ -21,10 +21,13 @@ def stats_block(d: dict) -> str:
     days = d["days"]
     lines = [f"Updated {d['updated'][:10]}. PRs opened {days[0]} to {days[-1]} ({len(days)} days).", "",
              f"- PRs judged: **{t['judged']}**",
-             f"- Said tests pass while a test or build check failed: **{t['mismatch']} ({t['rate']}%)**",
+             f"- Said tests pass while a test or build check failed in CI: **{t['mismatch']} ({t['rate']}%)**",
              f"- Of those, merged anyway: **{d['merged_with_failing_tests']}**",
+             f"- Hand review: of {d['review']['reviewed']} of these PRs checked by a person, **{d['review']['confirmed']}** were clear false claims "
+             f"({d['review']['confirmed_merged']} merged). The rest ran tests locally or on a subset, ticked a checklist, hit an unrelated CI problem, "
+             f"failed only lint, or were unclear. A CI failure here is not by itself a false claim.",
              f"- Not counted (failure also on base branch, chronic, roll-up only, passed later, or CI still running): "
-             f"{t['unverifiable']}", "", "| Agent | Judged | Mismatch | Rate |", "|---|---:|---:|---:|"]
+             f"{t['unverifiable']}", "", "| Agent | Judged | CI failed | Rate |", "|---|---:|---:|---:|"]
     for name, a in sorted(d["agents"].items(), key=lambda kv: -kv[1]["judged"]):
         rate = f"{a['rate']}%" if a["judged"] >= 20 else "too few"
         lines.append(f"| {name} | {a['judged']} | {a['mismatch']} | {rate} |")
@@ -33,11 +36,12 @@ def stats_block(d: dict) -> str:
 
 def main() -> int:
     py = sys.executable
-    subprocess.run([py, str(RADAR / "radar.py"), "--recheck"], cwd=RADAR, check=True)
+    subprocess.run([py, str(RADAR / "scale.py"), "--recheck"], cwd=RADAR, check=True)
     (REPO / "data").mkdir(exist_ok=True)
-    subprocess.run([py, str(RADAR / "radar.py"), "--export", str(REPO / "data/summary.json"),
+    subprocess.run([py, str(RADAR / "scale.py"), "--public", str(REPO / "data/summary.json"),
                     "--csv", str(REPO / "data/prs.csv")], cwd=RADAR, check=True, capture_output=True)
     shutil.copy(RADAR / "radar.py", REPO / "radar.py")
+    shutil.copy(RADAR / "scale.py", REPO / "scale.py")
     d = json.loads((REPO / "data/summary.json").read_text())
     readme = (REPO / "README.md").read_text()
     a, b = "<!-- stats:start -->", "<!-- stats:end -->"

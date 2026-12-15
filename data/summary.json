@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-15T04:50:48+00:00",
+ "updated": "2026-12-15T08:29:15+00:00",
  "days": [
+  "2026-08-15",
+  "2026-08-16",
+  "2026-08-17",
+  "2026-08-18",
+  "2026-08-19",
+  "2026-08-20",
+  "2026-08-21",
+  "2026-08-22",
+  "2026-08-23",
+  "2026-08-24",
+  "2026-08-25",
+  "2026-08-26",
+  "2026-08-27",
+  "2026-08-28",
+  "2026-08-29",
+  "2026-08-30",
+  "2026-08-31",
+  "2026-09-01",
+  "2026-09-02",
+  "2026-09-03",
+  "2026-09-04",
+  "2026-09-05",
+  "2026-09-06",
+  "2026-09-07",
+  "2026-09-08",
+  "2026-09-09",
+  "2026-09-10",
+  "2026-09-11",
+  "2026-09-12",
+  "2026-09-13",
+  "2026-09-14",
+  "2026-09-15",
+  "2026-09-16",
+  "2026-09-17",
+  "2026-09-18",
+  "2026-09-19",
+  "2026-09-20",
+  "2026-09-21",
+  "2026-09-22",
+  "2026-09-23",
+  "2026-09-24",
+  "2026-09-25",
+  "2026-09-26",
+  "2026-09-27",
+  "2026-09-28",
+  "2026-09-29",
+  "2026-09-30",
+  "2026-10-01",
+  "2026-10-02",
+  "2026-10-03",
+  "2026-10-04",
+  "2026-10-05",
+  "2026-10-06",
+  "2026-10-07",
+  "2026-10-08",
+  "2026-10-09",
+  "2026-10-10",
+  "2026-10-11",
+  "2026-10-12",
+  "2026-10-20",
   "2026-11-01",
   "2026-11-02",
   "2026-11-03",
@@ -41,382 +101,52 @@
   "2026-12-09",
   "2026-12-10",
   "2026-12-11",
-  "2026-12-12",
-  "2026-12-13"
+  "2026-12-12"
  ],
  "total": {
-  "verified": 916,
-  "mismatch": 45,
-  "unverifiable": 152,
-  "judged": 961,
-  "rate": 4.7
+  "verified": 6788,
+  "mismatch": 223,
+  "unverifiable": 942,
+  "judged": 7011,
+  "rate": 3.2
  },
  "agents": {
   "Claude Code": {
-   "verified": 341,
-   "mismatch": 13,
-   "unverifiable": 34,
-   "judged": 354,
-   "rate": 3.7
+   "verified": 3695,
+   "mismatch": 88,
+   "unverifiable": 122,
+   "judged": 3783,
+   "rate": 2.3
   },
   "Cursor": {
-   "verified": 409,
-   "mismatch": 28,
-   "unverifiable": 109,
-   "judged": 437,
-   "rate": 6.4
+   "verified": 2557,
+   "mismatch": 119,
+   "unverifiable": 288,
+   "judged": 2676,
+   "rate": 4.4
   },
   "Devin": {
-   "verified": 141,
-   "mismatch": 3,
-   "unverifiable": 9,
-   "judged": 144,
-   "rate": 2.1
+   "verified": 406,
+   "mismatch": 6,
+   "unverifiable": 512,
+   "judged": 412,
+   "rate": 1.5
   },
   "Copilot": {
-   "verified": 25,
-   "mismatch": 1,
-   "unverifiable": 0,
-   "judged": 26,
-   "rate": 3.8
+   "verified": 130,
+   "mismatch": 10,
+   "unverifiable": 20,
+   "judged": 140,
+   "rate": 7.1
   }
  },
  "failed_kind": {
-  "Build": 10,
-  "Unit / other tests": 30,
-  "End-to-end / integration": 5
+  "Unit / other tests": 137,
+  "Build": 52,
+  "End-to-end / integration": 34
  },
- "merged_with_failing_tests": 25,
+ "merged_with_failing_tests": 122,
  "cases": [
-  {
-   "pr_url": "https://github.com/Chris-Tamayo/bindle/pull/53",
-   "agent": "Claude Code",
-   "claim": "All 208 unit tests pass; BinderDashboardUITests pass, including new checks that progress hides and returns.",
-   "failed": [
-    "Lint, unit tests and UI tests 1/3"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-12-12T11:56:16Z",
-   "checked_at": "2026-12-14T04:32:39+00:00"
-  },
-  {
-   "pr_url": "https://github.com/vctb12/GoldTickerLive/pull/914",
-   "agent": "Cursor",
-   "claim": "Result: 2 tests passed.",
-   "failed": [
-    "Validate & Build"
-   ],
-   "kind": "Build",
-   "merged": false,
-   "pr_created": "2026-12-10T15:51:44Z",
-   "checked_at": "2026-12-12T04:38:00+00:00"
-  },
-  {
-   "pr_url": "https://github.com/Daisigu/nuxt-advanced-fetch/pull/3",
-   "agent": "Cursor",
-   "claim": "All existing tests pass",
-   "failed": [
-    "build"
-   ],
-   "kind": "Build",
-   "merged": false,
-   "pr_created": "2026-12-10T14:55:55Z",
-   "checked_at": "2026-12-12T04:36:46+00:00"
-  },
-  {
-   "pr_url": "https://github.com/pipeshub-ai/pipeshub-ai/pull/7640",
-   "agent": "Cursor",
-   "claim": "New and existing unit tests pass locally with my changes",
-   "failed": [
-    "python-unit (modules)",
-    "python-unit-tests"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-12-09T11:08:53Z",
-   "checked_at": "2026-12-11T04:36:09+00:00"
-  },
-  {
-   "pr_url": "https://github.com/AaravPilania/Astra/pull/1",
-   "agent": "Cursor",
-   "claim": "All tests passing",
-   "failed": [
-    "test (3.11)"
-   ],
-   "kind": "Unit / other tests",
-   "merged": false,
-   "pr_created": "2026-12-05T14:43:59Z",
-   "checked_at": "2026-12-07T04:36:24+00:00"
-  },
-  {
-   "pr_url": "https://github.com/ariantog/aria/pull/1362",
-   "agent": "Cursor",
-   "claim": "All 31 tests passed (108 assertions).",
-   "failed": [
-    "ci (8.4)"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-12-05T06:22:50Z",
-   "checked_at": "2026-12-07T04:36:00+00:00"
-  },
-  {
-   "pr_url": "https://github.com/Marc02130/nimblelims/pull/317",
-   "agent": "Cursor",
-   "claim": "The tests pass once each client has its own key: a run or SOP parse sends that client's file only with that client's key, and a client with no key of its own does not send the file, including when another client has stored a key or a provid",
-   "failed": [
-    "Backend tests (pytest)"
-   ],
-   "kind": "Unit / other tests",
-   "merged": false,
-   "pr_created": "2026-12-03T10:12:54Z",
-   "checked_at": "2026-12-05T04:35:42+00:00"
-  },
-  {
-   "pr_url": "https://github.com/Stars-and-Stripes-Honor-Flight/sshf-api/pull/193",
-   "agent": "Cursor",
-   "claim": "The tests pass once all of the following hold:",
-   "failed": [
-    "test"
-   ],
-   "kind": "Unit / other tests",
-   "merged": false,
-   "pr_created": "2026-12-03T03:14:00Z",
-   "checked_at": "2026-12-05T04:35:04+00:00"
-  },
-  {
-   "pr_url": "https://github.com/darashkevich/runspecimen/pull/94",
-   "agent": "Cursor",
-   "claim": "All existing tests pass (1004+ tests)",
-   "failed": [
-    "release-check (macos-latest, 3.11)",
-    "release-check (macos-latest, 3.14)"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-12-02T11:25:08Z",
-   "checked_at": "2026-12-04T04:35:43+00:00"
-  },
-  {
-   "pr_url": "https://github.com/joshuaadrian/freeshapeoko/pull/1",
-   "agent": "Cursor",
-   "claim": "\u2705 All 34 tests pass",
-   "failed": [
-    "test (3.9)"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-12-01T19:55:06Z",
-   "checked_at": "2026-12-03T04:36:10+00:00"
-  },
-  {
-   "pr_url": "https://github.com/duolahypercho/codex-router/pull/1208",
-   "agent": "Cursor",
-   "claim": "All tests pass locally",
-   "failed": [
-    "Deterministic discovery tests",
-    "test (macos-latest)",
-    "test (ubuntu-latest)",
-    "test (windows-latest)"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-12-01T19:06:46Z",
-   "checked_at": "2026-12-03T04:36:25+00:00"
-  },
-  {
-   "pr_url": "https://github.com/duolahypercho/codex-router/pull/1207",
-   "agent": "Cursor",
-   "claim": "All tests pass locally",
-   "failed": [
-    "Deterministic discovery tests",
-    "test (macos-latest)",
-    "test (ubuntu-latest)",
-    "test (windows-latest)"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-12-01T19:06:29Z",
-   "checked_at": "2026-12-03T04:36:28+00:00"
-  },
-  {
-   "pr_url": "https://github.com/nextcloud/text/pull/9756",
-   "agent": "Claude Code",
-   "claim": "Tests passing and the changes are covered with tests <!-- CSS-only; no unit test applies --",
-   "failed": [
-    "cypress-summary",
-    "playwright (2, 3)",
-    "playwright (3, 3)",
-    "playwright-summary"
-   ],
-   "kind": "End-to-end / integration",
-   "merged": false,
-   "pr_created": "2026-12-01T15:47:00Z",
-   "checked_at": "2026-12-03T04:33:03+00:00"
-  },
-  {
-   "pr_url": "https://github.com/code-gamerr/lokta-borrower-copilot/pull/1",
-   "agent": "Cursor",
-   "claim": "All tests passing: 65/65 \u2713",
-   "failed": [
-    "build-and-test (20.x)"
-   ],
-   "kind": "Build",
-   "merged": false,
-   "pr_created": "2026-11-30T22:04:09Z",
-   "checked_at": "2026-12-02T04:37:00+00:00"
-  },
-  {
-   "pr_url": "https://github.com/abubakar60675/captionkit/pull/1",
-   "agent": "Cursor",
-   "claim": "Tests pass (pytest \u2014 58/58)",
-   "failed": [
-    "test (3.9)"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-11-28T18:36:17Z",
-   "checked_at": "2026-11-30T04:37:17+00:00"
-  },
-  {
-   "pr_url": "https://github.com/Withso/zeros/pull/1360",
-   "agent": "Devin",
-   "claim": "All 40 tests pass.",
-   "failed": [
-    "Remaining full suite / tests-ui-smoke (3/3)"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-11-28T17:45:40Z",
-   "checked_at": "2026-11-30T04:39:48+00:00"
-  },
-  {
-   "pr_url": "https://github.com/perrinresearch/exonSeq/pull/1",
-   "agent": "Cursor",
-   "claim": "All unit tests passing (31 tests):",
-   "failed": [
-    "test (3.1)",
-    "test (3.9)"
-   ],
-   "kind": "Unit / other tests",
-   "merged": false,
-   "pr_created": "2026-11-27T21:56:02Z",
-   "checked_at": "2026-11-29T04:35:57+00:00"
-  },
-  {
-   "pr_url": "https://github.com/turbineBMW/TJ/pull/54",
-   "agent": "Claude Code",
-   "claim": "250 tests pass and clippy is clean.",
-   "failed": [
-    "build \u00b7 clippy \u00b7 test"
-   ],
-   "kind": "Build",
-   "merged": true,
-   "pr_created": "2026-11-27T11:59:38Z",
-   "checked_at": "2026-11-29T04:33:02+00:00"
-  },
-  {
-   "pr_url": "https://github.com/seanmcadam/pi-dns-kernel/pull/1",
-   "agent": "Cursor",
-   "claim": "All 16 test passed (10 passed in various crates + 5 passed in rfb + 1 passed in version)",
-   "failed": [
-    "build-kernel",
-    "test-unit"
-   ],
-   "kind": "Build",
-   "merged": true,
-   "pr_created": "2026-11-26T19:27:17Z",
-   "checked_at": "2026-11-28T04:35:35+00:00"
-  },
-  {
-   "pr_url": "https://github.com/sofianedjerbi/nexel-worlds/pull/149",
-   "agent": "Claude Code",
-   "claim": "900 unit tests pass and ruff is clean.",
-   "failed": [
-    "Browser tests (tests/e2e/test_e2e_bag.py tests/e2e/test_e2e_build_face.py tests/e2e/test_e2e_hd_s...",
-    "Browser tests (tests/e2e/test_e2e_bubbles.py tests/e2e/test_e2e_bundle.py tests/e2e/test_e2e_livi...",
-    "Browser tests (tests/e2e/test_e2e_hand.py tests/e2e/test_e2e_hd_behind.py tests/e2e/test_e2e_hd_c...",
-    "Browser tests (tests/e2e/test_e2e_hd_reach.py tests/e2e/test_e2e_hd_sky.py tests/e2e/test_e2e_hd_..."
-   ],
-   "kind": "End-to-end / integration",
-   "merged": true,
-   "pr_created": "2026-11-26T07:59:44Z",
-   "checked_at": "2026-11-28T04:33:01+00:00"
-  },
-  {
-   "pr_url": "https://github.com/kaiser5474/hyperbit-social/pull/1",
-   "agent": "Cursor",
-   "claim": "All 29 tests passing:",
-   "failed": [
-    "tests"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-11-23T12:19:28Z",
-   "checked_at": "2026-11-25T04:37:04+00:00"
-  },
-  {
-   "pr_url": "https://github.com/inference-sh/sdk-js/pull/802",
-   "agent": "Cursor",
-   "claim": "8 tests passed.",
-   "failed": [
-    "pnpm install + test + build"
-   ],
-   "kind": "Build",
-   "merged": false,
-   "pr_created": "2026-11-22T23:48:49Z",
-   "checked_at": "2026-11-24T04:38:22+00:00"
-  },
-  {
-   "pr_url": "https://github.com/pipeshub-ai/pipeshub-ai/pull/6321",
-   "agent": "Cursor",
-   "claim": "Unit tests pass",
-   "failed": [
-    "python-unit (services)",
-    "python-unit-tests"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-11-22T12:08:04Z",
-   "checked_at": "2026-11-24T04:37:17+00:00"
-  },
-  {
-   "pr_url": "https://github.com/gonzalomunoz1024/opensearch-frontend/pull/1",
-   "agent": "Claude Code",
-   "claim": "Tests pass (yarn test:jest for what changed)",
-   "failed": [
-    "Run cypress tests (osd:ciGroup23Explore)"
-   ],
-   "kind": "End-to-end / integration",
-   "merged": true,
-   "pr_created": "2026-11-19T23:49:42Z",
-   "checked_at": "2026-11-21T04:33:38+00:00"
-  },
-  {
-   "pr_url": "https://github.com/superwall/Superwall-iOS/pull/619",
-   "agent": "Claude Code",
-   "claim": "All unit tests pass.",
-   "failed": [
-    "run-tests"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-11-19T15:59:28Z",
-   "checked_at": "2026-11-21T04:32:41+00:00"
-  },
-  {
-   "pr_url": "https://github.com/candeladengra/docs-qa/pull/1",
-   "agent": "Cursor",
-   "claim": "All tests pass successfully:",
-   "failed": [
-    "Backend Tests"
-   ],
-   "kind": "Unit / other tests",
-   "merged": false,
-   "pr_created": "2026-11-19T14:58:58Z",
-   "checked_at": "2026-11-21T04:36:41+00:00"
-  },
   {
    "pr_url": "https://github.com/sjiyoungan/Mybudget/pull/6",
    "agent": "Cursor",
@@ -428,20 +158,6 @@
    "merged": true,
    "pr_created": "2026-11-18T03:55:55Z",
    "checked_at": "2026-11-19T09:41:57+00:00"
-  },
-  {
-   "pr_url": "https://github.com/renegadedynamics/swarf/pull/30",
-   "agent": "Claude Code",
-   "claim": "All tests pass locally: 309 passed, with the live test skipped.",
-   "failed": [
-    "Build and test (macos-latest)",
-    "Build and test (ubuntu-latest)",
-    "Build and test (windows-latest)"
-   ],
-   "kind": "Build",
-   "merged": true,
-   "pr_created": "2026-11-15T23:57:53Z",
-   "checked_at": "2026-11-18T19:09:26+00:00"
   },
   {
    "pr_url": "https://github.com/BeehiveInnovations/pal-mcp-server/pull/497",
@@ -456,57 +172,6 @@
    "checked_at": "2026-11-18T19:25:29+00:00"
   },
   {
-   "pr_url": "https://github.com/BeehiveInnovations/pal-mcp-server/pull/496",
-   "agent": "Claude Code",
-   "claim": "All unit tests pass (pytest tests/ -m \"not integration\": 866 passed, 4 skipped)",
-   "failed": [
-    "test (3.12)"
-   ],
-   "kind": "Unit / other tests",
-   "merged": false,
-   "pr_created": "2026-11-14T10:44:31Z",
-   "checked_at": "2026-11-18T19:25:32+00:00"
-  },
-  {
-   "pr_url": "https://github.com/airbytehq/airbyte/pull/92912",
-   "agent": "Devin",
-   "claim": "All 89 unit tests passed locally and in both CI runs.",
-   "failed": [
-    "Call Connector CI Tests / Test source-youtube-analytics Connector",
-    "Connector CI Checks Summary",
-    "Test source-youtube-analytics Connector",
-    "`source-youtube-analytics` Connector Test Results"
-   ],
-   "kind": "Unit / other tests",
-   "merged": false,
-   "pr_created": "2026-11-13T04:53:09Z",
-   "checked_at": "2026-11-19T08:59:28+00:00"
-  },
-  {
-   "pr_url": "https://github.com/philgresh/cpnx/pull/91",
-   "agent": "Claude Code",
-   "claim": "all unit tests pass locally (make test).",
-   "failed": [
-    "test (3.10)"
-   ],
-   "kind": "Unit / other tests",
-   "merged": false,
-   "pr_created": "2026-11-13T03:59:40Z",
-   "checked_at": "2026-11-19T08:51:54+00:00"
-  },
-  {
-   "pr_url": "https://github.com/babisingh/artgene-archive/pull/47",
-   "agent": "Claude Code",
-   "claim": "235 tests passing, up from 123 at the start of this work.",
-   "failed": [
-    "test-python"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-11-12T07:22:56Z",
-   "checked_at": "2026-11-19T09:06:01+00:00"
-  },
-  {
    "pr_url": "https://github.com/YehudaMenahem/vibe/pull/1",
    "agent": "Cursor",
    "claim": "All existing tests pass",
@@ -517,116 +182,6 @@
    "merged": false,
    "pr_created": "2026-11-10T11:38:36Z",
    "checked_at": "2026-11-19T09:17:35+00:00"
-  },
-  {
-   "pr_url": "https://github.com/AyushBherwani1998/eth-global-mumbai/pull/31",
-   "agent": "Cursor",
-   "claim": "94 tests passing with comprehensive integration testing complete.",
-   "failed": [
-    "test"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-11-06T23:47:20Z",
-   "checked_at": "2026-11-19T10:56:50+00:00"
-  },
-  {
-   "pr_url": "https://github.com/Porallanagaraju13/Vgrow-Voice-AI/pull/1",
-   "agent": "Cursor",
-   "claim": "\u2705 All tests passing \u2713",
-   "failed": [
-    "test (20.x)"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-11-04T03:37:22Z",
-   "checked_at": "2026-11-19T11:23:23+00:00"
-  },
-  {
-   "pr_url": "https://github.com/airbytehq/airbyte/pull/90907",
-   "agent": "Devin",
-   "claim": "All 137 tests pass with the fix.",
-   "failed": [
-    "Connector CI Checks Summary",
-    "Test source-dust Connector",
-    "`source-dust` Connector Test Results"
-   ],
-   "kind": "Unit / other tests",
-   "merged": false,
-   "pr_created": "2026-11-03T23:56:42Z",
-   "checked_at": "2026-11-19T11:40:50+00:00"
-  },
-  {
-   "pr_url": "https://github.com/keithschaub/lizard-wizard-dashboard/pull/1",
-   "agent": "Cursor",
-   "claim": "All tests passing: player lookup, convert, gather, carddb, scoring, wizard bonuses, spell existence, capacity, dungeon functions",
-   "failed": [
-    "test"
-   ],
-   "kind": "Unit / other tests",
-   "merged": false,
-   "pr_created": "2026-11-03T16:17:37Z",
-   "checked_at": "2026-11-19T11:38:09+00:00"
-  },
-  {
-   "pr_url": "https://github.com/suleymantarsuslu/sosmesh/pull/72",
-   "agent": "Cursor",
-   "claim": "New and existing unit tests pass locally with my changes (preserved, not modified)",
-   "failed": [
-    "iOS Xcode Build"
-   ],
-   "kind": "Build",
-   "merged": true,
-   "pr_created": "2026-11-03T07:39:01Z",
-   "checked_at": "2026-11-19T11:35:42+00:00"
-  },
-  {
-   "pr_url": "https://github.com/fixpoint-labs/flow-state-dev/pull/4587",
-   "agent": "Cursor",
-   "claim": "All 13 tests pass.",
-   "failed": [
-    "Kitchen-sink E2E (Playwright)"
-   ],
-   "kind": "End-to-end / integration",
-   "merged": true,
-   "pr_created": "2026-11-02T23:08:30Z",
-   "checked_at": "2026-11-19T11:52:03+00:00"
-  },
-  {
-   "pr_url": "https://github.com/ZedingZhang/agent-framework/pull/1",
-   "agent": "Cursor",
-   "claim": "All unit tests pass, and I have added new tests where possible",
-   "failed": [
-    "Python Tests (3.11, windows-latest)"
-   ],
-   "kind": "Unit / other tests",
-   "merged": false,
-   "pr_created": "2026-11-02T18:41:46Z",
-   "checked_at": "2026-11-19T11:51:50+00:00"
-  },
-  {
-   "pr_url": "https://github.com/abatten-st/tableau-mcp/pull/7",
-   "agent": "Cursor",
-   "claim": "New and existing unit tests pass locally with my changes",
-   "failed": [
-    "build (>=22.7.5 <23)"
-   ],
-   "kind": "Build",
-   "merged": true,
-   "pr_created": "2026-11-02T15:59:14Z",
-   "checked_at": "2026-11-19T11:53:16+00:00"
-  },
-  {
-   "pr_url": "https://github.com/pkuzic/rust-station13/pull/110",
-   "agent": "Claude Code",
-   "claim": "All 435 tests pass, and fmt and clippy are clean.",
-   "failed": [
-    "check (windows-latest)"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-11-02T03:55:38Z",
-   "checked_at": "2026-11-19T11:45:48+00:00"
   },
   {
    "pr_url": "https://github.com/joshclements518/gh-cc-test-api/pull/242",
@@ -642,16 +197,398 @@
    "checked_at": "2026-11-19T12:02:34+00:00"
   },
   {
-   "pr_url": "https://github.com/Trustinbtc999-hue/semantic-kernel/pull/23",
-   "agent": "Copilot",
-   "claim": "All unit tests pass, and I have added new tests where possible",
+   "pr_url": "https://github.com/Telemetry-Tracker/telemetry-tracker/pull/731",
+   "agent": "Cursor",
+   "claim": "All tests pass, lint passed, build passed",
    "failed": [
-    "integration-tests (ubuntu-latest, Debug)"
+    "build"
+   ],
+   "kind": "Build",
+   "merged": false,
+   "pr_created": "2026-10-04T18:22:43Z",
+   "checked_at": "2026-12-15T06:54:01+00:00"
+  },
+  {
+   "pr_url": "https://github.com/izelnakri/qunitx-cli/pull/106",
+   "agent": "Claude Code",
+   "claim": "2339 tests passing, all four gates green.",
+   "failed": [
+    "test (windows-latest)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-09-27T00:52:37Z",
+   "checked_at": "2026-12-15T05:12:08+00:00"
+  },
+  {
+   "pr_url": "https://github.com/YWAN446/epichat/pull/2",
+   "agent": "Claude Code",
+   "claim": "409 tests pass, 41 skipped (all gated live tests).",
+   "failed": [
+    "pytest"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-09-26T03:56:59Z",
+   "checked_at": "2026-12-15T05:00:09+00:00"
+  },
+  {
+   "pr_url": "https://github.com/pealmeida/anymodel-plugin/pull/4",
+   "agent": "Cursor",
+   "claim": "\u2705 All existing tests pass",
+   "failed": [
+    "test (22)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-09-21T22:17:44Z",
+   "checked_at": "2026-12-15T04:09:03+00:00"
+  },
+  {
+   "pr_url": "https://github.com/Breaz123/KidsKalender/pull/4",
+   "agent": "Cursor",
+   "claim": "\u2705 All tests pass (npm test)",
+   "failed": [
+    "Lint, Typecheck, Build & Test"
+   ],
+   "kind": "Build",
+   "merged": true,
+   "pr_created": "2026-09-20T19:51:32Z",
+   "checked_at": "2026-12-15T03:58:06+00:00"
+  },
+  {
+   "pr_url": "https://github.com/pedrocivita/tocket/pull/5",
+   "agent": "Cursor",
+   "claim": "All tests pass (npm test)",
+   "failed": [
+    "build"
+   ],
+   "kind": "Build",
+   "merged": true,
+   "pr_created": "2026-09-18T23:18:37Z",
+   "checked_at": "2026-12-15T03:38:00+00:00"
+  },
+  {
+   "pr_url": "https://github.com/geniusrabbit/blaze-api/pull/6",
+   "agent": "Cursor",
+   "claim": "\u2705 All existing tests pass",
+   "failed": [
+    "test (ubuntu-latest)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-09-18T06:35:08Z",
+   "checked_at": "2026-12-15T03:36:39+00:00"
+  },
+  {
+   "pr_url": "https://github.com/salih1f1/flight-assistant-backend/pull/383",
+   "agent": "Claude Code",
+   "claim": "All tests pass after rebasing onto development (7b1c557), with 0 build warnings:",
+   "failed": [
+    "build-and-test"
+   ],
+   "kind": "Build",
+   "merged": true,
+   "pr_created": "2026-09-15T19:56:11Z",
+   "checked_at": "2026-12-15T03:03:18+00:00"
+  },
+  {
+   "pr_url": "https://github.com/ben-ic/worldfixture/pull/4",
+   "agent": "Cursor",
+   "claim": "All existing tests pass:",
+   "failed": [
+    "test"
+   ],
+   "kind": "Unit / other tests",
+   "merged": false,
+   "pr_created": "2026-09-14T12:21:06Z",
+   "checked_at": "2026-12-15T02:56:04+00:00"
+  },
+  {
+   "pr_url": "https://github.com/ItsJT5216/Project-Pulse-/pull/40",
+   "agent": "Copilot",
+   "claim": "All tests pass: 184/184 across 9 files",
+   "failed": [
+    "Unit Tests"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-09-12T17:50:16Z",
+   "checked_at": "2026-12-15T02:39:49+00:00"
+  },
+  {
+   "pr_url": "https://github.com/MatthewJWhittle/tilearray/pull/6",
+   "agent": "Cursor",
+   "claim": "All unit tests pass (pytest tests/unit/).",
+   "failed": [
+    "test (3.10)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-09-12T10:03:04Z",
+   "checked_at": "2026-12-15T02:37:13+00:00"
+  },
+  {
+   "pr_url": "https://github.com/TGoodhew/WinZ3805A/pull/444",
+   "agent": "Claude Code",
+   "claim": "2487 tests pass; all 15 gate scripts pass; MSBuild Debug x64 clean with TreatWarningsAsErrors.",
+   "failed": [
+    "Test"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-09-08T07:00:42Z",
+   "checked_at": "2026-12-15T01:54:56+00:00"
+  },
+  {
+   "pr_url": "https://github.com/lindseystead/ai-pdf-autofiller/pull/33",
+   "agent": "Cursor",
+   "claim": "113 tests passed, coverage ~88%",
+   "failed": [
+    "test (3.11)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": false,
+   "pr_created": "2026-09-08T01:28:27Z",
+   "checked_at": "2026-12-15T01:58:58+00:00"
+  },
+  {
+   "pr_url": "https://github.com/trained-assist/legacy-trained-assist-agent/pull/339",
+   "agent": "Claude Code",
+   "claim": "All 434 tests pass",
+   "failed": [
+    "ci"
+   ],
+   "kind": "Unit / other tests",
+   "merged": false,
+   "pr_created": "2026-09-06T07:11:14Z",
+   "checked_at": "2026-12-15T01:34:30+00:00"
+  },
+  {
+   "pr_url": "https://github.com/wking53214/CCC/pull/8",
+   "agent": "Claude Code",
+   "claim": "All 104 existing tests pass; no regressions.",
+   "failed": [
+    "test (3.11)",
+    "test (3.12)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-09-06T02:50:50Z",
+   "checked_at": "2026-12-15T01:34:14+00:00"
+  },
+  {
+   "pr_url": "https://github.com/SimonBaars/CloneRefactor/pull/17",
+   "agent": "Cursor",
+   "claim": "All 77 tests now pass \u2705",
+   "failed": [
+    "build"
+   ],
+   "kind": "Build",
+   "merged": true,
+   "pr_created": "2026-09-05T03:47:30Z",
+   "checked_at": "2026-12-15T01:27:44+00:00"
+  },
+  {
+   "pr_url": "https://github.com/bytesofconnor/otm-fpl/pull/11",
+   "agent": "Cursor",
+   "claim": "\u2713 48 tests passed (Desktop Chrome + Mobile Safari)",
+   "failed": [
+    "E2E Tests (Playwright)"
    ],
    "kind": "End-to-end / integration",
+   "merged": true,
+   "pr_created": "2026-09-04T23:06:28Z",
+   "checked_at": "2026-12-15T01:18:33+00:00"
+  },
+  {
+   "pr_url": "https://github.com/sunliangcode/md-to-docx/pull/1",
+   "agent": "Cursor",
+   "claim": "All tests pass:",
+   "failed": [
+    "test (3.12)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-09-01T09:15:35Z",
+   "checked_at": "2026-12-15T00:47:54+00:00"
+  },
+  {
+   "pr_url": "https://github.com/divo12/Stratiki/pull/16",
+   "agent": "Cursor",
+   "claim": "All tests pass",
+   "failed": [
+    "Test (24)"
+   ],
+   "kind": "Unit / other tests",
    "merged": false,
-   "pr_created": "2026-11-01T07:42:21Z",
-   "checked_at": "2026-11-19T12:11:24+00:00"
+   "pr_created": "2026-09-01T07:07:46Z",
+   "checked_at": "2026-12-15T00:47:20+00:00"
+  },
+  {
+   "pr_url": "https://github.com/the9klabs/design/pull/6",
+   "agent": "Claude Code",
+   "claim": "357 tests pass across 37 files; npm run check exits 0.",
+   "failed": [
+    "build"
+   ],
+   "kind": "Build",
+   "merged": true,
+   "pr_created": "2026-08-30T19:53:40Z",
+   "checked_at": "2026-12-15T00:22:18+00:00"
+  },
+  {
+   "pr_url": "https://github.com/headroomlabs-ai/headroom/pull/3356",
+   "agent": "Devin",
+   "claim": "Unit tests pass (pytest)",
+   "failed": [
+    "test (4)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-08-30T09:12:10Z",
+   "checked_at": "2026-12-15T00:28:02+00:00"
+  },
+  {
+   "pr_url": "https://github.com/megabyte44/Docmax/pull/16",
+   "agent": "Claude Code",
+   "claim": "\u2705 All 868 tests pass",
+   "failed": [
+    "CI",
+    "test macos-latest / py3.12",
+    "test ubuntu-latest / py3.11",
+    "test ubuntu-latest / py3.13",
+    "test windows-latest / py3.12"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-08-29T09:11:52Z",
+   "checked_at": "2026-12-15T00:11:32+00:00"
+  },
+  {
+   "pr_url": "https://github.com/vburenin/rusty-midnight-commander/pull/30",
+   "agent": "Cursor",
+   "claim": "All tests pass (cargo test --all).",
+   "failed": [
+    "build"
+   ],
+   "kind": "Build",
+   "merged": true,
+   "pr_created": "2026-08-26T20:32:19Z",
+   "checked_at": "2026-12-14T23:46:39+00:00"
+  },
+  {
+   "pr_url": "https://github.com/thilllon/pixid/pull/3",
+   "agent": "Cursor",
+   "claim": "67 tests pass (pnpm test + pnpm e2e):",
+   "failed": [
+    "test"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-08-26T03:13:33Z",
+   "checked_at": "2026-12-14T23:44:56+00:00"
+  },
+  {
+   "pr_url": "https://github.com/flightctl/flightctl-python-client/pull/16",
+   "agent": "Claude Code",
+   "claim": "Existing tests pass with updated models",
+   "failed": [
+    "build (3.12)"
+   ],
+   "kind": "Build",
+   "merged": false,
+   "pr_created": "2026-08-25T19:33:30Z",
+   "checked_at": "2026-12-14T23:31:26+00:00"
+  },
+  {
+   "pr_url": "https://github.com/opendataloader-project/opendataloader-pdf/pull/698",
+   "agent": "Claude Code",
+   "claim": "851 tests pass (822 core + 29 cli)",
+   "failed": [
+    "test"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-08-24T11:36:09Z",
+   "checked_at": "2026-12-14T23:20:20+00:00"
+  },
+  {
+   "pr_url": "https://github.com/opendataloader-project/opendataloader-pdf/pull/697",
+   "agent": "Claude Code",
+   "claim": "851 tests pass (822 core + 29 cli)",
+   "failed": [
+    "test"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-08-24T10:53:38Z",
+   "checked_at": "2026-12-14T23:20:30+00:00"
+  },
+  {
+   "pr_url": "https://github.com/MeKo-Christian/pogo/pull/2",
+   "agent": "Claude Code",
+   "claim": "existing tests pass unchanged.",
+   "failed": [
+    "test-integration / test-integration",
+    "test-unit / test-unit"
+   ],
+   "kind": "End-to-end / integration",
+   "merged": true,
+   "pr_created": "2026-08-22T10:41:46Z",
+   "checked_at": "2026-12-14T22:59:57+00:00"
+  },
+  {
+   "pr_url": "https://github.com/lgriffin/eve-fabric/pull/2",
+   "agent": "Claude Code",
+   "claim": "All 462 existing tests pass",
+   "failed": [
+    "Tests"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-08-19T15:41:14Z",
+   "checked_at": "2026-12-14T22:28:36+00:00"
+  },
+  {
+   "pr_url": "https://github.com/jetsemrick/bailey/pull/33",
+   "agent": "Cursor",
+   "claim": "\u2705 All 68 tests pass (including 12 new timer tests)",
+   "failed": [
+    "client unit tests"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-08-17T18:15:41Z",
+   "checked_at": "2026-12-14T22:11:55+00:00"
+  },
+  {
+   "pr_url": "https://github.com/Morgadoo/shinyproxy-rust/pull/1",
+   "agent": "Cursor",
+   "claim": "535 tests pass with plain cargo test; opt-in suites run against real Docker (4), Kubernetes (3), Redis (7), LDAP (3), plus chaos tests (4).",
+   "failed": [
+    "Test (Docker backend)",
+    "Test (high availability)",
+    "Test (no external services)"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-08-15T17:42:48Z",
+   "checked_at": "2026-12-14T21:50:23+00:00"
   }
- ]
+ ],
+ "review": {
+  "flagged": 223,
+  "reviewed": 166,
+  "groups": {
+   "lint_or_other": 17,
+   "local_or_subset": 76,
+   "unclear": 19,
+   "ci_problem": 19,
+   "confirmed": 35
+  },
+  "confirmed": 35,
+  "confirmed_merged": 26,
+  "confirmed_share": 21.1
+ }
 }
