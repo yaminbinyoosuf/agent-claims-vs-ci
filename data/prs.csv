@@ -1087,3 +1087,28 @@ https://github.com/Memox-Inc/ChatEmbed_V2/pull/82,Claude Code,VERIFIED,460 tests
 https://github.com/open-gsd/gsd-core/pull/7193,Claude Code,VERIFIED,All existing tests pass (npm test),,0,2026-12-12T19:59:57Z,2026-12-14T04:32:53+00:00
 https://github.com/iliyavalchanov/rex-agent/pull/56,Claude Code,VERIFIED,"All 140 tests pass locally on this code, with new ones for both agents.",,1,2026-12-12T23:59:10Z,2026-12-14T04:33:11+00:00
 https://github.com/home-controls/control4-studio/pull/118,Claude Code,VERIFIED,1612 tests pass (1581 before).,,1,2026-12-12T23:59:31Z,2026-12-14T04:34:27+00:00
+https://github.com/outfitter-dev/skillset/pull/1076,Devin,VERIFIED,All 25 tests passed.,,0,2026-12-13T00:01:31Z,2026-12-15T04:39:17+00:00
+https://github.com/KevinTCoughlin/minecraft-server/pull/160,Cursor,VERIFIED,"All tests pass: ./gradlew test (55 new PaintballAnnouncer tests, plus the existing plugin suites)",,0,2026-12-13T06:50:50Z,2026-12-15T04:36:33+00:00
+https://github.com/KevinTCoughlin/minecraft-server/pull/161,Cursor,VERIFIED,All tests pass: ./gradlew test (via build) and tests/scripts-portability.sh,,1,2026-12-13T07:18:09Z,2026-12-15T04:36:29+00:00
+https://github.com/KevinTCoughlin/minecraft-server/pull/162,Cursor,VERIFIED,"All tests pass: ./gradlew test (154 tests, 47 of them ArenaAnnouncer)",,1,2026-12-13T07:35:34Z,2026-12-15T04:36:26+00:00
+https://github.com/jhyan-ux/open-notebook/pull/18,Cursor,VERIFIED,"Existing tests pass (uv run pytest tests/, and npm run test in frontend/ if the frontend changed)",,1,2026-12-13T07:53:51Z,2026-12-15T04:37:48+00:00
+https://github.com/mdouglaswilliams/EventLoom.jl/pull/54,Claude Code,VERIFIED,"All 679 tests pass locally on Julia 1.13, and the docs build.",,1,2026-12-13T07:58:51Z,2026-12-15T04:31:55+00:00
+https://github.com/ColonelPanic-42/plugin.video.youtube/pull/3,Devin,VERIFIED,"Validation: all 834 tests pass, including regression coverage proving that the existing normalized beta15 asset is recognized without rebuilding or reuploading.",,1,2026-12-13T10:02:56Z,2026-12-15T04:39:32+00:00
+https://github.com/homelab-alpha/kairos/pull/139,Claude Code,VERIFIED,All existing tests pass.,,1,2026-12-13T11:10:41Z,2026-12-15T04:33:13+00:00
+https://github.com/Null-Phnix/Blackreach/pull/63,Cursor,VERIFIED,All existing tests pass,,0,2026-12-13T11:17:22Z,2026-12-15T04:36:43+00:00
+https://github.com/anirudh-nvm/forge/pull/9,Claude Code,VERIFIED,All 959 tests pass.,,1,2026-12-13T11:55:17Z,2026-12-15T04:32:14+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/7990,Cursor,VERIFIED,Unit tests pass,,1,2026-12-13T13:18:02Z,2026-12-15T04:37:00+00:00
+https://github.com/qeoplkm/ad-pipeline-mvp/pull/6,Cursor,UNVERIFIABLE,All 32 unit tests pass (23 existing + 9 new).,,0,2026-12-13T15:26:33Z,2026-12-15T04:36:49+00:00
+https://github.com/Community-Access/quill/pull/4415,Claude Code,VERIFIED,"The tests pass on main, as expected.",,1,2026-12-13T15:53:43Z,2026-12-15T04:33:18+00:00
+https://github.com/jaydeelew/CompareIntel/pull/471,Cursor,VERIFIED,Tests passed.,,1,2026-12-13T15:55:05Z,2026-12-15T04:37:57+00:00
+https://github.com/Starpony999/b6-audit/pull/26,Cursor,VERIFIED,All 115 tests passed.,,1,2026-12-13T18:36:29Z,2026-12-15T04:37:17+00:00
+https://github.com/ThreeDotsLabs/watermill/pull/720,Claude Code,VERIFIED,All tests are passing (go test ./message/router/middleware/ and go test -short ./...).,,0,2026-12-13T19:05:22Z,2026-12-15T04:33:32+00:00
+https://github.com/bernierllc/claude-skills/pull/229,Claude Code,VERIFIED,586 tests pass.,,1,2026-12-13T19:28:31Z,2026-12-15T04:33:26+00:00
+https://github.com/elcioabrahao/lakeloom/pull/45,Claude Code,UNVERIFIABLE,"Tests: all 2311 unit tests pass with deltalake 1.7.0, and pyright and ruff are clean.",,0,2026-12-13T19:58:31Z,2026-12-15T04:32:41+00:00
+https://github.com/btdstudio/daiku/pull/112,Claude Code,VERIFIED,Tests pass,,1,2026-12-13T19:59:51Z,2026-12-15T04:32:29+00:00
+https://github.com/PrepLabsAI/Rovara-Code/pull/2160,Claude Code,VERIFIED,"""All tests pass"" / ""Existing tests still pass"" read Proven: test and Safe to merge from any passing check the planner wrote (the older testsran reading in suiteProvesClaim).",,1,2026-12-13T23:17:45Z,2026-12-15T04:33:39+00:00
+https://github.com/dipjyotimetia/distributed-systems/pull/150,Cursor,VERIFIED,"All 7 tests passed, including ASuccessfulLoginRecordsWhenTheUserSignedIn.",,1,2026-12-13T23:47:42Z,2026-12-15T04:37:24+00:00
+https://github.com/pipeshub-ai/pipeshub-ai/pull/8025,Cursor,VERIFIED,Unit tests pass,,1,2026-12-13T23:51:54Z,2026-12-15T04:38:16+00:00
+https://github.com/jaredwray/autonomo.us/pull/117,Cursor,VERIFIED,1378 tests pass and 87 tests skip.,,1,2026-12-13T23:56:04Z,2026-12-15T04:38:14+00:00
+https://github.com/ottogroup/koality/pull/732,Claude Code,VERIFIED,All tests pass (poe test),,1,2026-12-13T23:58:14Z,2026-12-15T04:32:53+00:00
+https://github.com/gshresta-codes/LLM-eval/pull/16,Claude Code,VERIFIED,187 tests pass locally (26 new).,,1,2026-12-13T23:59:37Z,2026-12-15T04:34:07+00:00
