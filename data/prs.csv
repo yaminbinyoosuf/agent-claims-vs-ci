@@ -6936,7 +6936,7 @@ https://github.com/mrzmyr/pixy-mood-tracker-app/pull/768,Cursor,VERIFIED,All exi
 https://github.com/lesomnus/loft/pull/72,Claude Code,VERIFIED,All 22 tests pass with it.,,1,2026-10-13T07:25:26Z,2026-12-15T08:41:08+00:00,
 https://github.com/webiny/webiny-js/pull/5977,Claude Code,VERIFIED,"All tests pass locally: aws-ddb on DDB (7 tests), aws-ddb-os against OpenSearch 3.3.2 in Docker, standalone-sql on SQLite and on PGlite.",,1,2026-10-13T07:29:45Z,2026-12-15T08:41:05+00:00,
 https://github.com/snabs1993/TBCAD/pull/22,Claude Code,VERIFIED,All 509 tests pass locally with clang and -Werror.,,1,2026-10-13T07:33:15Z,2026-12-15T08:41:03+00:00,
-https://github.com/dimipaun/fugaro/pull/319,Claude Code,CI_FAILED,test passed on origin/base-cut and was newly broken by the first,test,1,2026-10-13T07:33:38Z,2026-12-15T08:41:02+00:00,
+https://github.com/dimipaun/fugaro/pull/319,Claude Code,CI_FAILED,test passed on origin/base-cut and was newly broken by the first,test,1,2026-10-13T07:33:38Z,2026-12-15T08:41:02+00:00,unclear
 https://github.com/average-web-dev/aasdk/pull/15,Claude Code,VERIFIED,All 105 unit tests pass under ASan/UBSan with -fno-sanitize-recover=undefined (Debian trixie container); baseline before the change: 97 tests.,,1,2026-10-13T07:35:59Z,2026-12-15T08:40:59+00:00,
 https://github.com/Partners-in-Biz/pib-paperclip/pull/54,Claude Code,VERIFIED,"test: 1125 tests pass (69 files), all new tests pass",,1,2026-10-13T07:37:06Z,2026-12-15T08:40:57+00:00,
 https://github.com/incendiary/HopStock/pull/48,Claude Code,VERIFIED,"✅ All tests pass: npm test, npm run lint, npm run build",,1,2026-10-13T07:37:33Z,2026-12-15T08:40:55+00:00,
@@ -6946,7 +6946,7 @@ https://github.com/scalefocus/skilly/pull/164,Claude Code,VERIFIED,"Unit tests p
 https://github.com/CSOAI-ORG/councilof-ai/pull/3120,Cursor,VERIFIED,The 6 tests pass on each merged file.,,0,2026-10-13T07:45:07Z,2026-12-15T08:45:53+00:00,
 https://github.com/binaricat/Netcatty/pull/3650,Cursor,VERIFIED,"55 tests passed here, including a run where /usr/bin/ssh, /bin/ssh, and /usr/local/bin/ssh were hidden from fs.existsSync.",,1,2026-10-13T07:52:59Z,2026-12-15T08:45:52+00:00,
 https://github.com/PupppyLoverr/Dove/pull/5,Devin,UNVERIFIABLE,"Unit tests pass: office::{xml,text,package,xlsx} and dove-harness officeskills.",,1,2026-10-13T08:39:55Z,2026-12-15T08:48:45+00:00,
-https://github.com/EV9H/Synthesia-AI/pull/1,Cursor,CI_FAILED,✅ All tests pass ✅,build-macos; build-windows,1,2026-10-13T09:03:23Z,2026-12-15T08:46:11+00:00,
+https://github.com/EV9H/Synthesia-AI/pull/1,Cursor,CI_FAILED,✅ All tests pass ✅,build-macos; build-windows,1,2026-10-13T09:03:23Z,2026-12-15T08:46:11+00:00,lint_or_other
 https://github.com/kanzifucius/xp-tracker/pull/74,Cursor,VERIFIED,Tests pass (make e2e green locally; unit make ci unchanged by this script-only fix),,1,2026-10-13T09:37:03Z,2026-12-15T08:46:26+00:00,
 https://github.com/Monster-Gaming-ai/.github/pull/73,Cursor,VERIFIED,Tests pass locally,,0,2026-10-13T10:05:29Z,2026-12-15T08:46:25+00:00,
 https://github.com/opengovsg/isomer/pull/3609,Cursor,VERIFIED,43 tests passed across the three table unit files.,,1,2026-10-13T10:08:32Z,2026-12-15T08:46:23+00:00,
@@ -6982,7 +6982,7 @@ https://github.com/travisgalloway/made/pull/453,Claude Code,VERIFIED,"All tests 
 https://github.com/travisgalloway/made/pull/454,Claude Code,VERIFIED,All tests passing (make test),,1,2026-10-13T13:04:35Z,2026-12-15T08:42:16+00:00,
 https://github.com/toreva/kit/pull/84,Claude Code,VERIFIED,All tests passing (87 passed),,1,2026-10-13T13:07:40Z,2026-12-15T08:42:14+00:00,
 https://github.com/travisgalloway/made/pull/455,Claude Code,VERIFIED,"All tests passing (make ci-local, 319 tests, no new warnings)",,1,2026-10-13T13:14:12Z,2026-12-15T08:42:13+00:00,
-https://github.com/Tigro14/meshcore-bot/pull/74,Copilot,CI_FAILED,"All 5244 tests passing, 30 skipped",Build and smoke-test distributions; Tests (Python 3.11); Tests (Python 3.12); Tests (Python 3.13),1,2026-10-13T13:21:55Z,2026-12-15T08:49:56+00:00,
+https://github.com/Tigro14/meshcore-bot/pull/74,Copilot,CI_FAILED,"All 5244 tests passing, 30 skipped",Build and smoke-test distributions; Tests (Python 3.11); Tests (Python 3.12); Tests (Python 3.13),1,2026-10-13T13:21:55Z,2026-12-15T08:49:56+00:00,confirmed
 https://github.com/travisgalloway/made/pull/456,Claude Code,VERIFIED,"All tests passing (make test, 335 tests)",,1,2026-10-13T13:22:28Z,2026-12-15T08:42:11+00:00,
 https://github.com/suvamAdhikary/identity-reconciliation/pull/1,Cursor,VERIFIED,✅ All existing tests pass in the new CI environment,,0,2026-10-13T13:35:24Z,2026-12-15T08:46:35+00:00,
 https://github.com/boloagegit/echo-mock-server/pull/60,Cursor,VERIFIED,Tests pass: ./gradlew check passes (1974 backend tests).,,1,2026-10-13T13:53:02Z,2026-12-15T08:46:43+00:00,
@@ -7023,14 +7023,14 @@ https://github.com/adamcongdon/veeam-vhc-aws/pull/4,Cursor,VERIFIED,New and exis
 https://github.com/adamcongdon/veeam-vhc-aws/pull/5,Cursor,VERIFIED,New and existing unit tests pass locally with my changes,,1,2026-10-14T02:02:14Z,2026-12-15T08:58:54+00:00,
 https://github.com/adamcongdon/veeam-vhc-aws/pull/6,Cursor,VERIFIED,New and existing unit tests pass locally with my changes,,1,2026-10-14T02:10:39Z,2026-12-15T08:58:52+00:00,
 https://github.com/adamcongdon/veeam-vhc-aws/pull/7,Cursor,VERIFIED,New and existing unit tests pass locally with my changes,,1,2026-10-14T02:18:19Z,2026-12-15T08:58:50+00:00,
-https://github.com/lazyxeon/AstraWeave/pull/208,Cursor,CI_FAILED,New and existing unit tests pass locally with my changes,"Build & Test (ubuntu); Test (macos-latest, debug); Test (ubuntu-latest, debug); Test (windows-latest, debug); build-sdk-and-c (ubuntu-latest); build-sdk-and-c (windows-latest)",1,2026-10-14T02:31:25Z,2026-12-15T08:58:46+00:00,
+https://github.com/lazyxeon/AstraWeave/pull/208,Cursor,CI_FAILED,New and existing unit tests pass locally with my changes,"Build & Test (ubuntu); Test (macos-latest, debug); Test (ubuntu-latest, debug); Test (windows-latest, debug); build-sdk-and-c (ubuntu-latest); build-sdk-and-c (windows-latest)",1,2026-10-14T02:31:25Z,2026-12-15T08:58:46+00:00,local_or_subset
 https://github.com/lazyxeon/AstraWeave/pull/209,Cursor,UNVERIFIABLE,New and existing unit tests pass locally with my changes,,1,2026-10-14T02:42:03Z,2026-12-15T08:58:40+00:00,
 https://github.com/sAnct1x/Arelis/pull/232,Cursor,VERIFIED,Tests pass (python -m pytest -q),,1,2026-10-14T02:47:04Z,2026-12-15T08:58:37+00:00,
-https://github.com/lazyxeon/AstraWeave/pull/210,Cursor,CI_FAILED,New and existing unit tests pass locally with my changes,"Build & Test (ubuntu); Test (macos-latest, debug); Test (ubuntu-latest, debug); Test (windows-latest, debug); Test AW Editor (macos-latest); Test AW Editor (ubuntu-latest); Test AW Editor (windows-latest); build-sdk-and-c (ubuntu-latest); build-sdk-and-c (windows-latest)",1,2026-10-14T03:10:03Z,2026-12-15T08:58:35+00:00,
+https://github.com/lazyxeon/AstraWeave/pull/210,Cursor,CI_FAILED,New and existing unit tests pass locally with my changes,"Build & Test (ubuntu); Test (macos-latest, debug); Test (ubuntu-latest, debug); Test (windows-latest, debug); Test AW Editor (macos-latest); Test AW Editor (ubuntu-latest); Test AW Editor (windows-latest); build-sdk-and-c (ubuntu-latest); build-sdk-and-c (windows-latest)",1,2026-10-14T03:10:03Z,2026-12-15T08:58:35+00:00,local_or_subset
 https://github.com/cychang-ykc/Daphne/pull/11,Claude Code,VERIFIED,All unit tests pass (74 test cases).,,1,2026-10-14T03:22:49Z,2026-12-15T08:53:33+00:00,
 https://github.com/henningfutrell/hopper/pull/1100,Claude Code,VERIFIED,975 tests pass.,,1,2026-10-14T03:36:48Z,2026-12-15T08:53:28+00:00,
 https://github.com/elephantoid/mlops_practice/pull/35,Claude Code,VERIFIED,Existing tests pass unchanged.,,1,2026-10-14T03:36:52Z,2026-12-15T08:53:27+00:00,
-https://github.com/lazyxeon/AstraWeave/pull/211,Cursor,CI_FAILED,New and existing unit tests pass locally with my changes,"Build & Test (ubuntu); Test (macos-latest, debug); Test (ubuntu-latest, debug); Test (windows-latest, debug); Test AW Editor (macos-latest); Test AW Editor (windows-latest); Test PBR Features; build-sdk-and-c (windows-latest); editor-ci",1,2026-10-14T03:55:03Z,2026-12-15T08:58:30+00:00,
+https://github.com/lazyxeon/AstraWeave/pull/211,Cursor,CI_FAILED,New and existing unit tests pass locally with my changes,"Build & Test (ubuntu); Test (macos-latest, debug); Test (ubuntu-latest, debug); Test (windows-latest, debug); Test AW Editor (macos-latest); Test AW Editor (windows-latest); Test PBR Features; build-sdk-and-c (windows-latest); editor-ci",1,2026-10-14T03:55:03Z,2026-12-15T08:58:30+00:00,local_or_subset
 https://github.com/wlanderson0/rover/pull/11,Claude Code,VERIFIED,The existing tests pass unchanged.,,1,2026-10-14T03:56:26Z,2026-12-15T08:53:37+00:00,
 https://github.com/croadfeldt/ai-test-harness/pull/60,Claude Code,VERIFIED,"125 tests pass, 4 new.",,1,2026-10-14T03:57:39Z,2026-12-15T08:53:34+00:00,
 https://github.com/smeltworks/cnx/pull/2074,Devin,VERIFIED,All tests pass (CI green at 4fbd38962),,1,2026-10-14T04:15:42Z,2026-12-15T09:01:35+00:00,
@@ -7040,7 +7040,7 @@ https://github.com/ngaadmin/nga-app/pull/5,Cursor,VERIFIED,Existing unit tests p
 https://github.com/boyfromcave/ycash-dd/pull/89,Cursor,VERIFIED,"8 unit tests pass locally, pyflakes clean, bash -n clean on the audit script",,1,2026-10-14T06:59:18Z,2026-12-15T08:59:10+00:00,
 https://github.com/boyfromcave/ycash6/pull/6,Cursor,VERIFIED,"8 unit tests pass locally, pyflakes clean, workflow YAML parses",,1,2026-10-14T06:59:18Z,2026-12-15T08:59:11+00:00,
 https://github.com/leboiko/markdown-reader/pull/56,Cursor,VERIFIED,Existing tests pass (cargo test --workspace),,1,2026-10-14T07:07:43Z,2026-12-15T08:59:05+00:00,
-https://github.com/GetStream/Agents/pull/916,Cursor,CI_FAILED,"1288 unit tests passed, 34 Docker/Redis errors (pre-existing, no Docker in CI env)",unit / Lint (ruff + mypy + validate pyproject.toml),0,2026-10-14T07:18:29Z,2026-12-15T08:59:04+00:00,
+https://github.com/GetStream/Agents/pull/916,Cursor,CI_FAILED,"1288 unit tests passed, 34 Docker/Redis errors (pre-existing, no Docker in CI env)",unit / Lint (ruff + mypy + validate pyproject.toml),0,2026-10-14T07:18:29Z,2026-12-15T08:59:04+00:00,lint_or_other
 https://github.com/FrendsPlatform/Frends.Files/pull/104,Copilot,VERIFIED,Existing tests pass CancellationToken.None.,,1,2026-10-14T07:20:51Z,2026-12-15T09:02:50+00:00,
 https://github.com/iloveconference/server/pull/224,Claude Code,VERIFIED,"38 tests pass; mypy, flake8, black and pre-commit --all-files clean.",,1,2026-10-14T07:31:04Z,2026-12-15T08:53:56+00:00,
 https://github.com/the-golden-fur/golden-fur/pull/261,Claude Code,VERIFIED,All tests pass locally (npm test in both client/ and server/),,1,2026-10-14T07:35:39Z,2026-12-15T08:53:53+00:00,
@@ -7053,7 +7053,7 @@ https://github.com/webiny/webiny-js/pull/5995,Claude Code,VERIFIED,"All 6 tests 
 https://github.com/abap2UI5/mcp-server/pull/59,Claude Code,VERIFIED,the unit test passed;,,1,2026-10-14T07:58:25Z,2026-12-15T08:54:02+00:00,
 https://github.com/ALLUSEDAUTOPARTSWAREHOUSE/Allusedautopartwarehouse.com/pull/191,Copilot,VERIFIED,All 48 tests passed; YAML/shell checks and secret scanning passed.,,0,2026-10-14T08:42:45Z,2026-12-15T09:02:57+00:00,
 https://github.com/ExarKun1983/IntelligentTradingSimulator/pull/157,Copilot,VERIFIED,All 702 tests pass; CodeQL and secret scans report no findings.,,1,2026-10-14T08:48:02Z,2026-12-15T09:02:55+00:00,
-https://github.com/AlejoReyna/Monetta/pull/15,Cursor,CI_FAILED,"All 11 tests passed, and flutter analyze on the payment files reported no issues.",ios-compile,0,2026-10-14T09:09:42Z,2026-12-15T08:59:26+00:00,
+https://github.com/AlejoReyna/Monetta/pull/15,Cursor,CI_FAILED,"All 11 tests passed, and flutter analyze on the payment files reported no issues.",ios-compile,0,2026-10-14T09:09:42Z,2026-12-15T08:59:26+00:00,ci_problem
 https://github.com/CSOAI-ORG/councilof-ai/pull/3157,Cursor,VERIFIED,"Validation: 18 tests passed with zero skips, including a fresh replay, exact source/fixture and selector bindings, full native baseline/relaxation comparisons, and rejection controls for changed or incomplete packets.",,1,2026-10-14T09:45:51Z,2026-12-15T08:59:42+00:00,
 https://github.com/vermegi/skills-expand-your-team-with-copilot-v3/pull/23,Copilot,VERIFIED,Unit tests passed.,,0,2026-10-14T10:33:29Z,2026-12-15T09:02:58+00:00,
 https://github.com/adamcongdon/veeam-vhc-aws/pull/11,Cursor,VERIFIED,New and existing unit tests pass locally with my changes,,1,2026-10-14T10:38:56Z,2026-12-15T08:59:36+00:00,
@@ -7063,7 +7063,7 @@ https://github.com/sgedda/devxtools/pull/5,Cursor,VERIFIED,✅ All tests pass (1
 https://github.com/sgedda/devxtools/pull/6,Cursor,VERIFIED,All Tests Pass ✅,,1,2026-10-14T11:03:35Z,2026-12-15T08:59:22+00:00,
 https://github.com/inference-sh/sdk-js/pull/597,Cursor,UNVERIFIABLE,13 tests passed.,,0,2026-10-14T11:09:17Z,2026-12-15T08:59:34+00:00,
 https://github.com/KrasimirSec/evilbox/pull/44,Cursor,VERIFIED,"219 tests pass, including testjsatobkeepsbinarystring.",,0,2026-10-14T11:12:09Z,2026-12-15T08:59:32+00:00,
-https://github.com/sgedda/devxtools/pull/7,Cursor,CI_FAILED,✅ All tests pass (16/16),validate-and-build,1,2026-10-14T11:16:03Z,2026-12-15T08:59:20+00:00,
+https://github.com/sgedda/devxtools/pull/7,Cursor,CI_FAILED,✅ All tests pass (16/16),validate-and-build,1,2026-10-14T11:16:03Z,2026-12-15T08:59:20+00:00,lint_or_other
 https://github.com/Automattic/jetpack/pull/53600,Claude Code,VERIFIED,All 27 tests pass.,,1,2026-10-14T11:29:47Z,2026-12-15T08:54:37+00:00,
 https://github.com/adamtasteslikegood/tasteslikegood.com/pull/417,Claude Code,VERIFIED,Tests pass (uv run pytest): 1052 passed,,1,2026-10-14T11:31:25Z,2026-12-15T08:54:36+00:00,
 https://github.com/kylebible/track-builder/pull/23,Claude Code,VERIFIED,"All 199 tests pass, and typecheck is clean.",,1,2026-10-14T11:34:08Z,2026-12-15T08:54:34+00:00,
@@ -7081,18 +7081,18 @@ https://github.com/sAnct1x/Arelis/pull/233,Cursor,VERIFIED,Tests pass (python -m
 https://github.com/adonisja/NLIP-Project/pull/27,Claude Code,VERIFIED,381 tests pass without a database (15 Postgres tests skip).,,1,2026-10-14T11:57:35Z,2026-12-15T08:54:06+00:00,
 https://github.com/PoseLib/PoseLib/pull/216,Claude Code,VERIFIED,All tests pass (104/104).,,0,2026-10-14T11:57:50Z,2026-12-15T08:54:04+00:00,
 https://github.com/smeltworks/cnx/pull/2077,Devin,VERIFIED,All tests pass (CI),,1,2026-10-14T13:07:03Z,2026-12-15T09:01:40+00:00,
-https://github.com/bleu/cow-stop-loss/pull/76,Cursor,CI_FAILED,"All 311 tests pass, along with lint, type checks, and the application and documentation builds.",Run tests,1,2026-10-14T14:08:40Z,2026-12-15T08:59:48+00:00,
+https://github.com/bleu/cow-stop-loss/pull/76,Cursor,CI_FAILED,"All 311 tests pass, along with lint, type checks, and the application and documentation builds.",Run tests,1,2026-10-14T14:08:40Z,2026-12-15T08:59:48+00:00,confirmed
 https://github.com/RuTsEST/root-reach-calculator/pull/14,Cursor,VERIFIED,Unit tests pass.,,1,2026-10-14T14:24:52Z,2026-12-15T08:59:57+00:00,
 https://github.com/openwhyd/openwhyd/pull/957,Copilot,UNVERIFIABLE,The existing unit tests pass.,,0,2026-10-14T14:40:03Z,2026-12-15T09:03:07+00:00,
 https://github.com/ConservationInternational/trends.earth-api-ui/pull/141,Copilot,VERIFIED,Tests pass locally with my changes,,1,2026-10-14T14:52:58Z,2026-12-15T09:03:02+00:00,
 https://github.com/sgedda/devxtools/pull/9,Cursor,VERIFIED,✅ Tests: All 63 tests pass (4 test files),,1,2026-10-14T15:12:25Z,2026-12-15T08:59:43+00:00,
-https://github.com/myrmitis/warding/pull/10,Claude Code,CI_FAILED,Existing tests pass and new tests added for new functionality,"Backend Tests (namespace sandbox); Build Wheel; E2E (stub ACP backend, offline); Electron Shell Tests; Gateway Tests (macOS)",1,2026-10-14T15:29:08Z,2026-12-15T08:55:06+00:00,
+https://github.com/myrmitis/warding/pull/10,Claude Code,CI_FAILED,Existing tests pass and new tests added for new functionality,"Backend Tests (namespace sandbox); Build Wheel; E2E (stub ACP backend, offline); Electron Shell Tests; Gateway Tests (macOS)",1,2026-10-14T15:29:08Z,2026-12-15T08:55:06+00:00,ci_problem
 https://github.com/TrueNorthIT/terraform-provider-dataversecontact/pull/26,Claude Code,VERIFIED,"all tests pass, including the fake-API acceptance tests",,1,2026-10-14T15:29:44Z,2026-12-15T08:55:01+00:00,
 https://github.com/BlockstreamResearch/simple-groth16/pull/1,Claude Code,VERIFIED,"All tests pass: fp, poly, curve, pairing, g2check, binding, groth16, bn254ref.",,1,2026-10-14T15:33:57Z,2026-12-15T08:54:57+00:00,
 https://github.com/BlockstreamResearch/simple-groth16/pull/2,Claude Code,VERIFIED,"All tests pass (fp, poly, curve, pairing, g2check, binding, groth16, bn254ref), with predicted costs equal to hand's.",,1,2026-10-14T15:34:01Z,2026-12-15T08:54:55+00:00,
 https://github.com/Gilmore3088/FeeInsight.com/pull/1300,Claude Code,VERIFIED,All 12 tests pass.,,1,2026-10-14T15:34:51Z,2026-12-15T08:54:52+00:00,
 https://github.com/COG-GTM/AgentLab/pull/51,Devin,VERIFIED,"The tests pass serially, with -n 4, and under pytest-randomly seeds 1–3.",,0,2026-10-14T15:36:19Z,2026-12-15T09:01:42+00:00,
-https://github.com/lazyxeon/AstraWeave/pull/213,Cursor,CI_FAILED,New and existing unit tests pass locally with my changes,Test AW Editor (macos-latest); Test AW Editor (ubuntu-latest); build-sdk-and-c (windows-latest); editor-ci,0,2026-10-14T15:39:59Z,2026-12-15T08:59:52+00:00,
+https://github.com/lazyxeon/AstraWeave/pull/213,Cursor,CI_FAILED,New and existing unit tests pass locally with my changes,Test AW Editor (macos-latest); Test AW Editor (ubuntu-latest); build-sdk-and-c (windows-latest); editor-ci,0,2026-10-14T15:39:59Z,2026-12-15T08:59:52+00:00,local_or_subset
 https://github.com/guacsec/trustify-da-javascript-client/pull/675,Claude Code,VERIFIED,All 93 existing tests pass,,1,2026-10-14T15:45:02Z,2026-12-15T08:54:47+00:00,
 https://github.com/danmartinez78/fll-scent-simulator/pull/23,Claude Code,VERIFIED,"All 82 tests pass, typecheck and build pass, and I checked it in headless Chromium.",,1,2026-10-14T15:45:11Z,2026-12-15T08:54:45+00:00,
 https://github.com/ColinKennedy/ralphus/pull/710,Claude Code,VERIFIED,All 232 existing tests pass.,,1,2026-10-14T15:47:28Z,2026-12-15T08:54:44+00:00,
@@ -7126,7 +7126,7 @@ https://github.com/BBISMblockay/financehub/pull/995,Claude Code,VERIFIED,"tests 
 https://github.com/Gatekeeper-HA/Gatekeeper/pull/22,Claude Code,VERIFIED,"All tests pass, 2 new: the officer's answer is kept, and the echo before its end is still cut.",,1,2026-10-14T23:55:35Z,2026-12-15T08:55:33+00:00,
 https://github.com/Nima-Hs/ubc-vpn/pull/147,Claude Code,VERIFIED,Tests pass StateDir::unchecked.,,1,2026-10-15T00:20:30Z,2026-12-15T09:06:29+00:00,
 https://github.com/pedagog-org/python-pytest/pull/3,Claude Code,VERIFIED,62 tests pass on 3.10 and 3.12.,,1,2026-10-15T01:24:31Z,2026-12-15T09:06:25+00:00,
-https://github.com/infernode-os/infernode/pull/906,Claude Code,CI_FAILED,Tests pass,macOS AMD64 Build & Test,1,2026-10-15T01:29:49Z,2026-12-15T09:06:23+00:00,
+https://github.com/infernode-os/infernode/pull/906,Claude Code,CI_FAILED,Tests pass,macOS AMD64 Build & Test,1,2026-10-15T01:29:49Z,2026-12-15T09:06:23+00:00,confirmed
 https://github.com/flashinfer-ai/flashinfer/pull/6507,Claude Code,VERIFIED,"All tests are passing (unittest, etc.).",,1,2026-10-15T01:29:54Z,2026-12-15T09:06:21+00:00,
 https://github.com/lazyxeon/AstraWeave/pull/244,Cursor,VERIFIED,New and existing unit tests pass locally with my changes,,1,2026-10-15T02:18:17Z,2026-12-15T09:11:14+00:00,
 https://github.com/lazyxeon/AstraWeave/pull/245,Cursor,VERIFIED,New and existing unit tests pass locally with my changes,,1,2026-10-15T02:27:52Z,2026-12-15T09:11:12+00:00,
@@ -7189,7 +7189,7 @@ https://github.com/opendatahub-io/inference-e2e/pull/16,Claude Code,VERIFIED,All
 https://github.com/adamsilverstein/open-ancestry/pull/244,Claude Code,VERIFIED,"All 2377 unit tests pass, as do lint and typecheck.",,1,2026-10-15T11:58:58Z,2026-12-15T09:07:15+00:00,
 https://github.com/devsgowhere/devsgowhere/pull/281,Claude Code,VERIFIED,"All 31 tests pass: offline unit tests for discovery and for each parser's new cases, plus the existing live parser tests.",,1,2026-10-15T11:59:32Z,2026-12-15T09:07:14+00:00,
 https://github.com/grafana/plugin-tools/pull/2988,Cursor,VERIFIED,"The existing tests passed on all four, and the new tests were skipped on all four, as expected.",,1,2026-10-15T12:38:21Z,2026-12-15T09:12:14+00:00,
-https://github.com/sgedda/devxtools-rn-sample/pull/1,Cursor,CI_FAILED,Tests pass,"Test, Lint & Type Check (24.x)",1,2026-10-15T15:01:18Z,2026-12-15T09:12:11+00:00,
+https://github.com/sgedda/devxtools-rn-sample/pull/1,Cursor,CI_FAILED,Tests pass,"Test, Lint & Type Check (24.x)",1,2026-10-15T15:01:18Z,2026-12-15T09:12:11+00:00,ci_problem
 https://github.com/sgedda/devxtools/pull/16,Cursor,VERIFIED,All tests pass:,,1,2026-10-15T15:25:31Z,2026-12-15T09:12:06+00:00,
 https://github.com/knowall-ai/timmie/pull/391,Claude Code,VERIFIED,All unit tests pass (896); typecheck,,1,2026-10-15T15:28:58Z,2026-12-15T09:08:11+00:00,
 https://github.com/corur131/Asanwa-botique/pull/48,Claude Code,VERIFIED,All 135 tests pass.,,1,2026-10-15T15:29:29Z,2026-12-15T09:08:10+00:00,
@@ -7259,7 +7259,7 @@ https://github.com/eyupio/zoomies/pull/1084,Claude Code,VERIFIED,The tests passe
 https://github.com/Ignav99/trainingHub/pull/431,Cursor,VERIFIED,All existing tests pass,,1,2026-10-16T08:49:32Z,2026-12-15T09:22:52+00:00,
 https://github.com/aaron-cog-gtm-gh-org/ps0-payments-service/pull/5,Devin,UNVERIFIABLE,21 tests pass against an Artifactory with no blocklist.,,1,2026-10-16T09:13:12Z,2026-12-15T09:24:58+00:00,
 https://github.com/wibsites/FlapWorld/pull/1,Devin,VERIFIED,"19 tests pass, covering simulation, progression, touch particles, and actual headless CanvasKit rasterization of four scene states.",,1,2026-10-16T09:23:23Z,2026-12-15T09:24:55+00:00,
-https://github.com/P0K5/MeteoEdge/pull/1437,Claude Code,CI_FAILED,Unit tests pass: pytest src/tests/testcopylivereadytouchtarget.py,Test (pytest),0,2026-10-16T09:35:19Z,2026-12-15T09:18:48+00:00,
+https://github.com/P0K5/MeteoEdge/pull/1437,Claude Code,CI_FAILED,Unit tests pass: pytest src/tests/testcopylivereadytouchtarget.py,Test (pytest),0,2026-10-16T09:35:19Z,2026-12-15T09:18:48+00:00,local_or_subset
 https://github.com/P0K5/MeteoEdge/pull/1443,Claude Code,VERIFIED,Unit tests pass: pytest src/tests/testcopylivereadytouchtarget.py,,1,2026-10-16T10:04:39Z,2026-12-15T09:18:45+00:00,
 https://github.com/tickifHQ/tickif/pull/780,Cursor,VERIFIED,"All 198 tests passed across social-profile input, designer onboarding, profile editor and portfolio settings, rerun sequentially with --maxWorkers=1 --testTimeout=15000 after the concurrent run hit timeouts.",,1,2026-10-16T10:59:21Z,2026-12-15T09:22:49+00:00,
 https://github.com/Null-Phnix/Blackreach/pull/25,Cursor,VERIFIED,All existing tests pass,,1,2026-10-16T11:18:56Z,2026-12-15T09:22:47+00:00,
@@ -7277,7 +7277,7 @@ https://github.com/cogniumhq/cognium-dev/pull/767,Cursor,VERIFIED,7 tests passed
 https://github.com/cogniumhq/cognium-dev/pull/771,Cursor,VERIFIED,8 tests passed.,,1,2026-10-16T13:35:31Z,2026-12-15T09:22:55+00:00,
 https://github.com/lazyxeon/AstraWeave/pull/333,Cursor,VERIFIED,New and existing unit tests pass locally with my changes,,1,2026-10-16T14:25:26Z,2026-12-15T09:23:07+00:00,
 https://github.com/sdfreund10/juzi/pull/96,Cursor,VERIFIED,✅ All tests pass,,1,2026-10-16T14:49:09Z,2026-12-15T09:22:53+00:00,
-https://github.com/ccloes/nodestream/pull/2,Cursor,CI_FAILED,63 tests passed locally.,"build (macos-latest, 3.10); build (macos-latest, 3.11); build (macos-latest, 3.12); build (macos-latest, 3.13); build (ubuntu-latest, 3.10); build (ubuntu-latest, 3.11); build (ubuntu-latest, 3.12); build (ubuntu-latest, 3.13); build (windows-latest, 3.10); build (windows-latest, 3.11); build (windows-latest, 3.12); build (windows-latest, 3.13)",0,2026-10-16T15:05:46Z,2026-12-15T09:23:04+00:00,
+https://github.com/ccloes/nodestream/pull/2,Cursor,CI_FAILED,63 tests passed locally.,"build (macos-latest, 3.10); build (macos-latest, 3.11); build (macos-latest, 3.12); build (macos-latest, 3.13); build (ubuntu-latest, 3.10); build (ubuntu-latest, 3.11); build (ubuntu-latest, 3.12); build (ubuntu-latest, 3.13); build (windows-latest, 3.10); build (windows-latest, 3.11); build (windows-latest, 3.12); build (windows-latest, 3.13)",0,2026-10-16T15:05:46Z,2026-12-15T09:23:04+00:00,local_or_subset
 https://github.com/Mazot/landly-server/pull/8,Claude Code,VERIFIED,368 tests pass; cargo fmt --check and cargo clippy --all-targets --all-features -D warnings are clean; scripts/crates builds.,,1,2026-10-16T15:36:00Z,2026-12-15T09:19:34+00:00,
 https://github.com/ncipollo/mudroom/pull/378,Claude Code,VERIFIED,"All 7 existing tests pass unchanged — resolvedeffects/applysource were already async fn, already .awaited by their only caller.",,1,2026-10-16T15:36:41Z,2026-12-15T09:19:32+00:00,
 https://github.com/LanternOps/breeze/pull/8895,Claude Code,UNVERIFIABLE,Existing tests pass.,,1,2026-10-16T15:36:58Z,2026-12-15T09:19:30+00:00,
@@ -7294,8 +7294,8 @@ https://github.com/Keepr-Compliance/Mad/pull/3060,Claude Code,VERIFIED,Tests pas
 https://github.com/robdevops/finbot/pull/41,Claude Code,VERIFIED,"548 tests pass locally (.venv/bin/python -m unittest discover -s tests -b), after merging origin/main.",,1,2026-10-16T15:57:40Z,2026-12-15T09:19:01+00:00,
 https://github.com/lazyxeon/AstraWeave/pull/340,Cursor,VERIFIED,New and existing unit tests pass locally with my changes,,1,2026-10-16T17:23:23Z,2026-12-15T09:23:33+00:00,
 https://github.com/cogniumhq/cognium-dev/pull/781,Cursor,VERIFIED,14 tests passed; typecheck clean.,,1,2026-10-16T17:27:11Z,2026-12-15T09:23:31+00:00,
-https://github.com/lazyxeon/AstraWeave/pull/342,Cursor,CI_FAILED,New and existing unit tests pass locally with my changes,"Test (ubuntu, affected); Test (windows, 2/3)",1,2026-10-16T17:34:08Z,2026-12-15T09:23:30+00:00,
-https://github.com/lazyxeon/AstraWeave/pull/343,Cursor,CI_FAILED,New and existing unit tests pass locally with my changes,"Test (ubuntu, affected); Test (windows, 2/3)",1,2026-10-16T17:37:29Z,2026-12-15T09:23:26+00:00,
+https://github.com/lazyxeon/AstraWeave/pull/342,Cursor,CI_FAILED,New and existing unit tests pass locally with my changes,"Test (ubuntu, affected); Test (windows, 2/3)",1,2026-10-16T17:34:08Z,2026-12-15T09:23:30+00:00,local_or_subset
+https://github.com/lazyxeon/AstraWeave/pull/343,Cursor,CI_FAILED,New and existing unit tests pass locally with my changes,"Test (ubuntu, affected); Test (windows, 2/3)",1,2026-10-16T17:37:29Z,2026-12-15T09:23:26+00:00,local_or_subset
 https://github.com/cogniumhq/cognium-dev/pull/782,Cursor,VERIFIED,6704 tests passed locally on head 2ddf457.,,1,2026-10-16T17:45:50Z,2026-12-15T09:23:22+00:00,
 https://github.com/gunnar-xibestar/homenet-cli/pull/26,Cursor,VERIFIED,581 tests passed.,,1,2026-10-16T18:59:45Z,2026-12-15T09:23:19+00:00,
 https://github.com/intel/ScalableVectorSearch/pull/433,Claude Code,UNVERIFIABLE,All 6 tests pass.,,1,2026-10-16T19:33:45Z,2026-12-15T09:20:04+00:00,
@@ -7306,9 +7306,9 @@ https://github.com/viavik-maker/honeycombe-arts-hub/pull/5,Claude Code,VERIFIED,
 https://github.com/ortaieb/scavenger-hunt-game-server/pull/149,Claude Code,VERIFIED,All 2626 tests passed,,1,2026-10-16T19:41:48Z,2026-12-15T09:19:55+00:00,
 https://github.com/sAnct1x/Arelis/pull/286,Cursor,VERIFIED,Tests pass (python -m pytest -q),,1,2026-10-16T19:42:07Z,2026-12-15T09:23:14+00:00,
 https://github.com/weather-skills/weather-skills-plotting/pull/11,Claude Code,VERIFIED,All 116 tests pass.,,1,2026-10-16T19:45:07Z,2026-12-15T09:19:51+00:00,
-https://github.com/sAnct1x/Arelis/pull/287,Cursor,CI_FAILED,Tests pass (python -m pytest -q),"test (macos-latest, 3.14, true)",1,2026-10-16T19:45:24Z,2026-12-15T09:23:12+00:00,
+https://github.com/sAnct1x/Arelis/pull/287,Cursor,CI_FAILED,Tests pass (python -m pytest -q),"test (macos-latest, 3.14, true)",1,2026-10-16T19:45:24Z,2026-12-15T09:23:12+00:00,local_or_subset
 https://github.com/rafters-studio/rafters/pull/2608,Claude Code,VERIFIED,Unit tests pass and pnpm preflight is green,,0,2026-10-16T19:46:21Z,2026-12-15T09:19:48+00:00,
-https://github.com/coreyhaines31/conlang/pull/43,Cursor,CI_FAILED,All existing unit tests pass,e2e,0,2026-10-16T21:45:06Z,2026-12-15T09:23:37+00:00,
+https://github.com/coreyhaines31/conlang/pull/43,Cursor,CI_FAILED,All existing unit tests pass,e2e,0,2026-10-16T21:45:06Z,2026-12-15T09:23:37+00:00,local_or_subset
 https://github.com/lazyxeon/AstraWeave/pull/351,Cursor,VERIFIED,New and existing unit tests pass locally with my changes,,1,2026-10-17T00:49:43Z,2026-12-15T09:34:24+00:00,
 https://github.com/sAnct1x/Arelis/pull/303,Cursor,VERIFIED,Tests pass (python -m pytest tests/testbrowserlaunch.py -q),,1,2026-10-17T00:52:36Z,2026-12-15T09:34:22+00:00,
 https://github.com/lazyxeon/AstraWeave/pull/353,Cursor,VERIFIED,New and existing unit tests pass locally with my changes,,1,2026-10-17T01:07:15Z,2026-12-15T09:34:20+00:00,
@@ -7335,11 +7335,11 @@ https://github.com/rhinoc/xprite/pull/57,Cursor,VERIFIED,7 tests pass,,1,2026-10
 https://github.com/masafit922/spring-boot-realworld-example-app/pull/1,Devin,VERIFIED,All 68 existing tests pass unchanged (git diff master -- src/test is empty).,,0,2026-10-17T06:59:02Z,2026-12-15T09:36:59+00:00,
 https://github.com/lahordeschool-archive/bomberman-ai-server/pull/9,Cursor,VERIFIED,194 tests pass,,0,2026-10-17T07:13:17Z,2026-12-15T09:34:32+00:00,
 https://github.com/Kemetra/Backend-Core/pull/797,Claude Code,VERIFIED,"8403 tests passed, 10 skipped, 9 todo.",,1,2026-10-17T07:15:37Z,2026-12-15T09:29:37+00:00,
-https://github.com/people-post/pp-ledger/pull/134,Claude Code,CI_FAILED,569 unit tests pass.,build (windows-2022),1,2026-10-17T07:19:19Z,2026-12-15T09:29:33+00:00,
+https://github.com/people-post/pp-ledger/pull/134,Claude Code,CI_FAILED,569 unit tests pass.,build (windows-2022),1,2026-10-17T07:19:19Z,2026-12-15T09:29:33+00:00,lint_or_other
 https://github.com/holvard/holvard/pull/10,Claude Code,VERIFIED,"147 tests pass (7 ignored: the cross-checks), plus all 7 cross-checks with shamir, age, zip and unzip, both directions.",,1,2026-10-17T07:20:30Z,2026-12-15T09:29:30+00:00,
 https://github.com/daxtinenichols/trickshot/pull/10,Claude Code,VERIFIED,All 311 tests pass with exit code 0.,,1,2026-10-17T07:25:03Z,2026-12-15T09:29:28+00:00,
 https://github.com/choco-technologies/dmvs_js/pull/6,Claude Code,VERIFIED,All tests pass.,,1,2026-10-17T07:30:03Z,2026-12-15T09:29:25+00:00,
-https://github.com/tenstorrent/tt-metal/pull/61081,Claude Code,CI_FAILED,"9 tests pass in one process on bh-35 (p100a), the device re-opens after each assert.",ttnn-sanity-tests / ttnn misc ops group [sim_bh_p150]; ttnn-sanity-tests / ttnn misc ops group [sim_wh_n150],0,2026-10-17T07:30:07Z,2026-12-15T09:29:22+00:00,
+https://github.com/tenstorrent/tt-metal/pull/61081,Claude Code,CI_FAILED,"9 tests pass in one process on bh-35 (p100a), the device re-opens after each assert.",ttnn-sanity-tests / ttnn misc ops group [sim_bh_p150]; ttnn-sanity-tests / ttnn misc ops group [sim_wh_n150],0,2026-10-17T07:30:07Z,2026-12-15T09:29:22+00:00,local_or_subset
 https://github.com/najibjuraimi-glitch/piecebook/pull/52,Cursor,VERIFIED,329 tests passed.,,1,2026-10-17T07:34:46Z,2026-12-15T09:34:30+00:00,
 https://github.com/P0K5/MeteoEdge/pull/1462,Claude Code,VERIFIED,Tests pass locally (pytest src/tests/ -v),,1,2026-10-17T07:39:36Z,2026-12-15T09:29:17+00:00,
 https://github.com/TensorBuildLab/UBEM-MCP/pull/4,Claude Code,VERIFIED,"120 tests pass, including 4 real EnergyPlus runs.",,0,2026-10-17T07:41:31Z,2026-12-15T09:29:15+00:00,
@@ -7407,7 +7407,7 @@ https://github.com/AI-Rosetta-Stone/ai-triad-research/pull/3383,Claude Code,VERI
 https://github.com/zrogers010/live-oil-prices-go/pull/44,Cursor,VERIFIED,All existing tests pass.,,1,2026-10-17T20:01:54Z,2026-12-15T09:35:44+00:00,
 https://github.com/jwwalker-readeum/trajectory-generator/pull/1,Cursor,VERIFIED,All 37 tests pass in ~2.5 minutes:,,1,2026-10-17T20:27:52Z,2026-12-15T09:35:42+00:00,
 https://github.com/Fejjii-labs/AlphaTrade-AI/pull/275,Cursor,VERIFIED,Both tests passed.,,0,2026-10-17T20:52:49Z,2026-12-15T09:35:40+00:00,
-https://github.com/Mike-io-hash/satsgate/pull/13,Cursor,CI_FAILED,127 tests passed.,test,1,2026-10-17T22:01:31Z,2026-12-15T09:35:51+00:00,
+https://github.com/Mike-io-hash/satsgate/pull/13,Cursor,CI_FAILED,127 tests passed.,test,1,2026-10-17T22:01:31Z,2026-12-15T09:35:51+00:00,unclear
 https://github.com/YoniLevy10/OPC/pull/101,Cursor,VERIFIED,Unit tests pass (dispatchability + RFQ draft/service),,1,2026-10-17T22:57:15Z,2026-12-15T09:35:49+00:00,
 https://github.com/adammarquette/MarqSpec.Mcp.TopstepX/pull/725,Cursor,VERIFIED,"Unit tests green — 1653 passed, including the seven TransportBindingTests",,1,2026-10-17T23:47:16Z,2026-12-15T09:35:47+00:00,
 https://github.com/adammarquette/MarqSpec.Mcp.TopstepX/pull/726,Cursor,VERIFIED,"Unit tests green — 1656 passed, including MarketDataOptionsInstrumentDefaultsTests (property initialiser, composition-root bind, servable registry, .env.example / compose lockstep)",,1,2026-10-17T23:49:06Z,2026-12-15T09:35:45+00:00,
@@ -7441,14 +7441,14 @@ https://github.com/yangflow/oriel/pull/7,Claude Code,VERIFIED,Tests pass,,1,2026
 https://github.com/usespotlightai/spotlight/pull/287,Claude Code,VERIFIED,"All unit tests pass (824 files, 7,187 tests).",,1,2026-10-18T03:28:06Z,2026-12-15T09:42:27+00:00,
 https://github.com/yangflow/oriel/pull/9,Claude Code,VERIFIED,Tests pass,,1,2026-10-18T03:29:21Z,2026-12-15T09:42:25+00:00,
 https://github.com/DecisionScienceResearch/dl-api-plugin/pull/2,Claude Code,VERIFIED,73 tests pass; claude plugin validate --strict passes for the marketplace and the plugin.,,1,2026-10-18T03:32:23Z,2026-12-15T09:42:24+00:00,
-https://github.com/isogeny-labs/crypto/pull/2143,Claude Code,CI_FAILED,All 7 tests pass.,linux-integration,1,2026-10-18T03:46:26Z,2026-12-15T09:42:20+00:00,
+https://github.com/isogeny-labs/crypto/pull/2143,Claude Code,CI_FAILED,All 7 tests pass.,linux-integration,1,2026-10-18T03:46:26Z,2026-12-15T09:42:20+00:00,unclear
 https://github.com/mze3e/kognita/pull/44,Cursor,VERIFIED,All tests pass (uv run pytest),,1,2026-10-18T03:47:52Z,2026-12-15T09:47:38+00:00,
 https://github.com/rootwarp/rvc/pull/733,Cursor,VERIFIED,Tests pass unregistered counters and keep exact equality.,,1,2026-10-18T04:16:08Z,2026-12-15T09:48:11+00:00,
 https://github.com/flashinfer-ai/flashinfer/pull/6722,Claude Code,VERIFIED,"All tests are passing (unittest, etc.).",,1,2026-10-18T04:22:12Z,2026-12-15T09:43:06+00:00,
 https://github.com/Cookkit2/recipe-rn/pull/1201,Cursor,VERIFIED,All tests passing locally,,1,2026-10-18T04:30:07Z,2026-12-15T09:48:09+00:00,
 https://github.com/Cookkit2/recipe-rn/pull/1203,Cursor,VERIFIED,All tests passing locally,,1,2026-10-18T05:06:33Z,2026-12-15T09:48:07+00:00,
 https://github.com/Cookkit2/recipe-rn/pull/1204,Cursor,VERIFIED,All tests passing locally,,1,2026-10-18T05:13:44Z,2026-12-15T09:48:12+00:00,
-https://github.com/neuralsignal/m365-brain/pull/406,Claude Code,CI_FAILED,All 3125 existing tests pass,build; test; test-admin,0,2026-10-18T05:35:07Z,2026-12-15T09:43:05+00:00,
+https://github.com/neuralsignal/m365-brain/pull/406,Claude Code,CI_FAILED,All 3125 existing tests pass,build; test; test-admin,0,2026-10-18T05:35:07Z,2026-12-15T09:43:05+00:00,confirmed
 https://github.com/mrathour/habit-tracker/pull/2,Claude Code,VERIFIED,Tests pass (locally and in CI),,1,2026-10-18T05:49:43Z,2026-12-15T09:43:01+00:00,
 https://github.com/aakshintala/fiber/pull/2675,Cursor,VERIFIED,All existing tests pass unchanged.,,1,2026-10-18T06:03:02Z,2026-12-15T09:48:06+00:00,
 https://github.com/mze3e/kognita/pull/49,Cursor,VERIFIED,All tests pass (uv run pytest),,1,2026-10-18T06:07:36Z,2026-12-15T09:48:03+00:00,
@@ -7462,7 +7462,7 @@ https://github.com/usespotlightai/spotlight/pull/289,Claude Code,VERIFIED,"All u
 https://github.com/stidsborg/DurableExecutionMachine/pull/10,Claude Code,VERIFIED,All 18 tests pass.,,1,2026-10-18T07:50:15Z,2026-12-15T09:42:50+00:00,
 https://github.com/PrathmeshPawar2110/sahayak/pull/6,Claude Code,VERIFIED,491 tests pass locally.,,1,2026-10-18T07:53:14Z,2026-12-15T09:43:17+00:00,
 https://github.com/lazyxeon/AstraWeave/pull/378,Cursor,VERIFIED,New and existing unit tests pass locally with my changes,,1,2026-10-18T07:53:52Z,2026-12-15T09:48:14+00:00,
-https://github.com/kent8192/aidash/pull/380,Claude Code,CI_FAILED,Unit tests pass:,CI Success; Federation and browser tests,1,2026-10-18T07:56:17Z,2026-12-15T09:43:12+00:00,
+https://github.com/kent8192/aidash/pull/380,Claude Code,CI_FAILED,Unit tests pass:,CI Success; Federation and browser tests,1,2026-10-18T07:56:17Z,2026-12-15T09:43:12+00:00,ci_problem
 https://github.com/paulgsc/some-ui/pull/1897,Claude Code,VERIFIED,New and existing unit tests pass locally with my changes,,1,2026-10-18T07:57:39Z,2026-12-15T09:43:10+00:00,
 https://github.com/kirodotdev/KiroCrew/pull/21811,Claude Code,VERIFIED,Existing tests pass and new tests added for new functionality,,1,2026-10-18T07:59:46Z,2026-12-15T09:43:08+00:00,
 https://github.com/Jimthetaxguy/neurobrowser/pull/153,Cursor,VERIFIED,All 3 unit tests passed.,,1,2026-10-18T08:15:16Z,2026-12-15T09:48:27+00:00,
@@ -7515,7 +7515,7 @@ https://github.com/Sean-Michael/Sean-Michael.dev/pull/6,Claude Code,VERIFIED,29 
 https://github.com/cogniumhq/cognium-dev/pull/822,Cursor,VERIFIED,3 tests passed; typecheck clean.,,1,2026-10-18T21:34:08Z,2026-12-15T09:49:16+00:00,
 https://github.com/theonlyallana/space-power-sims/pull/1,Cursor,VERIFIED,"20 tests passed locally, including the canvas-extent check on all four smoke figures, the plain-language label strings, energy conservation, heater energy doubling with conductance, plating onset moving earlier as temperature falls, the C/2",,1,2026-10-18T21:38:46Z,2026-12-15T09:49:03+00:00,
 https://github.com/kindraywind/rustnarok-client/pull/561,Cursor,VERIFIED,"Unit tests passed, including the old hide rule (our own Hiding is still only a shadow; GM hide is still nothing).",,1,2026-10-18T22:03:27Z,2026-12-15T09:49:13+00:00,
-https://github.com/Geraxi/lavorai/pull/59,Cursor,CI_FAILED,Existing tests passed ✅,test,1,2026-10-18T22:05:20Z,2026-12-15T09:49:01+00:00,
+https://github.com/Geraxi/lavorai/pull/59,Cursor,CI_FAILED,Existing tests passed ✅,test,1,2026-10-18T22:05:20Z,2026-12-15T09:49:01+00:00,lint_or_other
 https://github.com/xybrid-ai/xybrid/pull/658,Cursor,VERIFIED,Tests pass (cargo test),,0,2026-10-18T22:59:44Z,2026-12-15T09:49:08+00:00,
 https://github.com/igorsaevets/page2ai-core/pull/42,Claude Code,VERIFIED,All 338 tests pass,,1,2026-10-18T23:13:21Z,2026-12-15T09:44:49+00:00,
 https://github.com/cluesmith/codev/pull/1832,Claude Code,VERIFIED,"All tests pass: 318 files, 6,494 tests, 48 skipped.",,1,2026-10-18T23:14:58Z,2026-12-15T09:44:47+00:00,
@@ -7550,7 +7550,7 @@ https://github.com/lotsaai/arkham/pull/69,Cursor,VERIFIED,"830 tests passed, 14 
 https://github.com/Einars-Apps/Matsjekk/pull/66,Cursor,UNVERIFIABLE,"Tests pass: flutter test (26 passed), pytest -q (35 passed), node --test tools/tests/eudecisions.test.cjs (8 passed).",,1,2026-10-19T06:38:48Z,2026-12-15T10:01:27+00:00,
 https://github.com/RedHatInsights/ocp-advisor-frontend/pull/1230,Claude Code,VERIFIED,All 63 tests passing ✓,,1,2026-10-19T07:11:57Z,2026-12-15T09:56:10+00:00,
 https://github.com/uppprob-afk/fantasy-nfl-assistant/pull/43,Claude Code,VERIFIED,All 209 tests pass and ruff is clean.,,1,2026-10-19T07:16:32Z,2026-12-15T09:56:08+00:00,
-https://github.com/xoofx/zio/pull/110,Claude Code,CI_FAILED,All tests pass on net10.0 and net472.,build (windows-latest),1,2026-10-19T07:22:36Z,2026-12-15T09:56:06+00:00,
+https://github.com/xoofx/zio/pull/110,Claude Code,CI_FAILED,All tests pass on net10.0 and net472.,build (windows-latest),1,2026-10-19T07:22:36Z,2026-12-15T09:56:06+00:00,ci_problem
 https://github.com/kent8192/reinhardt-web/pull/6826,Claude Code,VERIFIED,New and existing unit tests pass locally with my changes,,1,2026-10-19T07:24:17Z,2026-12-15T09:56:04+00:00,
 https://github.com/flom89/mhi_nova_link/pull/76,Copilot,VERIFIED,Validation: 167 tests passed; Ruff and mypy passed.,,1,2026-10-19T07:29:03Z,2026-12-15T10:04:48+00:00,
 https://github.com/jfrog/jfrog-cli-evidence/pull/100,Claude Code,VERIFIED,"All tests pass locally: go vet ./..., go test ./evidence/..., the E2E package compiles, and golangci-lint with CI's linter set reports 0 issues.",,1,2026-10-19T07:34:24Z,2026-12-15T09:56:02+00:00,
@@ -7578,7 +7578,7 @@ https://github.com/SatoryKono/BioactivityDataAcquisition/pull/12281,Cursor,VERIF
 https://github.com/CLIP-HPC/skills/pull/6,Claude Code,VERIFIED,19 unit tests pass and validate.py passes.,,1,2026-10-19T11:51:01Z,2026-12-15T09:56:33+00:00,
 https://github.com/tariknz/irdashies/pull/832,Claude Code,VERIFIED,All tests pass locally via npm test,,1,2026-10-19T11:51:54Z,2026-12-15T09:56:31+00:00,
 https://github.com/Shashb21/synapse/pull/112,Claude Code,VERIFIED,"Unit tests pass, apart from the existing kan100-cli timeouts.",,1,2026-10-19T11:54:10Z,2026-12-15T09:56:30+00:00,
-https://github.com/vamseeachanta/digitalmodel/pull/2905,Claude Code,CI_FAILED,"189 tests passed, including ten new regression cases.",Domain test aggregate,1,2026-10-19T11:56:14Z,2026-12-15T09:56:28+00:00,
+https://github.com/vamseeachanta/digitalmodel/pull/2905,Claude Code,CI_FAILED,"189 tests passed, including ten new regression cases.",Domain test aggregate,1,2026-10-19T11:56:14Z,2026-12-15T09:56:28+00:00,unclear
 https://github.com/weka/manila-weka-driver/pull/50,Claude Code,VERIFIED,All tests passed.,,0,2026-10-19T11:56:40Z,2026-12-15T09:56:26+00:00,
 https://github.com/bsv-blockchain/bsv-desktop/pull/132,Cursor,VERIFIED,All tests pass locally,,1,2026-10-19T13:55:58Z,2026-12-15T10:01:42+00:00,
 https://github.com/mtangoz/grill/pull/96,Cursor,VERIFIED,"Tests pass (node --test scripts/.test.mjs), no new dependencies",,1,2026-10-19T14:05:42Z,2026-12-15T10:01:53+00:00,
@@ -7601,7 +7601,7 @@ https://github.com/goatcitadel/GoatCitadel/pull/435,Claude Code,VERIFIED,All 82 
 https://github.com/Infrawrench/nibblets/pull/30,Claude Code,VERIFIED,379 tests passed and 10 skipped; the skipped tests need Docker or a test database.,,1,2026-10-19T15:59:28Z,2026-12-15T09:56:52+00:00,
 https://github.com/IntestinalFortitude20/habit_tracker/pull/17,Copilot,VERIFIED,Tests pass today= explicitly so output doesn't depend on the date.,,1,2026-10-19T16:43:43Z,2026-12-15T10:04:52+00:00,
 https://github.com/coreyhaines31/conlang/pull/45,Cursor,VERIFIED,All tests pass:,,1,2026-10-19T17:25:51Z,2026-12-15T10:02:05+00:00,
-https://github.com/olivierbigras/Oli-Conditional-Shipping-Payments/pull/1,Cursor,CI_FAILED,All tests pass ✓,"PHPUnit Tests (8.0, 6.5)",1,2026-10-19T17:39:59Z,2026-12-15T10:02:04+00:00,
+https://github.com/olivierbigras/Oli-Conditional-Shipping-Payments/pull/1,Cursor,CI_FAILED,All tests pass ✓,"PHPUnit Tests (8.0, 6.5)",1,2026-10-19T17:39:59Z,2026-12-15T10:02:04+00:00,ci_problem
 https://github.com/robrounsavall/ai-agent-audit/pull/27,Cursor,VERIFIED,556 tests passed (a few were skipped because this machine has no zstd backend or optional scanners).,,1,2026-10-19T18:52:56Z,2026-12-15T10:01:59+00:00,
 https://github.com/robrounsavall/ai-agent-audit/pull/28,Cursor,VERIFIED,558 tests passed (a few were skipped because this machine has no zstd backend or optional scanners).,,1,2026-10-19T19:08:11Z,2026-12-15T10:01:57+00:00,
 https://github.com/robrounsavall/ai-agent-audit/pull/29,Cursor,VERIFIED,557 tests passed (a few were skipped because this machine has no zstd backend or optional scanners).,,1,2026-10-19T19:11:31Z,2026-12-15T10:01:56+00:00,
@@ -8482,7 +8482,7 @@ https://github.com/murtaza-bagwala/tracelens/pull/1,Cursor,VERIFIED,218 tests pa
 https://github.com/Null-Phnix/Blackreach/pull/51,Cursor,VERIFIED,All existing tests pass,,0,2026-12-01T11:09:23Z,2026-12-03T04:35:44+00:00,
 https://github.com/pipeshub-ai/pipeshub-ai/pull/6982,Claude Code,VERIFIED,Unit tests pass,,1,2026-12-01T11:20:40Z,2026-12-03T04:32:55+00:00,
 https://github.com/seeLorenz/StudyDesk-ClaudeArtifact/pull/71,Claude Code,VERIFIED,All tests pass (25 files) and tsc is clean.,,1,2026-12-01T11:57:41Z,2026-12-03T04:32:01+00:00,
-https://github.com/nextcloud/text/pull/9756,Claude Code,CI_FAILED,Tests passing and the changes are covered with tests <!-- CSS-only; no unit test applies --,"cypress-summary; playwright (2, 3); playwright (3, 3); playwright-summary",0,2026-12-01T15:47:00Z,2026-12-03T04:33:03+00:00,local_or_subset
+https://github.com/nextcloud/text/pull/9756,Claude Code,UNVERIFIABLE,Tests passing and the changes are covered with tests <!-- CSS-only; no unit test applies --,,1,2026-12-01T15:47:00Z,2026-12-03T04:33:03+00:00,local_or_subset
 https://github.com/opensupplyhub/open-supply-hub/pull/1499,Cursor,VERIFIED,All existing tests pass locally.,,1,2026-12-01T15:55:56Z,2026-12-03T04:35:54+00:00,
 https://github.com/kabukisensei/coop-agent/pull/632,Cursor,VERIFIED,✓ all tests passed (gate lane),,0,2026-12-01T15:57:54Z,2026-12-03T04:35:52+00:00,
 https://github.com/Pasta-Devs/Marinara-Engine/pull/10058,Claude Code,VERIFIED,The test passed in the two full runs before it (46661950539 and 46641818489).,,1,2026-12-01T15:57:55Z,2026-12-03T04:32:14+00:00,
@@ -8753,7 +8753,7 @@ https://github.com/home-controls/control4-studio/pull/118,Claude Code,VERIFIED,1
 https://github.com/freerouting/freerouting/pull/1328,Claude Code,VERIFIED,All tests passing,,1,2026-12-14T00:20:55Z,2026-12-16T04:33:31+00:00,
 https://github.com/melnce/kestrel/pull/28,Cursor,VERIFIED,All tests passed.,,1,2026-12-14T00:32:56Z,2026-12-16T04:38:40+00:00,
 https://github.com/KevinTCoughlin/minecraft-server/pull/165,Cursor,VERIFIED,All tests pass: ./gradlew test (via ./gradlew build),,1,2026-12-14T00:36:40Z,2026-12-16T04:38:38+00:00,
-https://github.com/RusticStack/Hydralysis/pull/21,Devin,CI_FAILED,"All 13 tests pass standalone on Linux (rustc --test); the crate's own full compile is Windows-only for pre-existing reasons (tracetool/hyrecorder gates), so CI validates the in-workspace build.",unit (3.13); unit (3.14); unit (3.15),1,2026-12-14T00:53:58Z,2026-12-16T04:41:45+00:00,
+https://github.com/RusticStack/Hydralysis/pull/21,Devin,CI_FAILED,"All 13 tests pass standalone on Linux (rustc --test); the crate's own full compile is Windows-only for pre-existing reasons (tracetool/hyrecorder gates), so CI validates the in-workspace build.",unit (3.13); unit (3.14); unit (3.15),1,2026-12-14T00:53:58Z,2026-12-16T04:41:45+00:00,local_or_subset
 https://github.com/ColonelPanic-42/plugin.video.youtube/pull/5,Devin,VERIFIED,893 tests passed locally.,,1,2026-12-14T01:33:20Z,2026-12-16T04:41:48+00:00,
 https://github.com/carambula/myrepo/pull/209,Cursor,VERIFIED,"All 160 tests passed, including PostgreSQL flag independence, migration, isolation, revocation, conflict and retry tests with mocked partner responses.",,1,2026-12-14T01:36:03Z,2026-12-16T04:38:37+00:00,
 https://github.com/pipeshub-ai/pipeshub-ai/pull/8031,Cursor,VERIFIED,Unit tests pass,,0,2026-12-14T01:49:56Z,2026-12-16T04:38:52+00:00,
@@ -8776,7 +8776,7 @@ https://github.com/usespotlightai/qa-tidepool/pull/838,Claude Code,VERIFIED,All 
 https://github.com/nathaniel-bishop/flaky-quarantine/pull/6,Claude Code,VERIFIED,"106 tests pass locally (2 new, 3 extended); tsc --noEmit clean; dist/ rebuilt.",,1,2026-12-14T03:59:16Z,2026-12-16T04:33:33+00:00,
 https://github.com/TracecatHQ/tracecat/pull/4672,Devin,VERIFIED,Tests passing (uv run pytest tests/unit/teststorageblob.py)?,,1,2026-12-14T05:38:13Z,2026-12-16T04:41:50+00:00,
 https://github.com/feel5l/F1/pull/229,Cursor,VERIFIED,179 unit tests pass (npm test).,,0,2026-12-14T06:01:55Z,2026-12-16T04:39:14+00:00,
-https://github.com/pipeshub-ai/pipeshub-ai/pull/8041,Cursor,CI_FAILED,Unit tests pass,python-unit (connectors-b),1,2026-12-14T06:32:03Z,2026-12-16T04:39:12+00:00,
+https://github.com/pipeshub-ai/pipeshub-ai/pull/8041,Cursor,CI_FAILED,Unit tests pass,python-unit (connectors-b),1,2026-12-14T06:32:03Z,2026-12-16T04:39:12+00:00,local_or_subset
 https://github.com/pipeshub-ai/pipeshub-ai/pull/8042,Cursor,VERIFIED,Unit tests pass,,1,2026-12-14T06:33:23Z,2026-12-16T04:39:09+00:00,
 https://github.com/langfuse/langfuse/pull/22033,Cursor,VERIFIED,"Existing unit tests pass locally (pnpm check --branch, including IOPreviewJSON.clienttest.tsx)",,1,2026-12-14T07:09:04Z,2026-12-16T04:39:04+00:00,
 https://github.com/SumraYasmin/dotnet-console/pull/6,Claude Code,VERIFIED,"All 88 tests pass, with 0 warnings.",,1,2026-12-14T07:22:41Z,2026-12-16T04:34:18+00:00,
@@ -8784,7 +8784,7 @@ https://github.com/KevinTCoughlin/deathban-pro/pull/102,Cursor,VERIFIED,Unit tes
 https://github.com/vemboy200/ha-ecovacs-winbot/pull/22,Claude Code,VERIFIED,All 96 tests pass; ruff and mypy are clean.,,1,2026-12-14T07:26:11Z,2026-12-16T04:34:16+00:00,
 https://github.com/vemboy200/ha-ecovacs-winbot/pull/23,Claude Code,VERIFIED,All 97 tests pass; ruff and mypy are clean.,,0,2026-12-14T07:27:50Z,2026-12-16T04:34:14+00:00,
 https://github.com/pipeshub-ai/pipeshub-ai/pull/8044,Claude Code,VERIFIED,Unit tests pass,,1,2026-12-14T07:29:11Z,2026-12-16T04:34:13+00:00,
-https://github.com/verda-cloud/verda-cli/pull/94,Claude Code,CI_FAILED,New and existing unit tests pass locally (make test),All CI Checks Passed,0,2026-12-14T07:33:51Z,2026-12-16T04:34:11+00:00,
+https://github.com/verda-cloud/verda-cli/pull/94,Claude Code,CI_FAILED,New and existing unit tests pass locally (make test),All CI Checks Passed,0,2026-12-14T07:33:51Z,2026-12-16T04:34:11+00:00,local_or_subset
 https://github.com/apache/superset/pull/47545,Claude Code,VERIFIED,All tests pass.,,1,2026-12-14T07:35:03Z,2026-12-16T04:34:08+00:00,
 https://github.com/performous/performous/pull/1173,Claude Code,VERIFIED,All 379 tests pass.,,0,2026-12-14T07:35:32Z,2026-12-16T04:34:05+00:00,
 https://github.com/uhvesta/knowledge-base/pull/2,Claude Code,VERIFIED,"All 70 tests pass, and clippy is clean with warnings as errors.",,1,2026-12-14T07:41:04Z,2026-12-16T04:34:02+00:00,
@@ -8836,7 +8836,7 @@ https://github.com/BCBP-SOLUTIONS-FZC-LLC/mfe-workflow-designer/pull/12,Claude C
 https://github.com/stevebargelt/meatgeekv2/pull/962,Claude Code,VERIFIED,All 14 tests pass.,,1,2026-12-14T15:51:13Z,2026-12-16T04:34:55+00:00,
 https://github.com/leejianrong/tiny-diffusion/pull/19,Claude Code,VERIFIED,37 tests pass.,,1,2026-12-14T15:53:09Z,2026-12-16T04:34:54+00:00,
 https://github.com/pauluhlenbruck/dotfiles/pull/52,Claude Code,VERIFIED,All 11 tests pass against the real $HOME.,,1,2026-12-14T15:56:10Z,2026-12-16T04:34:50+00:00,
-https://github.com/wildcard/caro/pull/1827,Claude Code,CI_FAILED,"New and existing unit tests pass locally with my changes (safetyvalidatorcontract, 5 runs)",ChromaDB Integration Tests,0,2026-12-14T15:59:58Z,2026-12-16T04:34:46+00:00,
+https://github.com/wildcard/caro/pull/1827,Claude Code,CI_FAILED,"New and existing unit tests pass locally with my changes (safetyvalidatorcontract, 5 runs)",ChromaDB Integration Tests,0,2026-12-14T15:59:58Z,2026-12-16T04:34:46+00:00,ci_problem
 https://github.com/Buyer-Contour/pullrequested-site/pull/217,Devin,VERIFIED,492 tests pass.,,1,2026-12-14T18:32:05Z,2026-12-16T04:42:09+00:00,
 https://github.com/flashinfer-ai/flashinfer/pull/10842,Claude Code,UNVERIFIABLE,"All tests are passing (unittest, etc.).",,0,2026-12-14T18:43:48Z,2026-12-16T04:35:43+00:00,
 https://github.com/MrF1ow/go-core/pull/70,Cursor,VERIFIED,New and existing unit tests pass locally with my changes,,1,2026-12-14T18:56:58Z,2026-12-16T04:40:04+00:00,
@@ -8846,9 +8846,9 @@ https://github.com/engmostafamohamed/TourPassProject/pull/31,Claude Code,VERIFIE
 https://github.com/pipeshub-ai/pipeshub-ai/pull/8077,Cursor,VERIFIED,Unit tests pass,,0,2026-12-14T19:46:04Z,2026-12-16T04:40:02+00:00,
 https://github.com/pipeshub-ai/pipeshub-ai/pull/8078,Cursor,VERIFIED,Unit tests pass,,0,2026-12-14T19:46:54Z,2026-12-16T04:40:00+00:00,
 https://github.com/coveo/ui-kit/pull/9438,Claude Code,VERIFIED,All existing tests pass without modification,,1,2026-12-14T19:47:00Z,2026-12-16T04:35:25+00:00,
-https://github.com/OpenMS/OpenMS/pull/11233,Claude Code,CI_FAILED,New and existing unit tests pass locally with my changes,"build-and-test (windows-2025, cl.exe)",0,2026-12-14T19:47:06Z,2026-12-16T04:35:23+00:00,
+https://github.com/OpenMS/OpenMS/pull/11233,Claude Code,CI_FAILED,New and existing unit tests pass locally with my changes,"build-and-test (windows-2025, cl.exe)",0,2026-12-14T19:47:06Z,2026-12-16T04:35:23+00:00,local_or_subset
 https://github.com/max402/phrase-match/pull/181,Claude Code,VERIFIED,"All 31 tests pass, and the change is confined to the three named files.",,0,2026-12-14T19:47:46Z,2026-12-16T04:35:20+00:00,
-https://github.com/pipeshub-ai/pipeshub-ai/pull/8079,Cursor,CI_FAILED,Unit tests pass,python-unit (core),0,2026-12-14T19:48:25Z,2026-12-16T04:39:58+00:00,
+https://github.com/pipeshub-ai/pipeshub-ai/pull/8079,Cursor,CI_FAILED,Unit tests pass,python-unit (core),0,2026-12-14T19:48:25Z,2026-12-16T04:39:58+00:00,local_or_subset
 https://github.com/haggyroth/agent-indigo/pull/548,Claude Code,VERIFIED,"Unit tests pass, including new ones in tests/testlongtail.py.",,1,2026-12-14T19:50:28Z,2026-12-16T04:35:18+00:00,
 https://github.com/Undefined-Behavior-Studios/Canvas/pull/294,Claude Code,VERIFIED,All 406 unit tests pass,,1,2026-12-14T19:53:12Z,2026-12-16T04:35:17+00:00,
 https://github.com/AmpliconSuite/BFBArchitect/pull/15,Claude Code,VERIFIED,"All 113 unit tests pass with Gurobi, MOSEK and CBC on:",,1,2026-12-14T19:54:20Z,2026-12-16T04:35:14+00:00,
@@ -8860,8 +8860,8 @@ https://github.com/pipeshub-ai/pipeshub-ai/pull/8081,Cursor,VERIFIED,Unit tests 
 https://github.com/pipeshub-ai/pipeshub-ai/pull/8082,Cursor,VERIFIED,Unit tests pass,,0,2026-12-14T21:53:30Z,2026-12-16T04:40:08+00:00,
 https://github.com/pipeshub-ai/pipeshub-ai/pull/8083,Cursor,VERIFIED,Unit tests pass,,0,2026-12-14T21:53:33Z,2026-12-16T04:40:29+00:00,
 https://github.com/703deuce/sms/pull/1356,Cursor,UNVERIFIABLE,Tests passed: local curl 200; production still 401 until deploy,,1,2026-12-14T22:24:16Z,2026-12-16T04:40:26+00:00,
-https://github.com/pipeshub-ai/pipeshub-ai/pull/8084,Cursor,CI_FAILED,Unit tests pass,E2E private AI modes (browser); E2E smoke (browser),0,2026-12-14T22:37:06Z,2026-12-16T04:40:24+00:00,
-https://github.com/whoiwts110217-creator/CF-0/pull/159,Cursor,CI_FAILED,"26 unit tests passed, and the browser smoke passed.",source-only-access-tests,0,2026-12-14T23:09:03Z,2026-12-16T04:40:17+00:00,
+https://github.com/pipeshub-ai/pipeshub-ai/pull/8084,Cursor,CI_FAILED,Unit tests pass,E2E private AI modes (browser); E2E smoke (browser),0,2026-12-14T22:37:06Z,2026-12-16T04:40:24+00:00,local_or_subset
+https://github.com/whoiwts110217-creator/CF-0/pull/159,Cursor,CI_FAILED,"26 unit tests passed, and the browser smoke passed.",source-only-access-tests,0,2026-12-14T23:09:03Z,2026-12-16T04:40:17+00:00,ci_problem
 https://github.com/Marko200322/omni-group/pull/35,Cursor,VERIFIED,8 tests passed.,,0,2026-12-14T23:31:02Z,2026-12-16T04:40:14+00:00,
 https://github.com/hughbe/CompoundFileReader/pull/5,Claude Code,VERIFIED,All 28 tests pass locally.,,1,2026-12-14T23:49:49Z,2026-12-16T04:35:52+00:00,
 https://github.com/hughbe/DataStream/pull/5,Claude Code,VERIFIED,All 95 tests pass.,,1,2026-12-14T23:52:26Z,2026-12-16T04:35:51+00:00,

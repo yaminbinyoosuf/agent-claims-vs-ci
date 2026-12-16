@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:04:58+00:00",
+ "updated": "2026-12-16T16:19:15+00:00",
  "days": [
   "2026-08-15",
   "2026-08-16",
@@ -113,17 +113,17 @@
  ],
  "total": {
   "verified": 7635,
-  "mismatch": 262,
-  "unverifiable": 971,
-  "judged": 7897,
+  "mismatch": 261,
+  "unverifiable": 972,
+  "judged": 7896,
   "rate": 3.3
  },
  "agents": {
   "Claude Code": {
    "verified": 4185,
-   "mismatch": 102,
-   "unverifiable": 136,
-   "judged": 4287,
+   "mismatch": 101,
+   "unverifiable": 137,
+   "judged": 4286,
    "rate": 2.4
   },
   "Cursor": {
@@ -151,7 +151,7 @@
  "failed_kind": {
   "Unit / other tests": 155,
   "Build": 66,
-  "End-to-end / integration": 41
+  "End-to-end / integration": 40
  },
  "merged_with_failing_tests": 147,
  "cases": [
@@ -239,6 +239,59 @@
    "merged": false,
    "pr_created": "2026-10-20T15:19:51Z",
    "checked_at": "2026-12-14T21:39:11+00:00"
+  },
+  {
+   "pr_url": "https://github.com/neuralsignal/m365-brain/pull/406",
+   "agent": "Claude Code",
+   "claim": "All 3125 existing tests pass",
+   "failed": [
+    "build",
+    "test",
+    "test-admin"
+   ],
+   "kind": "Build",
+   "merged": false,
+   "pr_created": "2026-10-18T05:35:07Z",
+   "checked_at": "2026-12-15T09:43:05+00:00"
+  },
+  {
+   "pr_url": "https://github.com/infernode-os/infernode/pull/906",
+   "agent": "Claude Code",
+   "claim": "Tests pass",
+   "failed": [
+    "macOS AMD64 Build & Test"
+   ],
+   "kind": "Build",
+   "merged": true,
+   "pr_created": "2026-10-15T01:29:49Z",
+   "checked_at": "2026-12-15T09:06:23+00:00"
+  },
+  {
+   "pr_url": "https://github.com/bleu/cow-stop-loss/pull/76",
+   "agent": "Cursor",
+   "claim": "All 311 tests pass, along with lint, type checks, and the application and documentation builds.",
+   "failed": [
+    "Run tests"
+   ],
+   "kind": "Unit / other tests",
+   "merged": true,
+   "pr_created": "2026-10-14T14:08:40Z",
+   "checked_at": "2026-12-15T08:59:48+00:00"
+  },
+  {
+   "pr_url": "https://github.com/Tigro14/meshcore-bot/pull/74",
+   "agent": "Copilot",
+   "claim": "All 5244 tests passing, 30 skipped",
+   "failed": [
+    "Build and smoke-test distributions",
+    "Tests (Python 3.11)",
+    "Tests (Python 3.12)",
+    "Tests (Python 3.13)"
+   ],
+   "kind": "Build",
+   "merged": true,
+   "pr_created": "2026-10-13T13:21:55Z",
+   "checked_at": "2026-12-15T08:49:56+00:00"
   },
   {
    "pr_url": "https://github.com/sigstore/sigstore-rust/pull/325",
@@ -733,17 +786,17 @@
   }
  ],
  "review": {
-  "flagged": 262,
-  "reviewed": 224,
+  "flagged": 261,
+  "reviewed": 261,
   "groups": {
-   "lint_or_other": 27,
-   "local_or_subset": 96,
-   "unclear": 27,
-   "ci_problem": 28,
-   "confirmed": 46
+   "ci_problem": 36,
+   "local_or_subset": 112,
+   "lint_or_other": 32,
+   "unclear": 31,
+   "confirmed": 50
   },
-  "confirmed": 46,
-  "confirmed_merged": 28,
-  "confirmed_share": 20.5
+  "confirmed": 50,
+  "confirmed_merged": 31,
+  "confirmed_share": 19.2
  }
 }
