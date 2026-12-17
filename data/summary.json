@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:19:15+00:00",
+ "updated": "2026-12-17T11:34:57+00:00",
  "days": [
   "2026-08-15",
   "2026-08-16",
@@ -109,35 +109,36 @@
   "2026-12-10",
   "2026-12-11",
   "2026-12-12",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "total": {
-  "verified": 7635,
-  "mismatch": 261,
-  "unverifiable": 972,
-  "judged": 7896,
+  "verified": 7753,
+  "mismatch": 262,
+  "unverifiable": 977,
+  "judged": 8015,
   "rate": 3.3
  },
  "agents": {
   "Claude Code": {
-   "verified": 4185,
-   "mismatch": 101,
+   "verified": 4244,
+   "mismatch": 103,
    "unverifiable": 137,
-   "judged": 4286,
+   "judged": 4347,
    "rate": 2.4
   },
   "Cursor": {
-   "verified": 2851,
-   "mismatch": 142,
-   "unverifiable": 299,
-   "judged": 2993,
+   "verified": 2889,
+   "mismatch": 141,
+   "unverifiable": 304,
+   "judged": 3030,
    "rate": 4.7
   },
   "Devin": {
-   "verified": 450,
+   "verified": 471,
    "mismatch": 7,
    "unverifiable": 515,
-   "judged": 457,
+   "judged": 478,
    "rate": 1.5
   },
   "Copilot": {
@@ -149,11 +150,11 @@
   }
  },
  "failed_kind": {
-  "Unit / other tests": 155,
+  "Unit / other tests": 157,
   "Build": 66,
-  "End-to-end / integration": 40
+  "End-to-end / integration": 39
  },
- "merged_with_failing_tests": 147,
+ "merged_with_failing_tests": 149,
  "cases": [
   {
    "pr_url": "https://github.com/sjiyoungan/Mybudget/pull/6",
@@ -166,30 +167,6 @@
    "merged": true,
    "pr_created": "2026-11-18T03:55:55Z",
    "checked_at": "2026-11-19T09:41:57+00:00"
-  },
-  {
-   "pr_url": "https://github.com/BeehiveInnovations/pal-mcp-server/pull/497",
-   "agent": "Claude Code",
-   "claim": "All unit tests pass (pytest tests/ -m \"not integration\": 868 passed, 4 skipped)",
-   "failed": [
-    "test (3.12)"
-   ],
-   "kind": "Unit / other tests",
-   "merged": false,
-   "pr_created": "2026-11-14T10:44:50Z",
-   "checked_at": "2026-11-18T19:25:29+00:00"
-  },
-  {
-   "pr_url": "https://github.com/BeehiveInnovations/pal-mcp-server/pull/496",
-   "agent": "Claude Code",
-   "claim": "All unit tests pass (pytest tests/ -m \"not integration\": 866 passed, 4 skipped)",
-   "failed": [
-    "test (3.12)"
-   ],
-   "kind": "Unit / other tests",
-   "merged": false,
-   "pr_created": "2026-11-14T10:44:31Z",
-   "checked_at": "2026-11-18T19:25:32+00:00"
   },
   {
    "pr_url": "https://github.com/YehudaMenahem/vibe/pull/1",
@@ -786,17 +763,17 @@
   }
  ],
  "review": {
-  "flagged": 261,
-  "reviewed": 261,
+  "flagged": 262,
+  "reviewed": 259,
   "groups": {
-   "ci_problem": 36,
-   "local_or_subset": 112,
+   "ci_problem": 38,
+   "local_or_subset": 110,
    "lint_or_other": 32,
    "unclear": 31,
-   "confirmed": 50
+   "confirmed": 48
   },
-  "confirmed": 50,
+  "confirmed": 48,
   "confirmed_merged": 31,
-  "confirmed_share": 19.2
+  "confirmed_share": 18.5
  }
 }
