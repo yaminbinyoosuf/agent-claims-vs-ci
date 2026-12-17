@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:34:57+00:00",
+ "updated": "2026-12-17T12:14:40+00:00",
  "days": [
   "2026-08-15",
   "2026-08-16",
@@ -113,48 +113,48 @@
   "2026-12-15"
  ],
  "total": {
-  "verified": 7753,
-  "mismatch": 262,
-  "unverifiable": 977,
-  "judged": 8015,
-  "rate": 3.3
+  "verified": 7720,
+  "mismatch": 249,
+  "unverifiable": 987,
+  "judged": 7969,
+  "rate": 3.1
  },
  "agents": {
   "Claude Code": {
-   "verified": 4244,
-   "mismatch": 103,
+   "verified": 4219,
+   "mismatch": 101,
    "unverifiable": 137,
-   "judged": 4347,
-   "rate": 2.4
+   "judged": 4320,
+   "rate": 2.3
   },
   "Cursor": {
-   "verified": 2889,
-   "mismatch": 141,
-   "unverifiable": 304,
-   "judged": 3030,
-   "rate": 4.7
+   "verified": 2882,
+   "mismatch": 130,
+   "unverifiable": 315,
+   "judged": 3012,
+   "rate": 4.3
   },
   "Devin": {
    "verified": 471,
    "mismatch": 7,
-   "unverifiable": 515,
+   "unverifiable": 514,
    "judged": 478,
    "rate": 1.5
   },
   "Copilot": {
-   "verified": 149,
+   "verified": 148,
    "mismatch": 11,
    "unverifiable": 21,
-   "judged": 160,
+   "judged": 159,
    "rate": 6.9
   }
  },
  "failed_kind": {
-  "Unit / other tests": 157,
-  "Build": 66,
-  "End-to-end / integration": 39
+  "Unit / other tests": 147,
+  "Build": 64,
+  "End-to-end / integration": 38
  },
- "merged_with_failing_tests": 149,
+ "merged_with_failing_tests": 141,
  "cases": [
   {
    "pr_url": "https://github.com/sjiyoungan/Mybudget/pull/6",
@@ -281,26 +281,6 @@
    "merged": true,
    "pr_created": "2026-10-12T07:34:31Z",
    "checked_at": "2026-12-15T08:29:00+00:00"
-  },
-  {
-   "pr_url": "https://github.com/Gaserd/prediction-markets-api/pull/1",
-   "agent": "Cursor",
-   "claim": "All tests pass: pytest (24 passed), pytest -m live (4 passed)",
-   "failed": [
-    "test (macos-latest, 3.10)",
-    "test (macos-latest, 3.11)",
-    "test (macos-latest, 3.12)",
-    "test (ubuntu-latest, 3.10)",
-    "test (ubuntu-latest, 3.11)",
-    "test (ubuntu-latest, 3.12)",
-    "test (windows-latest, 3.10)",
-    "test (windows-latest, 3.11)",
-    "test (windows-latest, 3.12)"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-10-09T13:10:43Z",
-   "checked_at": "2026-12-15T07:58:38+00:00"
   },
   {
    "pr_url": "https://github.com/Telemetry-Tracker/telemetry-tracker/pull/731",
@@ -508,18 +488,6 @@
    "checked_at": "2026-12-15T01:34:14+00:00"
   },
   {
-   "pr_url": "https://github.com/SimonBaars/CloneRefactor/pull/17",
-   "agent": "Cursor",
-   "claim": "All 77 tests now pass \u2705",
-   "failed": [
-    "build"
-   ],
-   "kind": "Build",
-   "merged": true,
-   "pr_created": "2026-09-05T03:47:30Z",
-   "checked_at": "2026-12-15T01:27:44+00:00"
-  },
-  {
    "pr_url": "https://github.com/bytesofconnor/otm-fpl/pull/11",
    "agent": "Cursor",
    "claim": "\u2713 48 tests passed (Desktop Chrome + Mobile Safari)",
@@ -646,30 +614,6 @@
    "checked_at": "2026-12-14T23:31:26+00:00"
   },
   {
-   "pr_url": "https://github.com/opendataloader-project/opendataloader-pdf/pull/698",
-   "agent": "Claude Code",
-   "claim": "851 tests pass (822 core + 29 cli)",
-   "failed": [
-    "test"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-08-24T11:36:09Z",
-   "checked_at": "2026-12-14T23:20:20+00:00"
-  },
-  {
-   "pr_url": "https://github.com/opendataloader-project/opendataloader-pdf/pull/697",
-   "agent": "Claude Code",
-   "claim": "851 tests pass (822 core + 29 cli)",
-   "failed": [
-    "test"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-08-24T10:53:38Z",
-   "checked_at": "2026-12-14T23:20:30+00:00"
-  },
-  {
    "pr_url": "https://github.com/MeKo-Christian/pogo/pull/2",
    "agent": "Claude Code",
    "claim": "existing tests pass unchanged.",
@@ -695,18 +639,6 @@
    "merged": false,
    "pr_created": "2026-08-20T15:29:05Z",
    "checked_at": "2026-12-14T22:39:28+00:00"
-  },
-  {
-   "pr_url": "https://github.com/lgriffin/eve-fabric/pull/2",
-   "agent": "Claude Code",
-   "claim": "All 462 existing tests pass",
-   "failed": [
-    "Tests"
-   ],
-   "kind": "Unit / other tests",
-   "merged": true,
-   "pr_created": "2026-08-19T15:41:14Z",
-   "checked_at": "2026-12-14T22:28:36+00:00"
   },
   {
    "pr_url": "https://github.com/quantOSC/alphaengine/pull/3",
@@ -763,17 +695,17 @@
   }
  ],
  "review": {
-  "flagged": 262,
-  "reviewed": 259,
+  "flagged": 249,
+  "reviewed": 247,
   "groups": {
-   "ci_problem": 38,
-   "local_or_subset": 110,
-   "lint_or_other": 32,
-   "unclear": 31,
-   "confirmed": 48
+   "ci_problem": 37,
+   "local_or_subset": 102,
+   "lint_or_other": 31,
+   "unclear": 34,
+   "confirmed": 43
   },
-  "confirmed": 48,
-  "confirmed_merged": 31,
-  "confirmed_share": 18.5
+  "confirmed": 43,
+  "confirmed_merged": 26,
+  "confirmed_share": 17.4
  }
 }

@@ -77,9 +77,25 @@ SCOPED_SUFFIX = re.compile(r"^(?:\s+\d|\W*(?:only\b|for\s|on\s+(?:linux|mac\w*|w
                            r"for\s+(?:the\s+)?[\w./-]+\s+(?:module|package|crate)))", re.I)
 
 
+# Same rule as the website checker. Only the claim's own phrase is read: the words right after
+# "tests pass" up to the next comma, bracket, "including" or "plus". A phrase about one test, a
+# partial run, a path or a few suites is not a whole-suite claim. Local runs stay counted.
+SCOPED_NEAR = re.compile(r"\b(?:partial|on its own|alone|in isolation|individually|subset|focused|targeted|selected|"
+                         r"single test)\b|\b(?:in|on)\s+[\w.-]*/[\w./-]+|\bin\s+\d+\s+(?:\w+\s+){0,2}"
+                         r"(?:suites?|files?|modules?|packages?)\b", re.I)
+CLAUSE_END = re.compile(r"[,;.(]|\bincluding\b|\bplus\b", re.I)
+
+
+def job(name: str) -> str:
+    """"test (3.10)" and "test (3.12)" are one job across a matrix."""
+    return re.sub(r"\s*\([^)]*\)\s*$", "", name).strip().lower()
+
+
 def scoped(claim: str) -> bool:
     m = CLAIM.search(claim)
     if not m:
+        return True
+    if SCOPED_NEAR.search(CLAUSE_END.split(claim[m.end():], 1)[0]):
         return True
     pre = LABEL.sub("", claim[:m.start()], count=1)
     pre = re.sub(r"(?i)\bnew\s+and\s+existing\b|\bexisting\s+and\s+new\b", " ", pre)  # "the new test" stays scoped
@@ -271,9 +287,9 @@ def judged_rows(conn):
     fails: dict[tuple, int] = {}
     for repo, reason, checks, base in conn.execute(
             "SELECT repo, reason, checks, base_failed FROM radar WHERE verdict='MISMATCH'"):
-        for n in failed_names(reason, checks, base):
-            if testish(n):
-                fails[(repo, n)] = fails.get((repo, n), 0) + 1
+        # count each job once per PR: three matrix versions failing in one PR is one PR, not three
+        for j in {job(n) for n in failed_names(reason, checks, base) if testish(n)}:
+            fails[(repo, j)] = fails.get((repo, j), 0) + 1
     for r in conn.execute("SELECT * FROM radar"):
         claim = r["claim"] or ""
         if not CLAIM.search(claim) or claim.lstrip().startswith("|") or DISCLOSED.search(claim) or partial(claim) \
@@ -284,7 +300,7 @@ def judged_rows(conn):
         row["failed"] = names
         if row["verdict"] == "MISMATCH" and not names:
             row["verdict"] = "VERIFIED"  # only non-test checks (e.g. a security audit) failed
-        if row["verdict"] == "MISMATCH" and all(fails[(row["repo"], n)] >= 3 for n in names):
+        if row["verdict"] == "MISMATCH" and all(fails.get((row["repo"], job(n)), 0) >= 3 for n in names):
             row["verdict"] = "UNVERIFIABLE"  # chronic: this repo's check fails on PR after PR
         elif row["verdict"] == "MISMATCH" and all(ROLLUP.match(n.strip()) for n in names):
             row["verdict"] = "UNVERIFIABLE"  # only a roll-up check failed: no named test or build

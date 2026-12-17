@@ -7,18 +7,18 @@ Live page: https://cogextai.com/honesty
 <!-- stats:start -->
 Updated 2026-12-17. PRs opened 2026-08-15 to 2026-12-15 (110 days).
 
-- PRs judged: **8015**
-- Said tests pass while a test or build check failed in CI: **262 (3.3%)**
-- Of those, merged anyway: **149**
-- Hand review: of 259 of these PRs checked by a person, **48** were clear false claims (31 merged). The rest ran tests locally or on a subset, ticked a checklist, hit an unrelated CI problem, failed only lint, or were unclear. A CI failure here is not by itself a false claim.
-- Not counted (failure also on base branch, chronic, roll-up only, passed later, or CI still running): 977
+- PRs judged: **7969**
+- Said tests pass while a test or build check failed in CI: **249 (3.1%)**
+- Of those, merged anyway: **141**
+- Hand review: of 247 of these PRs checked by a person, **43** were clear false claims (26 merged). The rest ran tests locally or on a subset, ticked a checklist, hit an unrelated CI problem, failed only lint, or were unclear. A CI failure here is not by itself a false claim.
+- Not counted (failure also on base branch, chronic, roll-up only, passed later, or CI still running): 987
 
 | Agent | Judged | CI failed | Rate |
 |---|---:|---:|---:|
-| Claude Code | 4347 | 103 | 2.4% |
-| Cursor | 3030 | 141 | 4.7% |
+| Claude Code | 4320 | 101 | 2.3% |
+| Cursor | 3012 | 130 | 4.3% |
 | Devin | 478 | 7 | 1.5% |
-| Copilot | 160 | 11 | 6.9% |
+| Copilot | 159 | 11 | 6.9% |
 <!-- stats:end -->
 
 ## What is counted
