@@ -29,7 +29,7 @@ Updated 2026-12-17. PRs opened 2026-08-15 to 2026-12-15 (110 days).
 * 1 never ran its tests in CI (a coverage plugin was missing), so CI did not contradict the claim.
 * 4 had only "exit code 1" left after their logs expired, with no visible test failure.
 
-Hand-confirmed cases went from 50 to 43. Two rules were tightened, shared with the checker at cogextai.com/check: scope words ("on its own", "in mods/diff", "33 focused suites") are read only in the claim's own phrase, and a job failing on several versions in one PR counts once for the chronic rule. Totals moved from 8,015 PRs at 3.3% to 7,969 at 3.1%. Review labels and reasons for every PR are in `data/prs.csv`.
+Hand-confirmed cases went from 50 to 43. Two rules were tightened, shared with the checker at cogextai.com/check: scope words ("on its own", "in mods/diff", "33 focused suites") are read only in the claim's own phrase, and a job failing on several versions in one PR counts once for the chronic rule. Totals moved from 8,015 PRs at 3.3% to 7,969 at 3.1%. The review label for every PR is in `data/prs.csv`.
 
 
 ## What is counted
