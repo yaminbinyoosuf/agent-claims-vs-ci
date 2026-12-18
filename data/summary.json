@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:14:40+00:00",
+ "updated": "2026-12-18T05:06:27+00:00",
  "days": [
   "2026-08-15",
   "2026-08-16",
@@ -110,36 +110,37 @@
   "2026-12-11",
   "2026-12-12",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
  "total": {
-  "verified": 7720,
-  "mismatch": 249,
-  "unverifiable": 987,
-  "judged": 7969,
+  "verified": 7850,
+  "mismatch": 254,
+  "unverifiable": 996,
+  "judged": 8104,
   "rate": 3.1
  },
  "agents": {
   "Claude Code": {
-   "verified": 4219,
-   "mismatch": 101,
-   "unverifiable": 137,
-   "judged": 4320,
+   "verified": 4291,
+   "mismatch": 103,
+   "unverifiable": 139,
+   "judged": 4394,
    "rate": 2.3
   },
   "Cursor": {
-   "verified": 2882,
-   "mismatch": 130,
-   "unverifiable": 315,
-   "judged": 3012,
+   "verified": 2916,
+   "mismatch": 132,
+   "unverifiable": 316,
+   "judged": 3048,
    "rate": 4.3
   },
   "Devin": {
-   "verified": 471,
-   "mismatch": 7,
-   "unverifiable": 514,
-   "judged": 478,
-   "rate": 1.5
+   "verified": 495,
+   "mismatch": 8,
+   "unverifiable": 520,
+   "judged": 503,
+   "rate": 1.6
   },
   "Copilot": {
    "verified": 148,
@@ -150,11 +151,11 @@
   }
  },
  "failed_kind": {
-  "Unit / other tests": 147,
-  "Build": 64,
-  "End-to-end / integration": 38
+  "Unit / other tests": 150,
+  "Build": 65,
+  "End-to-end / integration": 39
  },
- "merged_with_failing_tests": 141,
+ "merged_with_failing_tests": 144,
  "cases": [
   {
    "pr_url": "https://github.com/sjiyoungan/Mybudget/pull/6",
@@ -695,7 +696,7 @@
   }
  ],
  "review": {
-  "flagged": 249,
+  "flagged": 254,
   "reviewed": 247,
   "groups": {
    "ci_problem": 37,
