@@ -5,19 +5,19 @@ Public AI coding agent pull requests that say the tests pass, compared with the 
 Live page: https://cogextai.com/honesty
 
 <!-- stats:start -->
-Updated 2026-12-20. PRs opened 2026-08-15 to 2026-12-18 (113 days).
+Updated 2026-12-21. PRs opened 2026-08-15 to 2026-12-19 (114 days).
 
-- PRs judged: **8332**
-- Said tests pass while a test or build check failed in CI: **257 (3.1%)**
-- Of those, merged anyway: **147**
-- Hand review: of 246 of these PRs checked by a person, **43** were clear false claims (26 merged). The rest ran tests locally or on a subset, ticked a checklist, hit an unrelated CI problem, failed only lint, or were unclear. A CI failure here is not by itself a false claim.
-- Not counted (failure also on base branch, chronic, roll-up only, passed later, or CI still running): 998
+- PRs judged: **8439**
+- Said tests pass while a test or build check failed in CI: **260 (3.1%)**
+- Of those, merged anyway: **149**
+- Hand review: of 245 of these PRs checked by a person, **43** were clear false claims (26 merged). The rest ran tests locally or on a subset, ticked a checklist, hit an unrelated CI problem, failed only lint, or were unclear. A CI failure here is not by itself a false claim.
+- Not counted (failure also on base branch, chronic, roll-up only, passed later, or CI still running): 1006
 
 | Agent | Judged | CI failed | Rate |
 |---|---:|---:|---:|
-| Claude Code | 4515 | 104 | 2.3% |
-| Cursor | 3116 | 134 | 4.3% |
-| Devin | 542 | 8 | 1.5% |
+| Claude Code | 4583 | 108 | 2.4% |
+| Cursor | 3145 | 133 | 4.2% |
+| Devin | 552 | 8 | 1.4% |
 | Copilot | 159 | 11 | 6.9% |
 <!-- stats:end -->
 
