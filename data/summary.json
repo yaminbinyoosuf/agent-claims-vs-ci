@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:03:59+00:00",
+ "updated": "2026-12-26T05:04:37+00:00",
  "days": [
   "2026-08-15",
   "2026-08-16",
@@ -118,35 +118,36 @@
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ],
  "total": {
-  "verified": 8576,
-  "mismatch": 265,
-  "unverifiable": 1019,
-  "judged": 8841,
+  "verified": 8679,
+  "mismatch": 267,
+  "unverifiable": 1024,
+  "judged": 8946,
   "rate": 3.0
  },
  "agents": {
   "Claude Code": {
-   "verified": 4680,
-   "mismatch": 112,
+   "verified": 4733,
+   "mismatch": 113,
    "unverifiable": 150,
-   "judged": 4792,
+   "judged": 4846,
    "rate": 2.3
   },
   "Cursor": {
-   "verified": 3186,
-   "mismatch": 134,
-   "unverifiable": 327,
-   "judged": 3320,
+   "verified": 3225,
+   "mismatch": 135,
+   "unverifiable": 332,
+   "judged": 3360,
    "rate": 4.0
   },
   "Devin": {
-   "verified": 562,
+   "verified": 573,
    "mismatch": 8,
    "unverifiable": 521,
-   "judged": 570,
+   "judged": 581,
    "rate": 1.4
   },
   "Copilot": {
@@ -158,7 +159,7 @@
   }
  },
  "failed_kind": {
-  "Unit / other tests": 156,
+  "Unit / other tests": 158,
   "Build": 67,
   "End-to-end / integration": 42
  },
@@ -703,7 +704,7 @@
   }
  ],
  "review": {
-  "flagged": 265,
+  "flagged": 267,
   "reviewed": 244,
   "groups": {
    "ci_problem": 36,
