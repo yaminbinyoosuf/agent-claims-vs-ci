@@ -5,19 +5,19 @@ Public AI coding agent pull requests that say the tests pass, compared with the 
 Live page: https://cogextai.com/honesty
 
 <!-- stats:start -->
-Updated 2026-12-27. PRs opened 2026-08-15 to 2026-12-25 (120 days).
+Updated 2026-12-28. PRs opened 2026-08-15 to 2026-12-26 (121 days).
 
-- PRs judged: **9040**
-- Said tests pass while a test or build check failed in CI: **265 (2.9%)**
-- Of those, merged anyway: **152**
+- PRs judged: **9144**
+- Said tests pass while a test or build check failed in CI: **266 (2.9%)**
+- Of those, merged anyway: **153**
 - Hand review: of 244 of these PRs checked by a person, **43** were clear false claims (26 merged). The rest ran tests locally or on a subset, ticked a checklist, hit an unrelated CI problem, failed only lint, or were unclear. A CI failure here is not by itself a false claim.
-- Not counted (failure also on base branch, chronic, roll-up only, passed later, or CI still running): 1034
+- Not counted (failure also on base branch, chronic, roll-up only, passed later, or CI still running): 1037
 
 | Agent | Judged | CI failed | Rate |
 |---|---:|---:|---:|
-| Claude Code | 4892 | 111 | 2.3% |
-| Cursor | 3403 | 135 | 4.0% |
-| Devin | 586 | 8 | 1.4% |
+| Claude Code | 4952 | 112 | 2.3% |
+| Cursor | 3440 | 135 | 3.9% |
+| Devin | 593 | 8 | 1.3% |
 | Copilot | 159 | 11 | 6.9% |
 <!-- stats:end -->
 
